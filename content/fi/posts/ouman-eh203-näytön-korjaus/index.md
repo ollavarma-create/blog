@@ -176,3 +176,16 @@ Päivitys 26.11.2026
 
 Näyttö on toiminut oikein ilman häiriöitä testisäätimessä. Mitä ilmeisimmin näyttö on toimintakuntoinen. Huom! Testisäädin ei ole ollut niin kuumissa olosuhteissa kuin kaukolämpökeskuksen toiminnassa oleva säädin. Täyttä varmuutta korjauksen toimivuudesta ei siis ole.
 
+Päivitys 28.11.2026
+
+Jos näyttö on pimeä, voit harkita tekemääni sovellusta [Ouman EH-203 Manager](https://github.com/ollavarma-create/ouman-eh203)
+
+![Asetusten muutos](asetusten_muutos.png)
+
+![Säätökäyrät tällä hetkellä](saatokayrien_asetus.png)
+
+![Säätökäyrien luonnos](saatokaurien_luonnos.png)
+
+![Valvontanäyttö](valvontanautto.png)
+
+
