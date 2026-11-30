@@ -120,7 +120,7 @@ The first alpha version includes 87 identified settings that can be compared.
 
 The application allows controller settings to be exported as human-readable PDF or TXT files or printed on paper. The settings are accompanied by navigation paths through the controller's LCD menus and references to the relevant pages of the original user manual.
 
-This allows the settings to be restored manually through the controller's own user interface, without requiring a computer, a serial connection, or the Manager application itself.
+This allows documented settings to be restored manually through the controller's own user interface, without requiring a computer, a serial connection, or the Manager application itself.
 
 This feature also assists maintenance personnel, simplifies configuration documentation, and facilitates controller replacement in the event of hardware failure. The objective is to ensure that the controller's configuration remains accessible and usable even decades from now.
 
@@ -314,7 +314,7 @@ Open source also makes it possible for someone else to continue the work, even i
 ## Downloads, documentation and feedback
 
 - [Ouman EH-203 Manager – GitHub](https://github.com/ollavarma-create/ouman-eh203)
-- [Download the Linux or Windows version](https://github.com/ollavarma-create/ouman-eh203/releases/tag/v0.1.0a1)
+- [Download the Linux or Windows version](https://github.com/ollavarma-create/ouman-eh203/releases)
 - [English user guide](https://github.com/ollavarma-create/ouman-eh203/blob/main/docs/USER_GUIDE.md)
 - [Alpha testing guide](https://github.com/ollavarma-create/ouman-eh203/blob/main/docs/ALPHA_TESTING.md)
 - [Bug reports and feature requests](https://github.com/ollavarma-create/ouman-eh203/issues)

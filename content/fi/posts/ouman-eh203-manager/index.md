@@ -52,7 +52,7 @@ Omassa kaukolämpökeskuksessani säädin hoitaa edelleen tehtävänsä. Se mitt
 
 Laitteen suurimmat ongelmat eivät välttämättä liity sen varsinaiseen säätötekniikkaan. Käyttöliittymä, varaosien saatavuus ja vanhojen hallintaohjelmistojen yhteensopivuus nykyaikaisten käyttöjärjestelmien kanssa ovat aivan toisenlaisia ongelmia.
 
-Miksi siis vaihtaisin toimivan säätimen, jos pystyn ratkaisemaan nämä ongelmat ohjelmistolla? Etenkin, kun korvaava säädin maksaa yli 1600€ ilman asennusta.
+Miksi siis vaihtaisin toimivan säätimen, jos pystyn ratkaisemaan nämä ongelmat ohjelmistolla? Etenkin, kun korvaava säädin maksaa yli 1600 € ilman asennusta.
 
 ## Dokumentoimattoman sarjaliikenneprotokollan tutkiminen
 
@@ -156,7 +156,7 @@ Sovellus on kaksikielinen ja toimii sekä suomeksi että englanniksi.
 
 Valvontanäkymä näyttää käytettävissä olevia mittausarvoja, venttiilien tiloja ja muita tunnistettuja tietoja.
 
-![Lämmityskäyrien realiaikainen tarkastelu](eh203-lammityskayrat-nyt.png)
+![Lämmityskäyrien reaaliaikainen tarkastelu](eh203-lammityskayrat-nyt.png)
 
 *Lämmityskäyrän realiaikainen tarkastelu.*
 
@@ -276,11 +276,11 @@ Molemmat versiot on käännetty Nuitkalla, eikä tavallinen käyttäjä tarvitse
 
 Linux-versiota olen testannut Fedorassa. Windows-versio on käynnistetty Windows 11:ssä, ja myös toinen käyttäjä on vahvistanut simulaattorin käynnistyvän omassa Windows-ympäristössään.
 
-Windowsin fyysistä RS-232-yhteyttä säätimeen ei ole vielä varmennettu, koska käyttämäni vanhalle USB–RS232-sovittimelle ei ollut yhteensopivaa Windows-ajuria.
+Windowsin fyysistä RS-232-yhteyttä säätimeen ei ole vielä varmennettu, koska käyttämälleni vanhalle USB–RS232-sovittimelle USB–RS232-sovittimelle ei ollut yhteensopivaa Windows-ajuria.
 
 [Ensimmäinen julkinen alfaversio GitHubissa](https://github.com/ollavarma-create/ouman-eh203/releases)
 
-*Ouman EH-203 Managerin ensimmäinen julkinen alfaversio löytyy Githubista Releases-välilehdeltä.*
+*Ouman EH-203 Managerin ensimmäinen julkinen alfaversio löytyy GitHubista Releases-välilehdeltä.*
 
 Alfaversion tarkoituksena on kerätä kokemuksia erilaisista käyttöjärjestelmistä, sarjaliikennesovittimista ja säätimen ohjelmistoversioista.
 
@@ -315,7 +315,7 @@ Avoin lähdekoodi mahdollistaa lisäksi sen, että joku toinen voi jatkaa työt�
 ## Lataaminen, käyttöohjeet ja palaute
 
 - [Ouman EH-203 Manager – GitHub](https://github.com/ollavarma-create/ouman-eh203)
-- [Lataa Linux- tai Windows-versio](https://github.com/ollavarma-create/ouman-eh203/releases/tag/v0.1.0a1)
+- [Lataa Linux- tai Windows-versio](https://github.com/ollavarma-create/ouman-eh203/releases/latest)
 - [Suomenkielinen käyttöohje](https://github.com/ollavarma-create/ouman-eh203/blob/main/docs/KAYTTOOHJE.md)
 - [Alfatestauksen ohjeistus](https://github.com/ollavarma-create/ouman-eh203/blob/main/docs/ALPHA_TESTING.md)
 - [Virheilmoitukset ja kehitysehdotukset](https://github.com/ollavarma-create/ouman-eh203/issues)
