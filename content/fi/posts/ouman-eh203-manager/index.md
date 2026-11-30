@@ -123,6 +123,10 @@ Näin asetukset voidaan tarvittaessa palauttaa käsin suoraan säätimen käytt�
 
 Ominaisuus helpottaa myös huoltohenkilöstön työtä, asetusten dokumentointia ja laitteen vaihtamista mahdollisen vikaantumisen yhteydessä. Tavoitteena on varmistaa, että laitteen asetukset säilyvät käyttökelpoisessa muodossa myös vuosikymmenten kuluttua.
 
+![Asetusten vieminen tai tulostaminen](eh203-vie-asetukset.png)
+*Asetusten tulostaminen tai vieminen.*
+
+
 ### Mukautuva palautus
 
 Eri ohjelmistoversioiden välillä asetuksia ei välttämättä voida palauttaa kopioimalla raakadata sellaisenaan.
@@ -135,8 +139,6 @@ Virtakatkon jälkeen kaikki 87 kartoitettua asetusta vastasivat lähteen arvoja.
 
 Tulos oli rohkaiseva, mutta se ei vielä tarkoita, että mikä tahansa EH-203 voitaisiin palauttaa täydellisesti mistä tahansa varmuuskopiosta.
 
-![Asetusten vieminen tai tulostaminen](eh203-vie-asetukset.png)
-*Asetusten tulostaminen tai vieminen.*
 
 ## Moderni graafinen käyttöliittymä
 
