@@ -42,7 +42,7 @@ Alkuperäinen tavoitteeni oli varsin yksinkertainen: saada säätimen mittaustie
 Lopputuloksena syntyi **Ouman EH-203 Manager**, riippumaton avoimen lähdekoodin hallintasovellus Linuxille ja Windowsille. Ensimmäinen julkinen alfaversio julkaistiin 30.11.2026.
 
 - [Projektin lähdekoodi GitHubissa](https://github.com/ollavarma-create/ouman-eh203)
-- [Lataa Ouman EH-203 Manager](https://github.com/ollavarma-create/ouman-eh203/releases/tag/v0.1.0a1)
+- [Lataa Ouman EH-203 Manager](https://github.com/ollavarma-create/ouman-eh203/releases/tag/v0.1.0a2)
 
 ## Miksi tarvitaan uusi hallintasovellus?
 

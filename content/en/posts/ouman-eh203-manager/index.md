@@ -42,7 +42,7 @@ My original goal was quite simple: to read the controller's measurements through
 The result was **Ouman EH-203 Manager**, an independent, open-source management application for Linux and Windows. The first public alpha version was released on 30 November 2026.
 
 - [Project source code on GitHub](https://github.com/ollavarma-create/ouman-eh203)
-- [Download Ouman EH-203 Manager](https://github.com/ollavarma-create/ouman-eh203/releases/tag/v0.1.0a1)
+- [Download Ouman EH-203 Manager](https://github.com/ollavarma-create/ouman-eh203/releases/tag/v0.1.0a2)
 
 ## Why develop a new management application?
 
