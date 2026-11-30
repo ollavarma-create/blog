@@ -42,7 +42,7 @@ My original goal was quite simple: to read the controller's measurements through
 The result was **Ouman EH-203 Manager**, an independent, open-source management application for Linux and Windows. The first public alpha version was released on 30 November 2026.
 
 - [Project source code on GitHub](https://github.com/ollavarma-create/ouman-eh203)
-- [Download Ouman EH-203 Manager](https://github.com/ollavarma-create/ouman-eh203/releases/tag/v0.1.0a2)
+- [Download Ouman EH-203 Manager](https://github.com/ollavarma-create/ouman-eh203/releases)
 
 ## Why develop a new management application?
 
@@ -114,6 +114,18 @@ The first alpha version includes 87 identified settings that can be compared.
 ![Comparing backups](eh203-backup-comparison.png)
 
 *Comparing two controller backups.*
+
+
+### Configuration documentation and manual restoration
+
+The application allows controller settings to be exported as human-readable PDF or TXT files or printed on paper. The settings are accompanied by navigation paths through the controller's LCD menus and references to the relevant pages of the original user manual.
+
+This allows the settings to be restored manually through the controller's own user interface, without requiring a computer, a serial connection, or the Manager application itself.
+
+This feature also assists maintenance personnel, simplifies configuration documentation, and facilitates controller replacement in the event of hardware failure. The objective is to ensure that the controller's configuration remains accessible and usable even decades from now.
+
+![Exporting or printing settings](eh203-export-settings.png)
+*Settings to be exported or printed.*
 
 ### Adaptive restoration
 
@@ -265,7 +277,7 @@ I have tested the Linux version on Fedora. The Windows version has been launched
 
 Physical RS-232 communication with the controller on Windows has not yet been verified because no compatible Windows driver was available for the old USB-to-RS-232 adapter I was using.
 
-[First public alpha release on GitHub](https://github.com/ollavarma-create/ouman-eh203/releases/tag/v0.1.0a2)
+[First public alpha release on GitHub](https://github.com/ollavarma-create/ouman-eh203/releases)
 
 *The first public alpha version of Ouman EH-203 Manager is available in the Releases section on GitHub.*
 

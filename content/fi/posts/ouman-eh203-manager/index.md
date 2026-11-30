@@ -42,7 +42,7 @@ Alkuperäinen tavoitteeni oli varsin yksinkertainen: saada säätimen mittaustie
 Lopputuloksena syntyi **Ouman EH-203 Manager**, riippumaton avoimen lähdekoodin hallintasovellus Linuxille ja Windowsille. Ensimmäinen julkinen alfaversio julkaistiin 30.11.2026.
 
 - [Projektin lähdekoodi GitHubissa](https://github.com/ollavarma-create/ouman-eh203)
-- [Lataa Ouman EH-203 Manager](https://github.com/ollavarma-create/ouman-eh203/releases/tag/v0.1.0a2)
+- [Lataa Ouman EH-203 Manager](https://github.com/ollavarma-create/ouman-eh203/releases)
 
 ## Miksi tarvitaan uusi hallintasovellus?
 
@@ -115,6 +115,14 @@ Ensimmäisessä alfaversiossa on tunnistettu 87 vertailukelpoista asetusta.
 
 *Kahden säätimen varmuuskopioiden vertailu.*
 
+### Asetusten dokumentointi ja manuaalinen palauttaminen
+
+Sovellus mahdollistaa säätimen asetusten tallentamisen selväkieliseen PDF- tai TXT-tiedostoon sekä tulostamisen paperille. Asetusten yhteydessä esitetään säätimen LCD-näytön valikkopolut ja viittaukset alkuperäisen käyttöohjeen sivunumeroihin.
+
+Näin asetukset voidaan tarvittaessa palauttaa käsin suoraan säätimen käyttöliittymän kautta ilman tietokonetta, sarjaporttiyhteyttä tai Manager-sovellusta.
+
+Ominaisuus helpottaa myös huoltohenkilöstön työtä, asetusten dokumentointia ja laitteen vaihtamista mahdollisen vikaantumisen yhteydessä. Tavoitteena on varmistaa, että laitteen asetukset säilyvät käyttökelpoisessa muodossa myös vuosikymmenten kuluttua.
+
 ### Mukautuva palautus
 
 Eri ohjelmistoversioiden välillä asetuksia ei välttämättä voida palauttaa kopioimalla raakadata sellaisenaan.
@@ -126,6 +134,9 @@ Testissä palautin tehdasasetuksiin palautetulle 2.15-testisäätimelle ohjelmis
 Virtakatkon jälkeen kaikki 87 kartoitettua asetusta vastasivat lähteen arvoja. Yksi asennuskohtaiseen mittausten reititykseen liittyvä raakadatan tavu jäi erilaiseksi.
 
 Tulos oli rohkaiseva, mutta se ei vielä tarkoita, että mikä tahansa EH-203 voitaisiin palauttaa täydellisesti mistä tahansa varmuuskopiosta.
+
+![Asetusten vieminen tai tulostaminen](eh203-vie-asetukset.png)
+*Asetusten tulostaminen tai vieminen.*
 
 ## Moderni graafinen käyttöliittymä
 
@@ -265,7 +276,7 @@ Linux-versiota olen testannut Fedorassa. Windows-versio on käynnistetty Windows
 
 Windowsin fyysistä RS-232-yhteyttä säätimeen ei ole vielä varmennettu, koska käyttämäni vanhalle USB–RS232-sovittimelle ei ollut yhteensopivaa Windows-ajuria.
 
-[Ensimmäinen julkinen alfaversio GitHubissa](https://github.com/ollavarma-create/ouman-eh203/releases/tag/v0.1.0a2)
+[Ensimmäinen julkinen alfaversio GitHubissa](https://github.com/ollavarma-create/ouman-eh203/releases)
 
 *Ouman EH-203 Managerin ensimmäinen julkinen alfaversio löytyy Githubista Releases-välilehdeltä.*
 
