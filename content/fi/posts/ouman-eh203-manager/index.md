@@ -323,3 +323,26 @@ Avoin lähdekoodi mahdollistaa lisäksi sen, että joku toinen voi jatkaa työt�
 Jos sinulla on käytössäsi Ouman EH-203, kuulisin mielelläni kokemuksiasi sovelluksesta. Myös eri ohjelmistoversioista ja sarjaliikennesovittimista saatavat havainnot ovat arvokkaita.
 
 **Toimivaa tekniikkaa ei tarvitse vaihtaa vain sen iän vuoksi.**
+
+Päivitys 1.12.2026
+
+Alfa .03 on ladattavissa ja siinä on merkittäviä muutoksia. Vanhat firmwaret 1.4x eivät sisällä kolmipistekäyrää. Firmiksen saanee kopioitua. 
+
+<h2>Tekninen laitteistoanalyysi</h2>
+
+<p>Ouman EH-203:n komponentit, muistirakenne,
+testipisteet ja EPROMin kopiointiohjeet.</p>
+
+<iframe
+    src="tekninen-analyysi.pdf"
+    width="100%"
+    height="800"
+    style="border: 1px solid #888;"
+    title="Ouman EH-203 – Tekninen analyysi">
+</iframe>
+
+<p>
+    <a href="tekninen-analyysi.pdf" target="_blank" rel="noopener">
+        Avaa PDF erillisessä ikkunassa
+    </a>
+</p>
