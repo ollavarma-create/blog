@@ -145,6 +145,9 @@ Yksi mahdollinen jatkokoe on asetusarvon nostaminen tehdasasetukseen ja sen vaik
 
 Samalla on mahdollista tarkastella Salon Kaukolämmön integraation kautta saatavaa kaukolämmön tulolämpötilaa, käyttöveden säätöventtiilin toimintaa ja kiertoveden lämpötilaa.
 
+![Salon Kaukolämmön integraatiosta saatava tieto](kaukolampo-dashboard.png)
+*Tekemäni Salon Kaukolämpö API-integraation dashboard-näkymää. Tuntimittauksen heittely johtuu API-rajapinnan käyttäytymisestä.*
+
 Käytettävissä on nyt huomattavasti enemmän tietoa kuin aikaisemmin, eikä säätömuutoksia tarvitse tehdä pelkästään oletusten perusteella.
 
 ## Monitoroinnin todellinen arvo
@@ -166,5 +169,5 @@ Joskus suurin parannus ei synny itse järjestelmän muuttamisesta, vaan siitä, 
 - [Ouman EH-203:n LCD-näytön korjaus – zebrakumit, kontaktit ja hauras muovi](https://ollavarma-create.github.io/blog/fi/posts/ouman-eh203-n%C3%A4yt%C3%B6n-korjaus/)
 - [Ouman EH-203 ESPHome -integraatio](https://github.com/ollavarma-create/ha-esphome-ouman-eh203)
 - [Ouman EH-203 Manager](https://github.com/ollavarma-create/ouman-eh203)
-- [Salon Kaukolämpö – Home Assistant -integraatio](https://github.com/ollavarma-create/ha-salon-district-heating)
+- [Salon Kaukolämpö – Home Assistant -integraatio](https://ollavarma-create.github.io/blog/fi/posts/ha-salo-district-heating/) 
 - Ouman EH-203 -käsikirja, sivut 7–9
