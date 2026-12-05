@@ -284,11 +284,11 @@ Tällaisia asioita tekoäly ei voisi päätellä yhdestäkään valokuvasta.
 
 ![Kreml](kreml.png)
 
-* Kremlin muuri ja senaattipalatsi, jonka katolla liehuu Neuvostoliiton lippu.*
+*Kremlin muuri ja senaattipalatsi, jonka katolla liehuu Neuvostoliiton lippu.*
 
 ![Pyhän Vaisilin katedraali](kirkko-moskovassa.png)
 
-* Pyhän Vasilin katedraali Moskovassa.*
+*Pyhän Vasilin katedraali Moskovassa.*
 
 Kutsuvieraina näimme monia Neuvostoliiton näyttävimpiä puolia. Kävimme historiallisissa kohteissa, tutustuimme teollisuuteen ja meille esiteltiin maan teknologisia saavutuksia.
 
