@@ -94,7 +94,7 @@
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme='light']) {
     --c-bg:           #0c0a09;
     --c-surface:      #1c1917;
     --c-surface-2:    #292524;
@@ -122,6 +122,36 @@
     --shadow:    0 1px 3px 0 rgb(0 0 0 / 0.4), 0 1px 2px -1px rgb(0 0 0 / 0.4);
   }
 }
+:root[data-theme='dark'] {
+    --c-bg:           #0c0a09;
+    --c-surface:      #1c1917;
+    --c-surface-2:    #292524;
+    --c-text:         #f5f5f4;
+    --c-text-2:       #d6d3d1;
+    --c-text-muted:   #a8a29e;
+    --c-text-subtle:  #78716c;
+    --c-border:       #292524;
+    --c-border-soft:  #1f1d1c;
+
+    --c-accent:       #a5b4fc;
+    --c-accent-hover: #c7d2fe;
+    --c-accent-soft:  #1e1b4b;
+    --c-accent-on:    #0c0a09;
+
+    --c-code-bg:      #1c1917;
+    --c-tag-bg:       #292524;
+    --c-tag-bg-hover: #1e1b4b;
+    --c-tag-text:     #d6d3d1;
+    --c-tag-text-hover: #c7d2fe;
+    --c-selection:    #4338ca;
+    --c-selection-text: #f5f5f4;
+
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.3);
+    --shadow:    0 1px 3px 0 rgb(0 0 0 / 0.4), 0 1px 2px -1px rgb(0 0 0 / 0.4);
+}
+:root { color-scheme: light; }
+:root[data-theme='dark'] { color-scheme: dark; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) { color-scheme: dark; } }
 
 /* --- Reset ---------------------------------------------------- */
 
@@ -883,12 +913,12 @@ nav.pagination {
 
 /* Tumma tila */
 @media (prefers-color-scheme: dark) {
-  .msg.user2 {
+  :root:not([data-theme='light']) .msg.user2 {
     background-color: #2e1a0a;
     border-left-color: #f59e0b;
     color: var(--c-text);
   }
-  .msg.user2::before {
+  :root:not([data-theme='light']) .msg.user2::before {
     color: #f59e0b;
   }
 }
@@ -919,3 +949,9 @@ html[lang="en"] .msg.user2::before { content: "AI"; }
 .topic-links ul { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; margin-block: .6rem; }
 .topic-links a { display: inline-block; }
 .archive-year { scroll-margin-top: 1rem; }
+
+:root[data-theme='dark'] .msg.user2 { background-color: #2e1a0a; border-left-color: #f59e0b; color: var(--c-text); }
+:root[data-theme='dark'] .msg.user2::before { color: #f59e0b; }
+.theme-control { font-size: var(--fs-sm); }
+.theme-control select { font: inherit; color: var(--c-text); background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--radius-sm); padding: .25rem; }
+.theme-control[hidden] { display: none; }
