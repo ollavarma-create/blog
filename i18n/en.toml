@@ -70,3 +70,22 @@ other = "Search terms"
 other = "Results"
 [searchNoScript]
 other = "Search requires JavaScript. You can also browse the archive."
+
+[topicsIntro]
+other = "Browse active articles by topic."
+[exploreTopics]
+other = "Explore by topic"
+[topicEmpty]
+other = "No classified articles yet."
+[unclassified]
+other = "Unclassified"
+[topic-engineering]
+other = "Engineering"
+[topic-research]
+other = "Research and experiments"
+[topic-human-ai]
+other = "Human and AI"
+[topic-society]
+other = "Technology and society"
+[topic-history]
+other = "History and personal experiences"
