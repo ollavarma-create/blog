@@ -98,3 +98,8 @@ other = "Järjestelmä"
 other = "Vaalea"
 [themeDark]
 other = "Tumma"
+
+[homeLink]
+other = "Etusivu"
+[mainNavigation]
+other = "Päävalikko"
