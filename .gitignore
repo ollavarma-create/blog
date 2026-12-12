@@ -25,3 +25,7 @@ Thumbs.db
 *.log
 server/
 
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
