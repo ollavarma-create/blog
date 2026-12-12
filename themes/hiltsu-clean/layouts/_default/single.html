@@ -14,6 +14,7 @@
     </div>
     {{ end }}
 
+    {{ partial "article-type.html" . }}
     {{ with .Params.tags }}
     <div class="tags tags--header">
       {{ range . }}
