@@ -14,6 +14,10 @@
 
 {{- $older := .NextInSection -}}
 {{- $newer := .PrevInSection -}}
+{{- range .Site.RegularPages }}
+  {{- if and $older (eq $older.Params.status "archived") }}{{- $older = $older.NextInSection -}}{{- end }}
+  {{- if and $newer (eq $newer.Params.status "archived") }}{{- $newer = $newer.PrevInSection -}}{{- end }}
+{{- end }}
 
 {{- if or $older $newer }}
 <nav class="post-nav" aria-label="{{ i18n "previousPost" }} / {{ i18n "nextPost" }}">
