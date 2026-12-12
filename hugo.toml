@@ -13,7 +13,7 @@ theme                          = "hiltsu-clean"
 defaultContentLanguage         = "fi"
 defaultContentLanguageInSubdir = true
 enableRobotsTXT                = true
-buildDrafts = true
+buildDrafts = false
 
 
 # Pagination — new syntax (replaces the deprecated top-level `paginate`).
@@ -72,9 +72,13 @@ buildDrafts = true
       url    = "/fi/posts/"
       weight = 1
     [[languages.fi.menus.main]]
+      name   = "Arkisto"
+      url    = "/fi/archive/"
+      weight = 2
+    [[languages.fi.menus.main]]
       name   = "Tietoa"
       url    = "/fi/about/"
-      weight = 2
+      weight = 3
 
   [languages.en]
     label = "English"
@@ -91,9 +95,13 @@ buildDrafts = true
       url    = "/en/posts/"
       weight = 1
     [[languages.en.menus.main]]
+      name   = "Archive"
+      url    = "/en/archive/"
+      weight = 2
+    [[languages.en.menus.main]]
       name   = "About"
       url    = "/en/about/"
-      weight = 2
+      weight = 3
 
 # --- Site-wide parameters -----------------------------------------------
 
