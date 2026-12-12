@@ -2,7 +2,7 @@ name: Build and deploy
 
 on:
   push:
-    branches: [main]
+    branches: [main, blog-2-archive]
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -31,8 +31,17 @@ jobs:
           hugo-version: '0.170.1'
           extended: true
 
+      - name: Audit editorial metadata
+        run: |
+          python3 -m venv /tmp/blog-audit
+          /tmp/blog-audit/bin/pip install PyYAML==6.0.2
+          /tmp/blog-audit/bin/python tools/content-audit.py --strict
+
       - name: Build with Hugo
         run: hugo --minify
+
+      - name: Verify generated site
+        run: python3 tools/check-build.py
 
       - name: Upload artifact
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
