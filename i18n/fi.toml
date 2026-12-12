@@ -38,3 +38,26 @@ other = "Kaikki julkaistut artikkelit vuosittain. Arkistoidut artikkelit säilyv
 other = "Arkistoitu"
 [archivedNotice]
 other = "Tämä artikkeli on arkistoitu eikä sitä enää aktiivisesti ylläpidetä. Tiedot voivat olla vanhentuneita."
+
+[featuredPosts]
+other = "Suositellut artikkelit"
+[latestPosts]
+other = "Uusimmat artikkelit"
+[type-experimental-research]
+other = "Kokeellinen tutkimus"
+[type-technical-documentation]
+other = "Tekninen dokumentaatio"
+[type-case-study]
+other = "Tapaustutkimus"
+[type-literature-review]
+other = "Kirjallisuuskatsaus"
+[type-concept-design]
+other = "Konseptisuunnitelma"
+[type-essay]
+other = "Essee"
+[type-personal-reflection]
+other = "Omakohtainen pohdinta"
+[type-tutorial]
+other = "Ohje"
+[type-opinion]
+other = "Mielipide"
