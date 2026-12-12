@@ -37,3 +37,18 @@ The existing stylesheet ended with two missing closing braces; these are repaire
 
 ## Phase 4 — topics
 Five stable category keys: engineering, research, human-ai, society, history. Assign one or more in front matter under categories (YAML list). The localized topics page groups active articles and lists unclassified articles separately. Existing categories and posts are not migrated yet. Search snippets decode HTML entities. CSS URL version changed to invalidate stale browser caches. Test category membership, unclassified articles and both languages before deployment.
+
+## Phase 5 — theme and metadata audit
+Theme selector supports system, light and dark. Preference is saved in browser localStorage; without JavaScript the OS preference applies. Test both forced schemes against an opposite OS preference, reload, language switch, and keyboard navigation.
+
+The read-only tools/content-audit.py requires Python 3.11+ and PyYAML. Run in a virtual environment:
+
+```sh
+python3 -m venv .venv-audit
+. .venv-audit/bin/activate
+python -m pip install PyYAML
+python tools/content-audit.py
+python tools/content-audit.py --json
+```
+
+Use --strict only after classification. This tool validates editorial metadata, not URLs, images, research claims or full translation equivalence. Supported status values at this stage are active and archived. No posts are changed by the audit.
