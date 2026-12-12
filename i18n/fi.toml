@@ -61,3 +61,12 @@ other = "Omakohtainen pohdinta"
 other = "Ohje"
 [type-opinion]
 other = "Mielipide"
+
+[searchIntro]
+other = "Hae suomenkielisten artikkelien otsikoista, avainsanoista ja koko tekstistä. Haku toimii selaimessasi."
+[searchLabel]
+other = "Hakusanat"
+[searchResults]
+other = "Hakutuloksia"
+[searchNoScript]
+other = "Haku edellyttää JavaScriptiä. Voit myös selata arkistoa."
