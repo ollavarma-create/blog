@@ -103,3 +103,8 @@ other = "Tumma"
 other = "Etusivu"
 [mainNavigation]
 other = "Päävalikko"
+
+[menuLabel]
+other = "Valikko"
+[searchPageLabel]
+other = "Haku"
