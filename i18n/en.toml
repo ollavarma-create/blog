@@ -98,3 +98,8 @@ other = "System"
 other = "Light"
 [themeDark]
 other = "Dark"
+
+[homeLink]
+other = "Home"
+[mainNavigation]
+other = "Main navigation"
