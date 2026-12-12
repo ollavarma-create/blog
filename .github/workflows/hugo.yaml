@@ -2,7 +2,7 @@ name: Build and deploy
 
 on:
   push:
-    branches: [main, blog-2-archive]
+    branches: [main, blog-2-archive, blog-2.1-mobile]
   pull_request:
     branches: [main]
   workflow_dispatch:
