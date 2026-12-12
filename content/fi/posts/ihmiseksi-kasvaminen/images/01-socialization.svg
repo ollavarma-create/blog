@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470" role="img" aria-labelledby="title desc"><title id="title">Algoritminen sosialisaatio</title><desc id="desc">Ihmisen identiteetin muodostumiseen osallistuvat useat toimijat.. Käsitteellinen malli • ei mitattuja vaikutussuhteita</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#50677a"/></marker></defs><rect width="100%" height="100%" rx="12" fill="#f8fafb"/><rect x="0" y="0" width="7" height="470" fill="#087f82"/>
+<text x="30" y="38" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#21364b" text-anchor="start" font-weight="700">Algoritminen sosialisaatio</text>
+<text x="30" y="63" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#50677a" text-anchor="start" font-weight="400">Ihmisen identiteetin muodostumiseen osallistuvat useat toimijat.</text>
+<line x1="30" y1="423" x2="770" y2="423" stroke="#d8e2e8" stroke-width="1"/>
+<text x="30" y="449" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#50677a" text-anchor="start" font-weight="400">Käsitteellinen malli • ei mitattuja vaikutussuhteita</text>
+<rect x="55" y="109" width="200" height="58" rx="10" fill="#ffffff" stroke="#d8e2e8" stroke-width="1.5"/>
+<text x="155.0" y="144.12" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#21364b" text-anchor="middle" font-weight="700">Perhe</text>
+<line x1="255" y1="138" x2="300" y2="213" stroke="#50677a" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="545" y="109" width="200" height="58" rx="10" fill="#ffffff" stroke="#d8e2e8" stroke-width="1.5"/>
+<text x="645.0" y="144.12" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#21364b" text-anchor="middle" font-weight="700">Kulttuuri</text>
+<line x1="545" y1="138" x2="500" y2="213" stroke="#50677a" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="55" y="255" width="200" height="58" rx="10" fill="#ffffff" stroke="#d8e2e8" stroke-width="1.5"/>
+<text x="155.0" y="290.12" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#21364b" text-anchor="middle" font-weight="700">Koulu</text>
+<line x1="255" y1="284" x2="300" y2="213" stroke="#50677a" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="545" y="255" width="200" height="58" rx="10" fill="#ffffff" stroke="#d8e2e8" stroke-width="1.5"/>
+<text x="645.0" y="290.12" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#21364b" text-anchor="middle" font-weight="700">Vertaisryhmät</text>
+<line x1="545" y1="284" x2="500" y2="213" stroke="#50677a" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="300" y="176" width="200" height="74" rx="10" fill="#e1f3f1" stroke="#087f82" stroke-width="1.5"/>
+<text x="400.0" y="207.62" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#087f82" text-anchor="middle" font-weight="700">Yksilö ja</text>
+<text x="400.0" y="230.62" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#087f82" text-anchor="middle" font-weight="700">identiteetti</text>
+<rect x="275" y="336" width="250" height="62" rx="10" fill="#e1f3f1" stroke="#087f82" stroke-width="1.5"/>
+<text x="400.0" y="373.12" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#087f82" text-anchor="middle" font-weight="700">Henkilökohtainen tekoäly</text>
+<line x1="400" y1="336" x2="400" y2="252" stroke="#50677a" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M275 365 Q155 370 155 315" fill="none" stroke="#50677a" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<path d="M525 365 Q645 370 645 315" fill="none" stroke="#50677a" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+</svg>

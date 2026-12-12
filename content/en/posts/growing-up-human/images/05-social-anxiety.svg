@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470" role="img" aria-labelledby="title desc"><title id="title">Social anxiety among young people</title><desc id="desc">Finland, ages 13–20; high Mini-SPIN symptoms. Source: Ranta et al. (2024), Table 1. Symptoms, not diagnoses.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#50677a"/></marker></defs><rect width="100%" height="100%" rx="12" fill="#f8fafb"/><rect x="0" y="0" width="7" height="470" fill="#087f82"/>
+<text x="30" y="38" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#21364b" text-anchor="start" font-weight="700">Social anxiety among young people</text>
+<text x="30" y="63" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#50677a" text-anchor="start" font-weight="400">Finland, ages 13–20; high Mini-SPIN symptoms</text>
+<line x1="30" y1="423" x2="770" y2="423" stroke="#d8e2e8" stroke-width="1"/>
+<text x="30" y="449" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#50677a" text-anchor="start" font-weight="400">Source: Ranta et al. (2024), Table 1. Symptoms, not diagnoses.</text>
+<line x1="90" y1="355.0" x2="735" y2="355.0" stroke="#d8e2e8" stroke-width="1"/>
+<text x="77" y="360.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#50677a" text-anchor="end" font-weight="400">0 %</text>
+<line x1="90" y1="313.1666666666667" x2="735" y2="313.1666666666667" stroke="#d8e2e8" stroke-width="1"/>
+<text x="77" y="318.1666666666667" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#50677a" text-anchor="end" font-weight="400">10 %</text>
+<line x1="90" y1="271.3333333333333" x2="735" y2="271.3333333333333" stroke="#d8e2e8" stroke-width="1"/>
+<text x="77" y="276.3333333333333" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#50677a" text-anchor="end" font-weight="400">20 %</text>
+<line x1="90" y1="229.5" x2="735" y2="229.5" stroke="#d8e2e8" stroke-width="1"/>
+<text x="77" y="234.5" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#50677a" text-anchor="end" font-weight="400">30 %</text>
+<line x1="90" y1="187.66666666666666" x2="735" y2="187.66666666666666" stroke="#d8e2e8" stroke-width="1"/>
+<text x="77" y="192.66666666666666" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#50677a" text-anchor="end" font-weight="400">40 %</text>
+<line x1="90" y1="145.83333333333334" x2="735" y2="145.83333333333334" stroke="#d8e2e8" stroke-width="1"/>
+<text x="77" y="150.83333333333334" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#50677a" text-anchor="end" font-weight="400">50 %</text>
+<line x1="90" y1="104.0" x2="735" y2="104.0" stroke="#d8e2e8" stroke-width="1"/>
+<text x="77" y="109.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#50677a" text-anchor="end" font-weight="400">60 %</text>
+<line x1="90" y1="355" x2="735" y2="355" stroke="#50677a" stroke-width="1"/>
+<text x="135.0" y="380" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#50677a" text-anchor="middle" font-weight="400">2013</text>
+<text x="273.75" y="380" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#50677a" text-anchor="middle" font-weight="400">2015</text>
+<text x="690.0" y="380" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#50677a" text-anchor="middle" font-weight="400">2021</text>
+<path d="M135.0 253.76333333333332 L273.75 244.56 L690.0 158.80166666666668" fill="none" stroke="#087f82" stroke-width="3"/>
+<circle cx="135.0" cy="253.76333333333332" r="5" fill="#087f82"/>
+<text x="135.0" y="241.76333333333332" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#087f82" text-anchor="middle" font-weight="700">24.2 %</text>
+<circle cx="273.75" cy="244.56" r="5" fill="#087f82"/>
+<text x="273.75" y="232.56" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#087f82" text-anchor="middle" font-weight="700">26.4 %</text>
+<circle cx="690.0" cy="158.80166666666668" r="5" fill="#087f82"/>
+<text x="690.0" y="146.80166666666668" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#087f82" text-anchor="middle" font-weight="700">46.9 %</text>
+<line x1="130" y1="407" x2="163" y2="407" stroke="#087f82" stroke-width="3"/>
+<circle cx="146" cy="407" r="4" fill="#087f82"/>
+<text x="175" y="412" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#21364b" text-anchor="start" font-weight="400">Females</text>
+<path d="M135.0 295.5966666666667 L273.75 287.23 L690.0 265.895" fill="none" stroke="#b65a2d" stroke-width="3" stroke-dasharray="6 5"/>
+<circle cx="135.0" cy="295.5966666666667" r="5" fill="#b65a2d"/>
+<text x="135.0" y="318.5966666666667" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#b65a2d" text-anchor="middle" font-weight="700">14.2 %</text>
+<circle cx="273.75" cy="287.23" r="5" fill="#b65a2d"/>
+<text x="273.75" y="310.23" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#b65a2d" text-anchor="middle" font-weight="700">16.2 %</text>
+<circle cx="690.0" cy="265.895" r="5" fill="#b65a2d"/>
+<text x="690.0" y="288.895" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#b65a2d" text-anchor="middle" font-weight="700">21.3 %</text>
+<line x1="445" y1="407" x2="478" y2="407" stroke="#b65a2d" stroke-width="3" stroke-dasharray="6 5"/>
+<circle cx="461" cy="407" r="4" fill="#b65a2d"/>
+<text x="490" y="412" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#21364b" text-anchor="start" font-weight="400">Males</text>
+</svg>

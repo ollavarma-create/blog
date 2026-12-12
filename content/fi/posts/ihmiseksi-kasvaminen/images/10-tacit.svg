@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520" role="img" aria-labelledby="title desc"><title id="title">Hiljaisen tiedon siirtymisen riski</title><desc id="desc">Mestari–kisälli-malli voi toimia vastamekanismina.. Hypoteesi • ei empiirinen ennuste</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#50677a"/></marker></defs><rect width="100%" height="100%" rx="12" fill="#f8fafb"/><rect x="0" y="0" width="7" height="520" fill="#087f82"/>
+<text x="30" y="38" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#21364b" text-anchor="start" font-weight="700">Hiljaisen tiedon siirtymisen riski</text>
+<text x="30" y="63" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#50677a" text-anchor="start" font-weight="400">Mestari–kisälli-malli voi toimia vastamekanismina.</text>
+<line x1="30" y1="473" x2="770" y2="473" stroke="#d8e2e8" stroke-width="1"/>
+<text x="30" y="499" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#50677a" text-anchor="start" font-weight="400">Hypoteesi • ei empiirinen ennuste</text>
+<rect x="35" y="100" width="420" height="62" rx="10" fill="#ffffff" stroke="#d8e2e8" stroke-width="1.5"/>
+<text x="245.0" y="136.78" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#21364b" text-anchor="middle" font-weight="700">Työtehtäviä automatisoidaan</text>
+<line x1="245" y1="162" x2="245" y2="182" stroke="#50677a" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="35" y="186" width="420" height="62" rx="10" fill="#ffffff" stroke="#d8e2e8" stroke-width="1.5"/>
+<text x="245.0" y="222.78" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#21364b" text-anchor="middle" font-weight="700">Käytännön harjoittelu vähenee</text>
+<line x1="245" y1="248" x2="245" y2="268" stroke="#50677a" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="35" y="272" width="420" height="62" rx="10" fill="#ffffff" stroke="#d8e2e8" stroke-width="1.5"/>
+<text x="245.0" y="308.78" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#21364b" text-anchor="middle" font-weight="700">Hiljaisen tiedon siirtyminen heikkenee</text>
+<line x1="245" y1="334" x2="245" y2="354" stroke="#50677a" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="35" y="358" width="420" height="62" rx="10" fill="#ffffff" stroke="#d8e2e8" stroke-width="1.5"/>
+<text x="245.0" y="394.78" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#21364b" text-anchor="middle" font-weight="700">Riippuvuus teknologiasta voi kasvaa</text>
+<rect x="500" y="180" width="265" height="154" rx="10" fill="#e1f3f1" stroke="#087f82" stroke-width="1.5"/>
+<text x="632.5" y="228.62" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#087f82" text-anchor="middle" font-weight="700">Vastamekanismi:</text>
+<text x="632.5" y="251.62" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#087f82" text-anchor="middle" font-weight="700">mentorointi,</text>
+<text x="632.5" y="274.62" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#087f82" text-anchor="middle" font-weight="700">harjoittelu ja yhdessä</text>
+<text x="632.5" y="297.62" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#087f82" text-anchor="middle" font-weight="700">tekeminen</text>
+<line x1="500" y1="257" x2="458" y2="257" stroke="#50677a" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+</svg>
