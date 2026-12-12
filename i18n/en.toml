@@ -38,3 +38,26 @@ other = "All published articles by year. Archived articles are retained for hist
 other = "Archived"
 [archivedNotice]
 other = "This article is archived and no longer actively maintained. Information may be outdated."
+
+[featuredPosts]
+other = "Featured articles"
+[latestPosts]
+other = "Latest articles"
+[type-experimental-research]
+other = "Experimental research"
+[type-technical-documentation]
+other = "Technical documentation"
+[type-case-study]
+other = "Case study"
+[type-literature-review]
+other = "Literature review"
+[type-concept-design]
+other = "Concept design"
+[type-essay]
+other = "Essay"
+[type-personal-reflection]
+other = "Personal reflection"
+[type-tutorial]
+other = "Tutorial"
+[type-opinion]
+other = "Opinion"
