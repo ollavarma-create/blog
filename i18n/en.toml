@@ -89,3 +89,12 @@ other = "Human and AI"
 other = "Technology and society"
 [topic-history]
 other = "History and personal experiences"
+
+[themeLabel]
+other = "Theme"
+[themeSystem]
+other = "System"
+[themeLight]
+other = "Light"
+[themeDark]
+other = "Dark"
