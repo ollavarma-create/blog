@@ -1,0 +1,9 @@
+{{ $url := "topics/" | absLangURL }}
+<section class="topic-links" aria-labelledby="topics-heading">
+<h2 id="topics-heading">{{ i18n "exploreTopics" }}</h2>
+<ul>
+{{ range slice "engineering" "research" "human-ai" "society" "history" }}
+<li><a class="tag" href="{{ $url }}#{{ . }}">{{ i18n (printf "topic-%s" .) }}</a></li>
+{{ end }}
+</ul>
+</section>
