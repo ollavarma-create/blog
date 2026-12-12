@@ -61,3 +61,12 @@ other = "Personal reflection"
 other = "Tutorial"
 [type-opinion]
 other = "Opinion"
+
+[searchIntro]
+other = "Search English article titles, tags and full text. Search runs locally in your browser."
+[searchLabel]
+other = "Search terms"
+[searchResults]
+other = "Results"
+[searchNoScript]
+other = "Search requires JavaScript. You can also browse the archive."
