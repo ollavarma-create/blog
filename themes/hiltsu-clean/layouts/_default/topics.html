@@ -1,0 +1,29 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<p>{{ i18n "topicsIntro" }}</p>
+{{ $pages := where .Site.RegularPages "Section" "posts" }}
+{{ $pages = where $pages "Params.status" "ne" "archived" }}
+{{ $classified := slice }}
+{{ range slice "engineering" "research" "human-ai" "society" "history" }}
+{{ $key := . }}
+{{ $matches := where $pages "Params.categories" "intersect" (slice $key) }}
+{{ range $matches }}{{ $classified = $classified | append .RelPermalink }}{{ end }}
+<section class="archive-year" id="{{ $key }}">
+<h2>{{ i18n (printf "topic-%s" $key) }} ({{ len $matches }})</h2>
+{{ with $matches }}
+<ul class="archive-list">
+{{ range . }}<li class="archive-item"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2.1.2006" }}</time><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
+</ul>
+{{ else }}<p>{{ i18n "topicEmpty" }}</p>{{ end }}
+</section>
+{{ end }}
+{{ $remaining := where $pages "RelPermalink" "not in" $classified }}
+{{ with $remaining }}
+<section class="archive-year" id="unclassified">
+<h2>{{ i18n "unclassified" }} ({{ len . }})</h2>
+<ul class="archive-list">
+{{ range . }}<li class="archive-item"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2.1.2006" }}</time><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
+</ul>
+</section>
+{{ end }}
+{{ end }}
