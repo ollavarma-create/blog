@@ -7,12 +7,14 @@ translationKey: "about"
 
 ## Jari Hiltunen — OH4CMA
 
-Embedded-järjestelmien kehittäjä Suomesta. Työskentelen pääasiassa ESP32-mikrokontrollereiden, ESPHomen, Home Assistantin, InfluxDb:n, Grafanan, MicroPythonin/C++:n parissa ja rakennan IoT-ratkaisuja Zigbee/Wi-Fi/LoRaWAN-verkoilla.
+Olen suomalainen monialainen teknologia-asiantuntija, jonka taustaan kuuluu teollisuuden tietohallinto, tietoturva, sulautetut järjestelmät, psykologia ja sosiaaliala.
 
-Tekniikan lisäksi kirjoitan innovoinnista, tekoälystä, filosofiasta ja yhteiskunnallisista aiheista.
+Nykyisiä kiinnostuksenkohteitani ovat avoimen lähdekoodin kehitys, kokeellinen tutkimus, ihmisen ja tekoälyn yhteistyö, IoT, steganografia ja digitaalinen riippumattomuus. Kehitän käytännön ratkaisuja muun muassa ESP32:n, ESPHomen, Home Assistantin, InfluxDB:n ja Grafanan avulla.
+
+Tässä blogissa dokumentoin kokeita, teknisiä havaintoja ja pohdintoja teknologian, ihmisen toiminnan ja yhteiskunnan rajapinnoilla.
 
 **Viimeaikaista koulutustaustaa:**
-- Artificial Intelligence Fundamentals, IBM SkilBuild
+- Artificial Intelligence Fundamentals, IBM SkillsBuild
 - Sosionomi (AMK), Laurea ammattikorkeakoulu
 - Python Bootcamp, StacSkills
 - Psykologian aineopinnot, Jyväskylän yliopisto
@@ -28,7 +30,7 @@ Tekniikan lisäksi kirjoitan innovoinnista, tekoälystä, filosofiasta ja yhteis
 
 ### Projektini
 
-Koodini löytyy [Githubista](https://github.com/ollavarma-create). Aktiivisia projekteja ovat mm:
+Koodini löytyy [GitHubista](https://github.com/ollavarma-create). Aktiivisia projekteja ovat mm:
 
 - **Linssi** — paikallisesti toimiva AI-kuvantunnistussovellus (NVIDIA CUDA)
 - **Cryptoleaf** — steganografiatyökalu AES-256-salauksella
