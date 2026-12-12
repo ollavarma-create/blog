@@ -3,7 +3,11 @@
 <h1 class="list-title">{{ .Title }}</h1>
 
 <ul class="post-list">
-  {{ $paginator := .Paginate .Pages }}
+  {{ $pages := .Pages }}
+  {{ if eq .Section "posts" }}
+    {{ $pages = where $pages "Params.status" "ne" "archived" }}
+  {{ end }}
+  {{ $paginator := .Paginate $pages }}
   {{ range $paginator.Pages }}
   <li class="post-item">
     <h2 class="post-item__title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
