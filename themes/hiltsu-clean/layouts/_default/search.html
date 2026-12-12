@@ -10,7 +10,7 @@
 <noscript>{{ i18n "searchNoScript" }}</noscript>
 {{ $entries := slice }}
 {{ range where .Site.RegularPages "Section" "posts" }}
-{{ $entries = $entries | append (dict "title" .Title "url" .RelPermalink "summary" (.Summary | plainify | truncate 240) "body" (.Plain) "tags" (default (slice) .Params.tags) "archived" (eq .Params.status "archived")) }}
+{{ $entries = $entries | append (dict "title" .Title "url" .RelPermalink "summary" (.Summary | plainify | htmlUnescape | truncate 240) "body" (.Plain | htmlUnescape) "tags" (default (slice) .Params.tags) "archived" (eq .Params.status "archived")) }}
 {{ end }}
 <script type="application/json" id="search-data">{{ $entries | jsonify | safeJS }}</script>
 <script defer src="{{ "js/search.js" | absURL }}"></script>
