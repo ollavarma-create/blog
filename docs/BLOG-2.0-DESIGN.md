@@ -16,3 +16,18 @@ The archive groups posts by publication year, separately for each language. Draf
 
 ## Subsequent phases
 Search (Pagefind), featured posts, categories, localized content types, editorial review dates, RSS and related-post archive filtering, accessibility and metadata validation. No article should be deleted solely as part of this migration.
+
+## Phase 2 — editorial presentation
+The archive uses compact responsive rows. Archived articles are excluded from related-post recommendations. RSS, taxonomy listings and chronological previous/next navigation still need explicit review.
+
+Optional post metadata (YAML):
+
+```yaml
+featured: true
+contentType: experimental-research
+status: active
+```
+
+Supported content types: experimental-research, technical-documentation, case-study, literature-review, concept-design, essay, personal-reflection, tutorial, opinion. Labels are localized in the two i18n files. Existing articles are not automatically classified. The home page displays up to three featured active posts, newest first; they also remain in the chronological list. The featured section is hidden if no articles are selected.
+
+Check the archive on desktop and mobile, temporarily set featured and contentType on an existing post, verify both languages, then remove temporary metadata if desired. Build and browser verification are required before merging.
