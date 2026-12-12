@@ -1,8 +1,17 @@
 ---
-title: "Water Kefir: The Ancient Probiotic Elixir Perfect for Celebrations (and Everyday Wellness)"
+title: 'Water Kefir: The Ancient Probiotic Elixir Perfect for Celebrations (and Everyday Wellness)'
 date: 2025-04-28
-tags: ["probiotics", "kefir", "health", "microbiome"]
-summary: "In the theoretical background of this thesis literature related to emotions, the feelings of social presence and awareness are key to the low-threshold activities carried out by experience experts. Online interaction with the help of information technology requires the digitalization and transfer of emotional factors through digital networks."
+tags:
+- probiotics
+- kefir
+- health
+- microbiome
+summary: In the theoretical background of this thesis literature related to emotions, the feelings of social presence and awareness are key to the low-threshold activities carried out by experience experts. Online interaction with the help of information technology requires the digitalization and transfer of emotional factors through digital networks.
+categories:
+- society
+contentType: essay
+featured: false
+status: active
 ---
 
 # Water Kefir: The Ancient Probiotic Elixir Perfect for Celebrations (and Everyday Wellness)

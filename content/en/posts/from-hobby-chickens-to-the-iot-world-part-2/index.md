@@ -1,9 +1,27 @@
 ---
-title: "From Hobby Chickens to the IoT World — Part 2"
+title: From Hobby Chickens to the IoT World — Part 2
 date: 2024-11-25
-summary: "Monitor HVAC performance with BME280 sensors, MQTT, InfluxDB, and Grafana. Learn how to detect anomalies like sauna heat spikes, filter clogs, and frost protection cycling. Real data from a Finnish home over one year."
-tags: ["hvac", "innovation", "esp32", "iot", "lifestory", "bme280", "mqtt", "grafana", "influxdb", "sensors", "homemonitoring", "predictive-maintenance", "air-quality"]
+summary: Monitor HVAC performance with BME280 sensors, MQTT, InfluxDB, and Grafana. Learn how to detect anomalies like sauna heat spikes, filter clogs, and frost protection cycling. Real data from a Finnish home over one year.
+tags:
+- hvac
+- innovation
+- esp32
+- iot
+- lifestory
+- bme280
+- mqtt
+- grafana
+- influxdb
+- sensors
+- homemonitoring
+- predictive-maintenance
+- air-quality
 draft: false
+categories:
+- engineering
+contentType: case-study
+featured: false
+status: active
 ---
 
 ### From Hobby Chickens to the IoT World — Part 2

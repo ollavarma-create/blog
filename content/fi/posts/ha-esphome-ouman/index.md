@@ -1,20 +1,25 @@
 ---
-title: "Ouman EH-203 – vanhasta lämmönsäätimestä osaksi älykotia"
+title: Ouman EH-203 – vanhasta lämmönsäätimestä osaksi älykotia
 date: 2026-12-02
 draft: false
-translationKey: "ouman-esphome-homeassistant"
-summary: "Ouman EH-203:n integrointi Home Assistantiin avoimen lähdekoodin ESPHome-komponentilla ilman Modbus-korttia tai pilvipalvelua."
+translationKey: ouman-esphome-homeassistant
+summary: Ouman EH-203:n integrointi Home Assistantiin avoimen lähdekoodin ESPHome-komponentilla ilman Modbus-korttia tai pilvipalvelua.
 tags:
-  - Ouman
-  - EH-203
-  - ESPHome
-  - ESP32
-  - ESP8266
-  - Home Assistant
-  - RS-232
-  - Kaukolämpö
-  - Reverse engineering
-  - Ennakoiva kunnossapito
+- Ouman
+- EH-203
+- ESPHome
+- ESP32
+- ESP8266
+- Home Assistant
+- RS-232
+- Kaukolämpö
+- Reverse engineering
+- Ennakoiva kunnossapito
+categories:
+- engineering
+contentType: technical-documentation
+featured: true
+status: active
 ---
 
 

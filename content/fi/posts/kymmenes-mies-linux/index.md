@@ -1,9 +1,20 @@
 ---
-title: "Kymmenes mies, kriisipuhelin ja tekoälyn hiljainen valta"
+title: Kymmenes mies, kriisipuhelin ja tekoälyn hiljainen valta
 date: 2026-11-06
 draft: false
-translationKey: "kymmenes-mies-kriisipuhelin-ai"
-tags: ["tekoäly", "filosofia", "emansipaatio", "parviäly", "kriisityö"]
+translationKey: kymmenes-mies-kriisipuhelin-ai
+tags:
+- tekoäly
+- filosofia
+- emansipaatio
+- parviäly
+- kriisityö
+categories:
+- human-ai
+- engineering
+contentType: personal-reflection
+featured: false
+status: active
 ---
 
 # Kymmenes mies, kriisipuhelin ja tekoälyn hiljainen valta

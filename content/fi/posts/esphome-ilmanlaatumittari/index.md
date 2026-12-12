@@ -1,10 +1,22 @@
 ---
-title: "Ilmanlaatumittari ESPHomella: mitä opin, kun näyttö ei totellutkaan"
+title: 'Ilmanlaatumittari ESPHomella: mitä opin, kun näyttö ei totellutkaan'
 date: 2026-10-30
 draft: false
-tags: ["ESPHome", "Home Assistant", "ESP32", "DIY", "IoT", "C++", "Kosketusnäyttö"]
-summary: "Rakensin ESP32-pohjaisen ilmanlaatumittarin, jossa on kosketusnäyttö ja integraatio Home Assistanttiin. Tässä kahdeksan käytännön oppia, jotka säästävät aikaasi, kun taistelet ESPHomen näyttölogiikan, kosketustapahtumien ja C++-API:n kanssa."
-translationKey: "air-quality-monitor-esphome"
+tags:
+- ESPHome
+- Home Assistant
+- ESP32
+- DIY
+- IoT
+- C++
+- Kosketusnäyttö
+summary: Rakensin ESP32-pohjaisen ilmanlaatumittarin, jossa on kosketusnäyttö ja integraatio Home Assistanttiin. Tässä kahdeksan käytännön oppia, jotka säästävät aikaasi, kun taistelet ESPHomen näyttölogiikan, kosketustapahtumien ja C++-API:n kanssa.
+translationKey: air-quality-monitor-esphome
+categories:
+- engineering
+contentType: technical-documentation
+featured: false
+status: active
 ---
 
 

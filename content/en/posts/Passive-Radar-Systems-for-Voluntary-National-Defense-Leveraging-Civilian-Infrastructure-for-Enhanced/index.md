@@ -1,8 +1,22 @@
 ---
-title: "Passive Radar Systems for Voluntary National Defense: Leveraging Civilian Infrastructure for Enhanced Situational Awareness"
+title: 'Passive Radar Systems for Voluntary National Defense: Leveraging Civilian Infrastructure for Enhanced Situational Awareness'
 date: 2025-07-15
-tags: ["radar", "defence", "civilian-infrastructure", "amateur-radio", "ham-radio", "situational-awareness", "open-source-defense", "community-security"]
-summary: "Explore how passive radar systems — powered by civilian infrastructure and amateur radio networks — can empower voluntary national defense through cost-effective, decentralized situational awareness. Learn how the global ham radio community’s technical heritage and public service ethos can support modern resilience strategies."
+tags:
+- radar
+- defence
+- civilian-infrastructure
+- amateur-radio
+- ham-radio
+- situational-awareness
+- open-source-defense
+- community-security
+summary: Explore how passive radar systems — powered by civilian infrastructure and amateur radio networks — can empower voluntary national defense through cost-effective, decentralized situational awareness. Learn how the global ham radio community’s technical heritage and public service ethos can support modern resilience strategies.
+categories:
+- engineering
+- society
+contentType: concept-design
+featured: false
+status: active
 ---
 
 # Passive Radar Systems for Voluntary National Defense: Leveraging Civilian Infrastructure for Enhanced Situational Awareness

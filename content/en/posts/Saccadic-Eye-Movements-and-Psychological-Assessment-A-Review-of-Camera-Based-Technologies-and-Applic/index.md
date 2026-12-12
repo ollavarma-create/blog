@@ -1,20 +1,25 @@
 ---
-title: "Saccadic Eye Movements and Psychological Assessment: A Review of Camera-Based Technologies and Application Feasibility"
+title: 'Saccadic Eye Movements and Psychological Assessment: A Review of Camera-Based Technologies and Application Feasibility'
 date: 2025-06-28
-tags: [
-  "eye-tracking",
-  "saccadic-eye-movements",
-  "psychological-assessment",
-  "mental-health-tech",
-  "computer-vision",
-  "biometrics",
-  "wearable-technology",
-  "stress-detection",
-  "human-computer-interaction",
-  "ai-health"
-]
-summary: "A research-based review of using consumer-grade cameras (smartphones, webcams, and VR/AR headsets) to measure saccadic eye movements as biomarkers of cognitive load, stress, and mental health, including feasibility, technical limitations, and application potential in psychotherapy and workplace monitoring."
+tags:
+- eye-tracking
+- saccadic-eye-movements
+- psychological-assessment
+- mental-health-tech
+- computer-vision
+- biometrics
+- wearable-technology
+- stress-detection
+- human-computer-interaction
+- ai-health
+summary: A research-based review of using consumer-grade cameras (smartphones, webcams, and VR/AR headsets) to measure saccadic eye movements as biomarkers of cognitive load, stress, and mental health, including feasibility, technical limitations, and application potential in psychotherapy and workplace monitoring.
 draft: false
+categories:
+- human-ai
+- society
+contentType: literature-review
+featured: false
+status: active
 ---
 
 # Saccadic Eye Movements and Psychological Assessment: A Review of Camera-Based Technologies and Application Feasibility

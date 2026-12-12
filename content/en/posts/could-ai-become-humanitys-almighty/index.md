@@ -1,31 +1,35 @@
 ---
-title: "Could AI Become Humanity's Almighty? The Neuroscience of a Quiet Surrender"
-slug: "could-ai-become-humanitys-almighty"
+title: Could AI Become Humanity's Almighty? The Neuroscience of a Quiet Surrender
+slug: could-ai-become-humanitys-almighty
 date: 2026-05-02
 lastmod: 2026-05-02
 draft: false
-author: "Jari Hiltunen"
-description: "An evidence-based look at whether AI could acquire authority over human life — and on what timeline. Drawing on neuroscience, cognitive psychology, and recent LLM research, the answer is less dramatic, and arrives sooner, than science fiction suggests."
-summary: "Will AI rule humanity? Probably not the way the films imagine. The mechanism is dependence, not compulsion — and the neural data on GPS, smartphones, and LLMs suggest the surrender is already well underway."
+author: Jari Hiltunen
+description: An evidence-based look at whether AI could acquire authority over human life — and on what timeline. Drawing on neuroscience, cognitive psychology, and recent LLM research, the answer is less dramatic, and arrives sooner, than science fiction suggests.
+summary: Will AI rule humanity? Probably not the way the films imagine. The mechanism is dependence, not compulsion — and the neural data on GPS, smartphones, and LLMs suggest the surrender is already well underway.
 tags:
-  - AI
-  - LLM
-  - AGI
-  - neuroscience
-  - cognitive-psychology
-  - philosophy
-  - cognitive-offloading
-  - digital-amnesia
+- AI
+- LLM
+- AGI
+- neuroscience
+- cognitive-psychology
+- philosophy
+- cognitive-offloading
+- digital-amnesia
+- AI & Society
 categories:
-  - AI & Society
+- human-ai
 keywords:
-  - AI almighty
-  - cognitive offloading
-  - LLM critical thinking
-  - GPS hippocampus
-  - Google effect
-  - digital amnesia
+- AI almighty
+- cognitive offloading
+- LLM critical thinking
+- GPS hippocampus
+- Google effect
+- digital amnesia
 toc: true
+contentType: essay
+featured: false
+status: active
 ---
 
 The provocative question — could artificial intelligence one day become humanity's *almighty*, a digital authority directing our beliefs, choices, and lives — usually arrives wrapped in science-fiction imagery. Robotic overlords. Sentient supercomputers. *The Matrix*. The more interesting and probably more accurate scenario is far less dramatic: control through dependence, not compulsion. And by every measurable indicator from neuroscience and cognitive psychology, that surrender is already in motion.

@@ -1,9 +1,25 @@
 ---
-title: "From Hobby Chickens to the IoT World — Part 1"
+title: From Hobby Chickens to the IoT World — Part 1
 date: 2024-11-12
-summary: "How a garden snail problem led to keeping summer chickens, building a winter-proof coop, and automating the chicken door with a Raspberry Pi, 433 MHz remote control, and MQTT. The unexpected journey from psychology observations to IoT innovations."
-tags: ["hobbies", "iot", "chickens", "psychology", "lifestory", "automation", "raspberrypi", "mqtt", "433mhz", "python", "coop-automation"]
+summary: How a garden snail problem led to keeping summer chickens, building a winter-proof coop, and automating the chicken door with a Raspberry Pi, 433 MHz remote control, and MQTT. The unexpected journey from psychology observations to IoT innovations.
+tags:
+- hobbies
+- iot
+- chickens
+- psychology
+- lifestory
+- automation
+- raspberrypi
+- mqtt
+- 433mhz
+- python
+- coop-automation
 draft: false
+categories:
+- engineering
+contentType: case-study
+featured: false
+status: active
 ---
 
 While Gentoo Linux updates itself, I thought I’d take a moment to write about some of my upcoming projects.

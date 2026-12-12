@@ -1,8 +1,24 @@
 ---
-title: "Puettava älykkyys"
+title: Puettava älykkyys
 date: 2023-09-25
-tags: ["tens-laitteet", "kivunlievitys", "älykkyys", "wearables", "lääketiede", "lääkkeetön hoito", "innovointi", "Omron TENS", "CE0197", "terveyshoito"]
-summary: "Tarkastelen Omron TENS-laitetta ja sen käyttömahdollisuuksia kivun lievittämiseen lääkkeetön tavalla. Artikkelissa selvitän laitteen toimintaperiaatteita, patentteja, käyttövaatimuksia ja mahdollisuuksia sen integroinnille tietokoneeseen tai älypuhelimelle."
+tags:
+- tens-laitteet
+- kivunlievitys
+- älykkyys
+- wearables
+- lääketiede
+- lääkkeetön hoito
+- innovointi
+- Omron TENS
+- CE0197
+- terveyshoito
+summary: Tarkastelen Omron TENS-laitetta ja sen käyttömahdollisuuksia kivun lievittämiseen lääkkeetön tavalla. Artikkelissa selvitän laitteen toimintaperiaatteita, patentteja, käyttövaatimuksia ja mahdollisuuksia sen integroinnille tietokoneeseen tai älypuhelimelle.
+categories:
+- engineering
+- society
+contentType: literature-review
+featured: false
+status: active
 ---
 
 # Johdanto

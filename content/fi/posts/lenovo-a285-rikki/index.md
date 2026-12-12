@@ -1,21 +1,26 @@
 ---
-title: "Kuinka Linux selviää vakavasta muistiviasta: Diagnostiikka ja virheenkäsittely"
-translationKey: "lenovo-a285-memory-error"
+title: 'Kuinka Linux selviää vakavasta muistiviasta: Diagnostiikka ja virheenkäsittely'
+translationKey: lenovo-a285-memory-error
 date: 2026-05-17
 draft: false
 tags:
-  - linux
-  - fedora
-  - hardware
-  - troubleshooting
-  - memory
-  - btrfs  
-  - vianetsintä
-  - windows
-  - lenovo
-  - solderedram
-  - luks2 
-summary: "Kokemusperäinen kertomus siitä, kuinka Fedora 44 ja BTRFS selviytyvät vakavasta RAM-muistin viasta. Diagnostiikan vaiheet ja kernelin virheenkäsittelyn mekanismit."
+- linux
+- fedora
+- hardware
+- troubleshooting
+- memory
+- btrfs
+- vianetsintä
+- windows
+- lenovo
+- solderedram
+- luks2
+summary: Kokemusperäinen kertomus siitä, kuinka Fedora 44 ja BTRFS selviytyvät vakavasta RAM-muistin viasta. Diagnostiikan vaiheet ja kernelin virheenkäsittelyn mekanismit.
+categories:
+- engineering
+contentType: case-study
+featured: false
+status: active
 ---
 
 ## Johdanto

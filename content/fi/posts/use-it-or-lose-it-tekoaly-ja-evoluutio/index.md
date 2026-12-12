@@ -1,8 +1,25 @@
 ---
-title: "Use it or Lose it – Ihmisen, tekoälyn ja evoluution risteyskohdassa"
+title: Use it or Lose it – Ihmisen, tekoälyn ja evoluution risteyskohdassa
 date: 2025-09-21
-tags: ["terveys", "hormonit", "kilpirauhanen", "mielenterveys", "ravitsemus", "tekoäly", "neurotekniikka", "yhteiskuntatekniikka", "parviäly", "algoritmien hallinta", "inhimillinen osallistuminen", "evoluutio"]
-summary: "Nopea kehitys neuroverkkojen alalla ja tekoälyn voimakas nousu ovat tuoneet mukanaan perustavanlaatuisia kysymyksiä ihmiskunnan asemasta. Tässä artikkelissa tarkastellaan, miten tekoäly muuttaa ihmisen aivojen ja yhteiskunnan toimintatapoja, ja miten yhteiskunta voi hallita tätä muutosta yhdistämällä teknologian ja ihmisen kyvyn itsenäiseen ajatteluun ja osallistumiseen."
+tags:
+- terveys
+- hormonit
+- kilpirauhanen
+- mielenterveys
+- ravitsemus
+- tekoäly
+- neurotekniikka
+- yhteiskuntatekniikka
+- parviäly
+- algoritmien hallinta
+- inhimillinen osallistuminen
+- evoluutio
+summary: Nopea kehitys neuroverkkojen alalla ja tekoälyn voimakas nousu ovat tuoneet mukanaan perustavanlaatuisia kysymyksiä ihmiskunnan asemasta. Tässä artikkelissa tarkastellaan, miten tekoäly muuttaa ihmisen aivojen ja yhteiskunnan toimintatapoja, ja miten yhteiskunta voi hallita tätä muutosta yhdistämällä teknologian ja ihmisen kyvyn itsenäiseen ajatteluun ja osallistumiseen.
+categories:
+- human-ai
+contentType: essay
+featured: false
+status: active
 ---
 
 # Use it or Lose it – Ihmisen, tekoälyn ja evoluution risteyskohdassa

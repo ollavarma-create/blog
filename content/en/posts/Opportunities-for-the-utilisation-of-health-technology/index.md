@@ -1,8 +1,22 @@
 ---
-title: "Opportunities for the Utilisation of Health Technology: TENS Devices in Pain Management"
+title: 'Opportunities for the Utilisation of Health Technology: TENS Devices in Pain Management'
 date: 2025-05-22
-tags: ["TENS", "pain relief", "health technology", "medical devices", "innovation", "CE marking", "electronic stimulators", "home healthcare"]
-summary: "An exploration of the Omron TENS device (CE0197) for pain relief, including its regulatory compliance, physiological mechanisms, practical testing, and potential for integration with digital health tools."
+tags:
+- TENS
+- pain relief
+- health technology
+- medical devices
+- innovation
+- CE marking
+- electronic stimulators
+- home healthcare
+summary: An exploration of the Omron TENS device (CE0197) for pain relief, including its regulatory compliance, physiological mechanisms, practical testing, and potential for integration with digital health tools.
+categories:
+- engineering
+- society
+contentType: literature-review
+featured: false
+status: active
 ---
 
 # Opportunities for the utilisation of health technology

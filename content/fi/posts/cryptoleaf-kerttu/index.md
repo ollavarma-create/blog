@@ -1,11 +1,26 @@
 ---
-title: "Ripaus tassun taikaa – kun joulukortista tuli steganografian kenttäkoe"
+title: Ripaus tassun taikaa – kun joulukortista tuli steganografian kenttäkoe
 date: 2026-12-04
 draft: false
 translationkey: cryptoleaf-kerttu
-description: "Tekoälyllä luotu Kertun joulukortti, Cryptoleafilla piilotettu jouluruno ja yllättävä havainto steganografian kestävyydestä Facebookin ja WhatsAppin kuvankäsittelyssä."
-tags: ["Cryptoleaf", "Steganografia", "DWT", "Tekoäly", "ChatGPT", "Joulu", "Facebook", "WhatsApp"]
-categories: ["Projektit", "Teknologia"]
+description: Tekoälyllä luotu Kertun joulukortti, Cryptoleafilla piilotettu jouluruno ja yllättävä havainto steganografian kestävyydestä Facebookin ja WhatsAppin kuvankäsittelyssä.
+tags:
+- Cryptoleaf
+- Steganografia
+- DWT
+- Tekoäly
+- ChatGPT
+- Joulu
+- Facebook
+- WhatsApp
+- Projektit
+- Teknologia
+categories:
+- engineering
+- research
+contentType: case-study
+featured: false
+status: active
 ---
 
 ## Kaikki alkoi joulukoristeesta

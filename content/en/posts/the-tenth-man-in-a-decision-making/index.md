@@ -1,8 +1,18 @@
 ---
-title: "The Tenth Man in Decision-Making: Divergent Thinking Tools to Prevent Groupthink"
+title: 'The Tenth Man in Decision-Making: Divergent Thinking Tools to Prevent Groupthink'
 date: 2025-07-08
-tags: ["decision-making", "groupthink", "red teaming", "cognitive bias", "innovation"]
-summary: "Exploring the 'Tenth Man' principle from Jewish tradition and its modern applications in decision-making, including pre-mortems, red teaming, Six Thinking Hats, and reverse brainstorming."
+tags:
+- decision-making
+- groupthink
+- red teaming
+- cognitive bias
+- innovation
+summary: Exploring the 'Tenth Man' principle from Jewish tradition and its modern applications in decision-making, including pre-mortems, red teaming, Six Thinking Hats, and reverse brainstorming.
+categories:
+- human-ai
+contentType: essay
+featured: false
+status: active
 ---
 
 # The Tenth Man in Decision-Making: Forcing Divergent Thinking to Avoid Catastrophic Failures

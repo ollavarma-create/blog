@@ -1,21 +1,26 @@
 ---
-title: "Kun salainen viesti ei suostunut katoamaan"
+title: Kun salainen viesti ei suostunut katoamaan
 date: 2026-12-09
 draft: false
 translationkey: crytpleaf-studyday091226
-slug: "cryptoleaf-steganografiatutkimus"
-description: "Kuinka Windowsin päivittämisestä ja keltaisesta korostuskynästä käynnistyi tuhansien kokeiden steganografiatutkimus yhteistyössä tekoälyn kanssa."
+slug: cryptoleaf-steganografiatutkimus
+description: Kuinka Windowsin päivittämisestä ja keltaisesta korostuskynästä käynnistyi tuhansien kokeiden steganografiatutkimus yhteistyössä tekoälyn kanssa.
 tags:
-  - Cryptoleaf
-  - Steganografia
-  - Tekoäly
-  - ChatGPT
-  - DWT
-  - QIM
-  - Tutkimus
+- Cryptoleaf
+- Steganografia
+- Tekoäly
+- ChatGPT
+- DWT
+- QIM
+- Tutkimus
+- Teknologia
+- Ohjelmistokehitys
 categories:
-  - Teknologia
-  - Ohjelmistokehitys
+- engineering
+- research
+contentType: experimental-research
+featured: true
+status: active
 ---
 
 # Kun salainen viesti ei suostunut katoamaan – keltaisesta korostuskynästä steganografiatutkimukseen

@@ -1,8 +1,19 @@
 ---
-title: "Environmental Sensitivities and Housing Health: Current Understanding, Treatment, and Future Monitoring Strategies"
+title: 'Environmental Sensitivities and Housing Health: Current Understanding, Treatment, and Future Monitoring Strategies'
 date: 2025-07-08
-tags: ["environment", "sensitivity", "health", "psychology", "indoor-air-quality", "housing-health"]
-summary: "This report examines environmental sensitivities linked to mold, electromagnetic fields, and VOCs in housing. It explores ventilation standards, Finnish/EU regulations, dust exposure, and proposes sensor-based monitoring systems for proactive public health interventions."
+tags:
+- environment
+- sensitivity
+- health
+- psychology
+- indoor-air-quality
+- housing-health
+summary: This report examines environmental sensitivities linked to mold, electromagnetic fields, and VOCs in housing. It explores ventilation standards, Finnish/EU regulations, dust exposure, and proposes sensor-based monitoring systems for proactive public health interventions.
+categories:
+- society
+contentType: literature-review
+featured: false
+status: active
 ---
 
 # Environmental Sensitivities and Housing Health: Current Understanding, Treatment, and Future Monitoring Strategies

@@ -1,8 +1,21 @@
 ---
-title: "Summary and reflections from the book There are many of us — The psychological foundations of personality"
+title: Summary and reflections from the book There are many of us — The psychological foundations of personality
 date: 2025-07-03
-tags: ["psychology", "personality theory", "trait psychology", "self-efficacy", "sense of coherence", "optimism", "coping strategies", "translations"]
-summary: "A reflective summary of key psychological concepts from 'There are many of us — The psychological foundations of personality,' covering trait theory, self-efficacy, sense of coherence, optimism, and coping strategies — with practical implications for personal development and behavior."
+tags:
+- psychology
+- personality theory
+- trait psychology
+- self-efficacy
+- sense of coherence
+- optimism
+- coping strategies
+- translations
+summary: A reflective summary of key psychological concepts from 'There are many of us — The psychological foundations of personality,' covering trait theory, self-efficacy, sense of coherence, optimism, and coping strategies — with practical implications for personal development and behavior.
+categories:
+- human-ai
+contentType: personal-reflection
+featured: false
+status: active
 ---
 
 # Summary and reflections from the book There are many of us — The psychological foundations of personality

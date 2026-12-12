@@ -1,19 +1,25 @@
 ---
-title: "Why Windows 11 Feels Slower Than Linux: A Technical Exploration"
+title: 'Why Windows 11 Feels Slower Than Linux: A Technical Exploration'
 date: 2024-11-15
-tags: 
-- performance 
-- networking 
-- Windows 11 
+tags:
+- performance
+- networking
+- Windows 11
 - Linux -
-- Wireshark 
-- telemetry 
-- system resources 
-- TCP/IP 
+- Wireshark
+- telemetry
+- system resources
+- TCP/IP
 - background processes
 - cloud services
-summary: "This article explores why Windows 11 feels slower than Linux for everyday browsing, using a controlled virtualized test environment and Wireshark network analysis. Key findings show that Windows 11 generates significant background network traffic due to telemetry, cloud integration, and update services, while Linux Mint remains leaner and more responsive. The analysis also highlights differences in networking stack efficiency, system resource management, and even shutdown behavior, with Windows continuing to communicate with Microsoft servers until the very end. The conclusion suggests Linux may be a better choice for network-heavy workloads and overall speed."
+summary: This article explores why Windows 11 feels slower than Linux for everyday browsing, using a controlled virtualized test environment and Wireshark network analysis. Key findings show that Windows 11 generates significant background network traffic due to telemetry, cloud integration, and update services, while Linux Mint remains leaner and more responsive. The analysis also highlights differences in networking stack efficiency, system resource management, and even shutdown behavior, with Windows continuing to communicate with Microsoft servers until the very end. The conclusion suggests Linux may be a better choice for network-heavy workloads and overall speed.
 draft: false
+categories:
+- engineering
+- research
+contentType: case-study
+featured: false
+status: active
 ---
 In recent months, I noticed a peculiar difference in performance while using Firefox on LinkedIn: it ran noticeably faster on a Linux.
 

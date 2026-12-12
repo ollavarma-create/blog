@@ -1,34 +1,38 @@
 ---
-title: "Ouman EH-203 Manager – a new lease of life for an old heating controller"
-subtitle: "From reverse engineering an RS-232 protocol to an open-source management application"
+title: Ouman EH-203 Manager – a new lease of life for an old heating controller
+subtitle: From reverse engineering an RS-232 protocol to an open-source management application
 date: 2026-11-30
 draft: false
 translation-key: ouman-eh203-manager
-description: "Ouman EH-203 Manager is an open-source Linux and Windows application for monitoring, managing, backing up and restoring an old heating controller without a Modbus card or cloud services."
-summary: "Investigating an undocumented serial communication protocol led to the development of a modern management application. Working technology does not need to be replaced simply because of its age."
+description: Ouman EH-203 Manager is an open-source Linux and Windows application for monitoring, managing, backing up and restoring an old heating controller without a Modbus card or cloud services.
+summary: Investigating an undocumented serial communication protocol led to the development of a modern management application. Working technology does not need to be replaced simply because of its age.
 categories:
-  - Electronics
-  - Software development
-  - Home automation
+- engineering
 tags:
-  - Ouman
-  - EH-203
-  - RS-232
-  - reverse engineering
-  - Python
-  - PySide6
-  - Linux
-  - Windows
-  - open source
-  - artificial intelligence
-  - sustainability
+- Ouman
+- EH-203
+- RS-232
+- reverse engineering
+- Python
+- PySide6
+- Linux
+- Windows
+- open source
+- artificial intelligence
+- sustainability
+- Electronics
+- Software development
+- Home automation
 series:
-  - "Ouman EH-203 integration"
+- Ouman EH-203 integration
 cover:
-  image: "ouman-eh203-social-preview-en.jpg"
-  alt: "Ouman EH-203 Manager"
-  caption: "An old heating controller and a modern management application – AI-generated illustration."
+  image: ouman-eh203-social-preview-en.jpg
+  alt: Ouman EH-203 Manager
+  caption: An old heating controller and a modern management application – AI-generated illustration.
 toc: true
+contentType: technical-documentation
+featured: false
+status: active
 ---
 
 ## Working technology does not need to be replaced simply because of its age

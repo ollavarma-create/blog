@@ -1,8 +1,22 @@
 ---
-title: "Kilpirauhasen toimintaa"
+title: Kilpirauhasen toimintaa
 date: 2022-05-23
-tags: ["hormonit", "psykologia", "endokrinologia", "kilpirauhanen", "aivot", "energia", "homeostasia", "käytännön tieto", "tieteellinen perustelu"]
-summary: "Kilpirauhasen toiminta ja sen vaikutus aivoihin, energiaan ja elämän tasapainoon – yksinkertaistettu tieto, jota voi hyödyntää opiskelussa ja arvioinnissa."
+tags:
+- hormonit
+- psykologia
+- endokrinologia
+- kilpirauhanen
+- aivot
+- energia
+- homeostasia
+- käytännön tieto
+- tieteellinen perustelu
+summary: Kilpirauhasen toiminta ja sen vaikutus aivoihin, energiaan ja elämän tasapainoon – yksinkertaistettu tieto, jota voi hyödyntää opiskelussa ja arvioinnissa.
+categories:
+- society
+contentType: essay
+featured: false
+status: active
 ---
 
 # Kilpirauhasen toiminta

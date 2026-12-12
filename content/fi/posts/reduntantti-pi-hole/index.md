@@ -1,9 +1,20 @@
 ---
-title: "Miten rakennetaan redundantti Pi-hole-varapalvelin lähiverkkoon"
+title: Miten rakennetaan redundantti Pi-hole-varapalvelin lähiverkkoon
 date: 2026-10-27
 draft: false
-tags: ["Pi-hole", "DNS", "Verkko", "Docker", "Raspberry Pi", "Tietoturva"]
-description: "Opas Pi-holen varapalvelimen pystyttämiseen Dockerilla, tietojen synkronointiin NebulaSyncillä ja tietoturvallisten DNS-palvelimien valintaan."
+tags:
+- Pi-hole
+- DNS
+- Verkko
+- Docker
+- Raspberry Pi
+- Tietoturva
+description: Opas Pi-holen varapalvelimen pystyttämiseen Dockerilla, tietojen synkronointiin NebulaSyncillä ja tietoturvallisten DNS-palvelimien valintaan.
+categories:
+- engineering
+contentType: tutorial
+featured: false
+status: active
 ---
 
 # Miten rakennetaan redundantti Pi-hole-varapalvelin lähiverkkoon

@@ -1,8 +1,8 @@
 ---
-title: "Stevenson Shield for ESP32 LoRaWAN Weather Station — Parametric 3D-Printed Enclosure"
+title: Stevenson Shield for ESP32 LoRaWAN Weather Station — Parametric 3D-Printed Enclosure
 date: 2026-05-05
 draft: false
-description: "A parametric 3D-printed Stevenson shield for an ESP32-based LoRaWAN weather station. Includes a BME280 sensor, RFM95W LoRa module, 18650 battery, MPPT solar charging, and an adjustable solar panel mount."
+description: A parametric 3D-printed Stevenson shield for an ESP32-based LoRaWAN weather station. Includes a BME280 sensor, RFM95W LoRa module, 18650 battery, MPPT solar charging, and an adjustable solar panel mount.
 tags:
 - esp32
 - lorawan
@@ -12,6 +12,11 @@ tags:
 - embedded
 - petg
 - stevenson-shield
+categories:
+- engineering
+contentType: technical-documentation
+featured: false
+status: active
 ---
 
 This is the **enclosure for my ESP32-based LoRaWAN weather station project**. Ultra Low Power electronics, firmware (C++), schematics, and build instructions can be found in the [LoRaWAN repository](https://github.com/ollavarma-create/lorawan).

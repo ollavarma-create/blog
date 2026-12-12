@@ -1,8 +1,25 @@
 ---
-title: "LoRaWAN Outdoor Sensor Half-Year Checkup"
+title: LoRaWAN Outdoor Sensor Half-Year Checkup
 date: 2026-10-29
-tags: [lorawan, ulp, esp32, sensors, bme280, ultra-low-power, solarpanels, diy,chirpstack,influxdb, home-assistant]
-summary: "A six-month field report on a DIY ultra-low-power ESP32 LoRaWAN weather sensor: stable solar-powered operation, only 0.026 V battery drop since April, and lessons learned on payload design and sensor placement."
+tags:
+- lorawan
+- ulp
+- esp32
+- sensors
+- bme280
+- ultra-low-power
+- solarpanels
+- diy
+- chirpstack
+- influxdb
+- home-assistant
+summary: 'A six-month field report on a DIY ultra-low-power ESP32 LoRaWAN weather sensor: stable solar-powered operation, only 0.026 V battery drop since April, and lessons learned on payload design and sensor placement.'
+categories:
+- engineering
+- research
+contentType: case-study
+featured: false
+status: active
 ---
 
 # TL;DR

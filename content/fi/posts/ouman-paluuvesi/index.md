@@ -1,30 +1,34 @@
 ---
-title: "Kun lämpökeskus alkaa kertoa tarinaansa – Ouman EH-203 ja käyttöveden käyttäytyminen"
+title: Kun lämpökeskus alkaa kertoa tarinaansa – Ouman EH-203 ja käyttöveden käyttäytyminen
 date: 2026-12-04
 draft: false
-description: "Ouman EH-203:n, ESPHomen, Home Assistantin ja InfluxDB:n avulla tutkitaan lämpimän käyttöveden säätöä, ennakointimittausta ja kiertovesipumpun vaikutusta lämpötiloihin."
-slug: "ouman-eh203-kayttoveden-monitorointi"
+description: Ouman EH-203:n, ESPHomen, Home Assistantin ja InfluxDB:n avulla tutkitaan lämpimän käyttöveden säätöä, ennakointimittausta ja kiertovesipumpun vaikutusta lämpötiloihin.
+slug: ouman-eh203-kayttoveden-monitorointi
 categories:
-  - Kotiautomaatio
-  - Rakennusautomaatio
+- engineering
 tags:
-  - Ouman EH-203
-  - ESPHome
-  - Home Assistant
-  - InfluxDB
-  - Kaukolämpö
-  - Grundfos
-  - Käyttövesi
-  - Säätötekniikka
-  - Energiatehokkuus
+- Ouman EH-203
+- ESPHome
+- Home Assistant
+- InfluxDB
+- Kaukolämpö
+- Grundfos
+- Käyttövesi
+- Säätötekniikka
+- Energiatehokkuus
+- Kotiautomaatio
+- Rakennusautomaatio
 keywords:
-  - Ouman EH-203
-  - LV kiertovesi
-  - käyttöveden ennakointimittaus
-  - kiertovesipumppu
-  - lämpimän käyttöveden säätö
-  - Home Assistant
-  - ESPHome
+- Ouman EH-203
+- LV kiertovesi
+- käyttöveden ennakointimittaus
+- kiertovesipumppu
+- lämpimän käyttöveden säätö
+- Home Assistant
+- ESPHome
+contentType: case-study
+featured: false
+status: active
 ---
 
 

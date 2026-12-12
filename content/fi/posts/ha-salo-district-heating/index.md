@@ -1,10 +1,20 @@
 ---
-title: "LämpöVahdista Home Assistantiin – kaukolämmön kulutusseuranta avoimella lähdekoodilla"
+title: LämpöVahdista Home Assistantiin – kaukolämmön kulutusseuranta avoimella lähdekoodilla
 date: 2026-11-25
 draft: false
 translation-key: salon-kaukolampo-integraatio
-description: "Salon Kaukolämmön LämpöVahti-rajapinnasta avoimen lähdekoodin Home Assistant -integraatioksi. Kehitystyön tuloksia, mittausdatan tutkimista ja kutsu testaajille."
-tags: ["Home Assistant", "Kaukolämpö", "Energiatehokkuus", "Open Source", "Python"]
+description: Salon Kaukolämmön LämpöVahti-rajapinnasta avoimen lähdekoodin Home Assistant -integraatioksi. Kehitystyön tuloksia, mittausdatan tutkimista ja kutsu testaajille.
+tags:
+- Home Assistant
+- Kaukolämpö
+- Energiatehokkuus
+- Open Source
+- Python
+categories:
+- engineering
+contentType: technical-documentation
+featured: false
+status: active
 ---
 
 Olen viime aikoina tutkinut kotini energiankulutusta ja mahdollisuuksia parantaa lämmityksen energiatehokkuutta Home Assistantin avulla. Ilmalämpöpumpun, ilmanvaihdon ja lämpötila-antureiden lisäksi kokonaisuudesta puuttui yksi olennainen tieto: kaukolämmön todellinen energiankulutus.

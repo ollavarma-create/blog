@@ -1,8 +1,23 @@
 ---
-title: "Kryptovaluutta perintösuunnittelun välineenä: Analyysi soveltuvuudesta ja riskeistä"
+title: 'Kryptovaluutta perintösuunnittelun välineenä: Analyysi soveltuvuudesta ja riskeistä'
 date: 2025-08-24
-tags: ["kryptot", "perintö", "omaisuus", "lakiesi", "suunnittelu", "riskit", "tulevaisuus", "eläke", "krypto", "perinnöt"]
-summary: "Tässä analyysissa tarkastellaan kryptovaluuttojen soveltuvuutta perintösuunnittelussa Suomessa. Artikkelissa arvioidaan riskejä, kuten avainmenetystä ja hallinnollisia haasteita, sekä ehdotetaan turvallisempia menetelmiä, kuten kryptotestamentin laatimista ja lakiasiantuntijan konsultointia."
+tags:
+- kryptot
+- perintö
+- omaisuus
+- lakiesi
+- suunnittelu
+- riskit
+- tulevaisuus
+- eläke
+- krypto
+- perinnöt
+summary: Tässä analyysissa tarkastellaan kryptovaluuttojen soveltuvuutta perintösuunnittelussa Suomessa. Artikkelissa arvioidaan riskejä, kuten avainmenetystä ja hallinnollisia haasteita, sekä ehdotetaan turvallisempia menetelmiä, kuten kryptotestamentin laatimista ja lakiasiantuntijan konsultointia.
+categories:
+- society
+contentType: literature-review
+featured: false
+status: active
 ---
 
 # Kryptovaluutta perintösuunnittelun välineenä: Analyysi soveltuvuudesta ja riskeistä

@@ -1,21 +1,24 @@
 ---
-title: "The Scientific Crisis of the LLM Era: Confabulation, Reproducibility, and the Erosion of Science"
-translation-key: "tieteen-eroosio-llm"
+title: 'The Scientific Crisis of the LLM Era: Confabulation, Reproducibility, and the Erosion of Science'
+translation-key: tieteen-eroosio-llm
 date: 2026-05-25
 draft: false
 tags:
-  - artificial intelligence
-  - science
-  - confabulation
-  - LLM
-  - reproducibility crisis
-  - open science
+- artificial intelligence
+- science
+- confabulation
+- LLM
+- reproducibility crisis
+- open science
+- future
 categories:
-  - artificial intelligence
-  - research
-  - future
-description: "How the scientific reproducibility crisis and large language model confabulation intertwine, and which new methods may restore the reliability of science?"
-summary: "Science is in transition: the reproducibility crisis and LLM confabulation threaten the reliability of knowledge. We explore the root causes of the problem and present solutions such as Proof-Carrying Papers and Schrödinger’s Machine."
+- research
+- human-ai
+description: How the scientific reproducibility crisis and large language model confabulation intertwine, and which new methods may restore the reliability of science?
+summary: 'Science is in transition: the reproducibility crisis and LLM confabulation threaten the reliability of knowledge. We explore the root causes of the problem and present solutions such as Proof-Carrying Papers and Schrödinger’s Machine.'
+contentType: essay
+featured: false
+status: active
 ---
 
 Report AI assistant: Qwen3.6-Plus Deep Research.

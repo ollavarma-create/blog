@@ -1,8 +1,23 @@
 ---
-title: "Fear, Pressure, and Public Health: An Ethical Review of Behavior Change Messaging in Western Societies"
+title: 'Fear, Pressure, and Public Health: An Ethical Review of Behavior Change Messaging in Western Societies'
 date: 2025-05-30
-tags: ["public health ethics", "behavior change messaging", "fear appeals", "obesity stigma", "epigenetics", "telomere biology", "psychosocial stress", "iatrogenic obesity", "Finland case study", "health communication"]
-summary: "An ethical review of fear-based public health messaging, examining how stigma, data gaps, and neurobiology may undermine health outcomes — with Finland as a case study. Advocates for trauma-informed, systemic, and scientifically transparent approaches to behavior change."
+tags:
+- public health ethics
+- behavior change messaging
+- fear appeals
+- obesity stigma
+- epigenetics
+- telomere biology
+- psychosocial stress
+- iatrogenic obesity
+- Finland case study
+- health communication
+summary: An ethical review of fear-based public health messaging, examining how stigma, data gaps, and neurobiology may undermine health outcomes — with Finland as a case study. Advocates for trauma-informed, systemic, and scientifically transparent approaches to behavior change.
+categories:
+- society
+contentType: literature-review
+featured: false
+status: active
 ---
 
 # Fear, Pressure, and Public Health: An Ethical Review of Behavior Change Messaging in Western Societies

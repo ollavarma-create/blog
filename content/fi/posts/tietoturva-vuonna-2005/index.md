@@ -1,11 +1,23 @@
 ---
-title: "Tietoturva vuonna 2005 ja tekoälyn aikakaudella – olemmeko oppineet mitään?"
+title: Tietoturva vuonna 2005 ja tekoälyn aikakaudella – olemmeko oppineet mitään?
 date: 2026-11-18
 draft: false
 translation-key: tietoturva-2005
-description: "Wuxin entsyymitehdas, tietoturva-auditointi ja kysymys siitä, kuka valvoo tekoälyä, kun järjestelmät muuttuvat yhä monimutkaisemmiksi."
-summary: "Kaksikymmentä vuotta sitten palomuurit, verkkojen erottelu ja auditointi olivat jo tuttuja periaatteita. Miksi samat ongelmat seuraavat meitä tekoälyn aikakaudelle?"
-tags: ["tietoturva", "tekoäly", "automaatio", "johtaminen", "Kiina", "historia"]
+description: Wuxin entsyymitehdas, tietoturva-auditointi ja kysymys siitä, kuka valvoo tekoälyä, kun järjestelmät muuttuvat yhä monimutkaisemmiksi.
+summary: Kaksikymmentä vuotta sitten palomuurit, verkkojen erottelu ja auditointi olivat jo tuttuja periaatteita. Miksi samat ongelmat seuraavat meitä tekoälyn aikakaudelle?
+tags:
+- tietoturva
+- tekoäly
+- automaatio
+- johtaminen
+- Kiina
+- historia
+categories:
+- history
+- engineering
+contentType: personal-reflection
+featured: false
+status: active
 ---
 
 *Teknologia muuttuu. Vastuu ei katoa.*

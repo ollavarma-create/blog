@@ -1,18 +1,23 @@
 ---
-title: "Troubleshooting and Repairing a Stiga Lawnmower: How I Saved Money by Finding Compatible Parts"
+title: 'Troubleshooting and Repairing a Stiga Lawnmower: How I Saved Money by Finding Compatible Parts'
 tags:
-  - lawnmower repair
-  - Stiga
-  - ignition coil
-  - Honda GX200
-  - Loncin engine
-  - small engine troubleshooting
-  - DIY repair
-  - compatible parts
-  - cost saving
-summary: "A 3-year-old Stiga lawnmower with an OHV 140 (WBE140 Stage V) engine starts cold but fails to restart when warm due to a faulty ignition coil (LC1P65FA). Instead of paying €68 for the original Stiga part, the author identifies a compatible Honda GX200 ignition coil, buys a €13.97 kit from CDON (including spark plug, fuel filter, and switch), and successfully repairs the mower. The fix restores cold and hot starts, eliminates misfires, and saves €54.03."
+- lawnmower repair
+- Stiga
+- ignition coil
+- Honda GX200
+- Loncin engine
+- small engine troubleshooting
+- DIY repair
+- compatible parts
+- cost saving
+summary: A 3-year-old Stiga lawnmower with an OHV 140 (WBE140 Stage V) engine starts cold but fails to restart when warm due to a faulty ignition coil (LC1P65FA). Instead of paying €68 for the original Stiga part, the author identifies a compatible Honda GX200 ignition coil, buys a €13.97 kit from CDON (including spark plug, fuel filter, and switch), and successfully repairs the mower. The fix restores cold and hot starts, eliminates misfires, and saves €54.03.
 date: 2024-09-04
 draft: false
+categories:
+- engineering
+contentType: case-study
+featured: false
+status: active
 ---
 A roughly 3-year-old Stiga lawnmower with an OHV 140 engine, also known as the WBE140 Stage V, started up fine when cold, but once warmed, no start or spark.
 

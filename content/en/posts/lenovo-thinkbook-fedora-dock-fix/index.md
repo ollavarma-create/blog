@@ -1,10 +1,21 @@
 ---
-title: "Lenovo Thinkbook Fedora Dock Fix"
-date: 2026-10-27T11:05:27+02:00
+title: Lenovo Thinkbook Fedora Dock Fix
+date: 2026-10-27 11:05:27+02:00
 draft: false
-tags: [lenovo, thinkbook, fedora, grub, kernel, usb4]
-summary: "This document describes a reproducible boot hang on a Lenovo ThinkBook 14 G7 ARP (21MV) with an AMD Ryzen 3 7335U (Radeon 680M) when connected to a Lenovo ThinkPad USB4 Dock 5000 (40BF). The system freezes at the Lenovo boot logo (Plymouth) before reaching the LUKS2 decryption prompt. The fix involves regenerating the initramfs (dracut) while the dock is connected."
-translationKey: "lenovo-thinkbook-fedora-dock-fix"
+tags:
+- lenovo
+- thinkbook
+- fedora
+- grub
+- kernel
+- usb4
+summary: This document describes a reproducible boot hang on a Lenovo ThinkBook 14 G7 ARP (21MV) with an AMD Ryzen 3 7335U (Radeon 680M) when connected to a Lenovo ThinkPad USB4 Dock 5000 (40BF). The system freezes at the Lenovo boot logo (Plymouth) before reaching the LUKS2 decryption prompt. The fix involves regenerating the initramfs (dracut) while the dock is connected.
+translationKey: lenovo-thinkbook-fedora-dock-fix
+categories:
+- engineering
+contentType: tutorial
+featured: false
+status: active
 ---
 # Fixing Fedora Boot Hang with Lenovo ThinkBook 21MV & USB4 Dock 5000 (AMD Rembrandt)
 

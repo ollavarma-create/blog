@@ -1,8 +1,21 @@
 ---
-title: "Eksistentiaalinen tyhjiö digitaalisella aikakaudella"
+title: Eksistentiaalinen tyhjiö digitaalisella aikakaudella
 date: 2025-09-25
-tags: ["ai", "filosofia", "sosiologia", "psykologia", "tulevaisuus", "teknoteologia", "empatia", "digitaalinen ihmissuhteellisuus"]
-summary: "Filosofinen pohdinta tekoälyn merkityksestä ihmiselle – ja sen rajoista: miten teknologia, erityisesti AI, yrittää täyttää eksistentiaalisen tyhjiön, mutta jättää syvät kysymykset empatian, todellisuuden ja ihmisen olemuksen ymmärrykseen."
+tags:
+- ai
+- filosofia
+- sosiologia
+- psykologia
+- tulevaisuus
+- teknoteologia
+- empatia
+- digitaalinen ihmissuhteellisuus
+summary: 'Filosofinen pohdinta tekoälyn merkityksestä ihmiselle – ja sen rajoista: miten teknologia, erityisesti AI, yrittää täyttää eksistentiaalisen tyhjiön, mutta jättää syvät kysymykset empatian, todellisuuden ja ihmisen olemuksen ymmärrykseen.'
+categories:
+- human-ai
+contentType: essay
+featured: false
+status: active
 ---
 
 

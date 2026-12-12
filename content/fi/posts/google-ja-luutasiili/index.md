@@ -1,9 +1,25 @@
 ---
-title: "Googlen 500 miljardin romahdus ja luutasiili – kun haku muuttui konfabuloivaksi mainoskoneeksi"
+title: Googlen 500 miljardin romahdus ja luutasiili – kun haku muuttui konfabuloivaksi mainoskoneeksi
 date: 2026-11-01
 draft: false
-tags: [google, alphabet, gemini, ai-overview, hallusinaatio, konfabulointi, luutasiili, pörssi, haku, käännösvirheet]
-summary: "Alphabet menetti yhdessä päivässä yli 500 miljardia dollaria, kun AI-haku alkoi syödä omaa mainosbisnestään ja tuottaa samalla silkkaa höpöä. Tässä tuorein todiste: luutasiili."
+tags:
+- google
+- alphabet
+- gemini
+- ai-overview
+- hallusinaatio
+- konfabulointi
+- luutasiili
+- pörssi
+- haku
+- käännösvirheet
+summary: 'Alphabet menetti yhdessä päivässä yli 500 miljardia dollaria, kun AI-haku alkoi syödä omaa mainosbisnestään ja tuottaa samalla silkkaa höpöä. Tässä tuorein todiste: luutasiili.'
+categories:
+- human-ai
+- society
+contentType: opinion
+featured: false
+status: active
 ---
 
 # Ei ihme, että Googlen osake painui

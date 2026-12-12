@@ -1,21 +1,26 @@
 ---
-title: "When the Hidden Message Refused to Disappear"
+title: When the Hidden Message Refused to Disappear
 date: 2026-12-09
 draft: false
 translationkey: crytpleaf-studyday091226
-slug: "cryptoleaf-steganography-research"
-description: "How a Windows update and a yellow highlighter sparked a steganography study involving thousands of experiments in collaboration with AI."
+slug: cryptoleaf-steganography-research
+description: How a Windows update and a yellow highlighter sparked a steganography study involving thousands of experiments in collaboration with AI.
 tags:
-  - Cryptoleaf
-  - Steganography
-  - Artificial Intelligence
-  - ChatGPT
-  - DWT
-  - QIM
-  - Research
+- Cryptoleaf
+- Steganography
+- Artificial Intelligence
+- ChatGPT
+- DWT
+- QIM
+- Research
+- Technology
+- Software Development
 categories:
-  - Technology
-  - Software Development
+- engineering
+- research
+contentType: experimental-research
+featured: true
+status: active
 ---
 
 # When the Hidden Message Refused to Disappear – From a Yellow Highlighter to Steganography Research

@@ -1,8 +1,23 @@
 ---
-title: "Osaamo – Tekoälypohjainen käänteinen rekrytointijärjestelmä Suomeen"
+title: Osaamo – Tekoälypohjainen käänteinen rekrytointijärjestelmä Suomeen
 date: 2025-07-18
-tags: ["tekoäly", "käänteinen rekrytointi", "työllisyys", "pk-yritykset", "osaaaminen", "innovointi", "yhteiskuntapoliittinen ratkaisu", "EU-rahoitus", "digitisaatio"]
-summary: "Osaamo on visionäärisen, tekoälypohjaisen käänteisen rekrytointijärjestelmän suunnitelma Suomen työmarkkinoille. Se yhdistää työnantajat suoraan sopiviin osaajiin, tehostaa rekrytointia ja vähentää kustannuksia — erityisesti pk-yrityksille. Järjestelmä tukee työllisyyden kasvua, osaamisvajeiden ratkaisua ja koulutuspolitiikan ohjaamista reaaliaikaisella tiedolla."
+tags:
+- tekoäly
+- käänteinen rekrytointi
+- työllisyys
+- pk-yritykset
+- osaaaminen
+- innovointi
+- yhteiskuntapoliittinen ratkaisu
+- EU-rahoitus
+- digitisaatio
+summary: Osaamo on visionäärisen, tekoälypohjaisen käänteisen rekrytointijärjestelmän suunnitelma Suomen työmarkkinoille. Se yhdistää työnantajat suoraan sopiviin osaajiin, tehostaa rekrytointia ja vähentää kustannuksia — erityisesti pk-yrityksille. Järjestelmä tukee työllisyyden kasvua, osaamisvajeiden ratkaisua ja koulutuspolitiikan ohjaamista reaaliaikaisella tiedolla.
+categories:
+- human-ai
+- society
+contentType: concept-design
+featured: false
+status: active
 ---
 
 # Osaamo – Tekoälypohjainen käänteinen rekrytointijärjestelmä Suomeen

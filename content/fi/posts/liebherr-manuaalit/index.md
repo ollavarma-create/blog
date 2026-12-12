@@ -1,9 +1,21 @@
 ---
-title: "Liebherr-jääkaapin suomenkieliset ohjekirjat – sarjanumeron metsästystä ja tautologiaa"
+title: Liebherr-jääkaapin suomenkieliset ohjekirjat – sarjanumeron metsästystä ja tautologiaa
 date: 2026-11-09
 draft: false
-tags: ["Liebherr", "jääkaappi", "ohjekirja", "asiakaspalvelu", "tukipyyntö", "palvelut", "sarjanumerot"]
-summary: "Tarina siitä, miten Liebherr-jääkaapin ohjekirjan lataaminen vaatii sarjanumeron, jota ei saa esiin ilman ohjekirjaa."
+tags:
+- Liebherr
+- jääkaappi
+- ohjekirja
+- asiakaspalvelu
+- tukipyyntö
+- palvelut
+- sarjanumerot
+summary: Tarina siitä, miten Liebherr-jääkaapin ohjekirjan lataaminen vaatii sarjanumeron, jota ei saa esiin ilman ohjekirjaa.
+categories:
+- society
+contentType: case-study
+featured: false
+status: active
 ---
 
 ## Liebherr-jääkaapin suomenkieliset ohjekirjat

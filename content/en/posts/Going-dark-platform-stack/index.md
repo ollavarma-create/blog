@@ -1,20 +1,24 @@
 ---
-title: "Going dark across the platform stack: a field report on what reputation systems actually do"
+title: 'Going dark across the platform stack: a field report on what reputation systems actually do'
 date: 2026-04-29
 draft: false
-description: "I quietly disappeared from large parts of the internet and could never get a straight answer about why. This is what's documented, what's plausible, and what the conspiratorial framing gets wrong."
+description: I quietly disappeared from large parts of the internet and could never get a straight answer about why. This is what's documented, what's plausible, and what the conspiratorial framing gets wrong.
 tags:
-  - google
-  - platform-governance
-  - shadow-ban
-  - safe-browsing
-  - dmca
-  - antitrust
-  - recaptcha
-  - cloudflare
+- google
+- platform-governance
+- shadow-ban
+- safe-browsing
+- dmca
+- antitrust
+- recaptcha
+- cloudflare
+- essays
 categories:
-  - essays
+- society
 toc: true
+contentType: case-study
+featured: false
+status: active
 ---
 
 ## A small disappearance

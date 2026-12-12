@@ -1,19 +1,24 @@
 ---
-title: "Kun edes KYLLÄ ei mene perille – Google ja digitaalisen luottamuksen eroosio"
+title: Kun edes KYLLÄ ei mene perille – Google ja digitaalisen luottamuksen eroosio
 date: 2026-11-30
 draft: false
 tags:
-  - google
-  - privacy
-  - shadow-ban
-  - fossify
-  - sms
-  - android
-  - digital-sovereignty
-  - software-quality
-  - ai
-  - youtube
-description: "Viiden merkin tekstiviestin epäonnistuminen, digitaalinen luottamus, Googlen läpinäkymättömät järjestelmät ja avoimen lähdekoodin vaihtoehdot."
+- google
+- privacy
+- shadow-ban
+- fossify
+- sms
+- android
+- digital-sovereignty
+- software-quality
+- ai
+- youtube
+description: Viiden merkin tekstiviestin epäonnistuminen, digitaalinen luottamus, Googlen läpinäkymättömät järjestelmät ja avoimen lähdekoodin vaihtoehdot.
+categories:
+- society
+contentType: case-study
+featured: false
+status: active
 ---
 
 Vuonna 1994 markkinoille tullut Nokia 2110 osasi lähettää tekstiviestejä. Se ei tarvinnut tekoälyä, yhdysvaltalaisen teknologiayhtiön pilvipalvelua, käyttäjän profilointia eikä monimutkaista mainejärjestelmää.

@@ -1,10 +1,20 @@
 ---
-title: "From LämpöVahti to Home Assistant – Open-Source District Heating Monitoring"
+title: From LämpöVahti to Home Assistant – Open-Source District Heating Monitoring
 date: 2026-11-25
 draft: false
 translation-key: salon-kaukolampo-integraatio
-description: "An open-source Home Assistant integration for Salon Kaukolämpö's LämpöVahti API: development, measurement data research and a call for testers."
-tags: ["Home Assistant", "District Heating", "Energy Efficiency", "Open Source", "Python"]
+description: 'An open-source Home Assistant integration for Salon Kaukolämpö''s LämpöVahti API: development, measurement data research and a call for testers.'
+tags:
+- Home Assistant
+- District Heating
+- Energy Efficiency
+- Open Source
+- Python
+categories:
+- engineering
+contentType: technical-documentation
+featured: false
+status: active
 ---
 
 Recently, I have been investigating my home's energy consumption and ways to improve heating efficiency using Home Assistant. Alongside the heat pump, ventilation and temperature sensors, one essential piece of information was missing: actual district heating energy consumption.

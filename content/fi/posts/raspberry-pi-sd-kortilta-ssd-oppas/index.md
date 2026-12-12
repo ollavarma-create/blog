@@ -1,21 +1,26 @@
 ---
-title: "Raspberry Pi 4 SD-kortilta SSD:lle – Täydellinen opas ja vianmääritys"
+title: Raspberry Pi 4 SD-kortilta SSD:lle – Täydellinen opas ja vianmääritys
 date: 2026-05-26
-description: "Vaiheittainen opas Raspberry Pi 4-järjestelmän siirtämiseksi SD-kortilta USB-liitäntäiselle SSD-levylle. Opas sisältää tiedostojen siirron (rsync), osioiden laajennuksen sekä ratkaisut yleisimpiin ongelmiin, kuten UAS-yhteensopivuuteen (JMicron vs. ASMedia) ja virtalähteiden aiheuttamiin epästabiliteetteihin."
-tags: 
-  - "Raspberry Pi"
-  - "SSD"
-  - "USB-Boot"
-  - "Home Assistant"
-  - "Linux"
-  - "ORICO"
-  - "Vianmääritys"
-  - "DIY"
-  - "Linux"
-  - "Kotiautomaatio"
-  - "Hardware"
-slug: "raspberry-pi-sd-kortilta-ssd-oppas"
+description: Vaiheittainen opas Raspberry Pi 4-järjestelmän siirtämiseksi SD-kortilta USB-liitäntäiselle SSD-levylle. Opas sisältää tiedostojen siirron (rsync), osioiden laajennuksen sekä ratkaisut yleisimpiin ongelmiin, kuten UAS-yhteensopivuuteen (JMicron vs. ASMedia) ja virtalähteiden aiheuttamiin epästabiliteetteihin.
+tags:
+- Raspberry Pi
+- SSD
+- USB-Boot
+- Home Assistant
+- Linux
+- ORICO
+- Vianmääritys
+- DIY
+- Linux
+- Kotiautomaatio
+- Hardware
+slug: raspberry-pi-sd-kortilta-ssd-oppas
 draft: false
+categories:
+- engineering
+contentType: tutorial
+featured: false
+status: active
 ---
 
 # Opas: Raspberry Pi 4:n siirto SD-kortilta SSD-levylle (USB-boot)

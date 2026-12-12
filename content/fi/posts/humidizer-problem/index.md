@@ -1,11 +1,26 @@
 ---
-title: "Yksinkertaisen ilmankostuttimen odottamaton vaikutus: datavetoinen matka"
-translation-key: "unexpected_impact_humidifier"
+title: 'Yksinkertaisen ilmankostuttimen odottamaton vaikutus: datavetoinen matka'
+translation-key: unexpected_impact_humidifier
 date: 2026-05-16
 draft: false
-categories: ["Kotiautomaatio", "IoT", "Data-analyysi"]
-tags: ["Grafana", "InfluxDB", "Home Assistant", "MQTT", "Ilmanlaatu", "Kosteus", "Älykoti"]
-description: "Kuinka pieni ilmankostutin paljasti kattavan kodin monitoroinnin ja data-analyysin merkityksen."
+categories:
+- engineering
+- research
+tags:
+- Grafana
+- InfluxDB
+- Home Assistant
+- MQTT
+- Ilmanlaatu
+- Kosteus
+- Älykoti
+- Kotiautomaatio
+- IoT
+- Data-analyysi
+description: Kuinka pieni ilmankostutin paljasti kattavan kodin monitoroinnin ja data-analyysin merkityksen.
+contentType: case-study
+featured: false
+status: active
 ---
 
 ## Yksinkertaisen hankinnan piilotettu tarina

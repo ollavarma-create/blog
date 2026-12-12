@@ -1,20 +1,23 @@
 ---
-title: "Tekoäly aikakoneena – valokuvamatka Neuvostoliittoon vuonna 1989"
+title: Tekoäly aikakoneena – valokuvamatka Neuvostoliittoon vuonna 1989
 date: 2026-12-05
 draft: false
-description: "Multimodaalinen tekoäly vanhojen valokuvien tunnistamisessa, historiallisten kuvauspaikkojen löytämisessä ja generatiivisessa kuvankäsittelyssä."
+description: Multimodaalinen tekoäly vanhojen valokuvien tunnistamisessa, historiallisten kuvauspaikkojen löytämisessä ja generatiivisessa kuvankäsittelyssä.
 tags:
-  - tekoäly
-  - multimodaalisuus
-  - valokuvaus
-  - kuvankäsittely
-  - historia
-  - Neuvostoliitto
-  - radioamatöörit
-  - ChatGPT
+- tekoäly
+- multimodaalisuus
+- valokuvaus
+- kuvankäsittely
+- historia
+- Neuvostoliitto
+- radioamatöörit
+- ChatGPT
 categories:
-  - Tekoäly
-  - Historia
+- history
+- human-ai
+contentType: case-study
+featured: false
+status: active
 ---
 
 

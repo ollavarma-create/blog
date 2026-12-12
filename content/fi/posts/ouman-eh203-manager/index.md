@@ -1,34 +1,38 @@
 ---
-title: "Ouman EH-203 Manager – vanhalle lämmönsäätimelle uusi elämä"
-subtitle: "RS-232-protokollan takaisinmallinnuksesta avoimen lähdekoodin hallintasovellukseen"
+title: Ouman EH-203 Manager – vanhalle lämmönsäätimelle uusi elämä
+subtitle: RS-232-protokollan takaisinmallinnuksesta avoimen lähdekoodin hallintasovellukseen
 date: 2026-11-30
 draft: false
 translation-key: ouman-eh203-manager
-description: "Ouman EH-203 Manager on avoimen lähdekoodin Linux- ja Windows-sovellus vanhan lämmönsäätimen valvontaan, asetusten hallintaan, varmuuskopiointiin ja palauttamiseen ilman Modbus-korttia tai pilvipalveluita."
-summary: "Dokumentoimattoman sarjaliikenneprotokollan tutkiminen johti modernin hallintasovelluksen kehittämiseen. Toimivaa tekniikkaa ei tarvitse vaihtaa vain sen iän vuoksi."
+description: Ouman EH-203 Manager on avoimen lähdekoodin Linux- ja Windows-sovellus vanhan lämmönsäätimen valvontaan, asetusten hallintaan, varmuuskopiointiin ja palauttamiseen ilman Modbus-korttia tai pilvipalveluita.
+summary: Dokumentoimattoman sarjaliikenneprotokollan tutkiminen johti modernin hallintasovelluksen kehittämiseen. Toimivaa tekniikkaa ei tarvitse vaihtaa vain sen iän vuoksi.
 categories:
-  - Elektroniikka
-  - Ohjelmistokehitys
-  - Kotiautomaatio
+- engineering
 tags:
-  - Ouman
-  - EH-203
-  - RS-232
-  - reverse engineering
-  - Python
-  - PySide6
-  - Linux
-  - Windows
-  - avoin lähdekoodi
-  - tekoäly
-  - kestävä kehitys
+- Ouman
+- EH-203
+- RS-232
+- reverse engineering
+- Python
+- PySide6
+- Linux
+- Windows
+- avoin lähdekoodi
+- tekoäly
+- kestävä kehitys
+- Elektroniikka
+- Ohjelmistokehitys
+- Kotiautomaatio
 series:
-  - "Ouman EH-203 -integraatio"
+- Ouman EH-203 -integraatio
 cover:
-  image: "ouman-eh203-social-preview.jpg"
-  alt: "Ouman EH-203 Manager"
-  caption: "Vanha lämmönsäädin ja moderni hallintasovellus."
+  image: ouman-eh203-social-preview.jpg
+  alt: Ouman EH-203 Manager
+  caption: Vanha lämmönsäädin ja moderni hallintasovellus.
 toc: true
+contentType: technical-documentation
+featured: false
+status: active
 ---
 
 ## Toimivaa tekniikkaa ei tarvitse vaihtaa vain sen iän vuoksi

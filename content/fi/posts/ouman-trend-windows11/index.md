@@ -1,41 +1,43 @@
 ---
-title: "Ouman EH-203 -säädin Home Assistantiin ilman Modbus-korttia"
-subtitle: "Sarjaportin reverse engineering, Ouman Trend Windows 11:ssä ja ESPHome-integraatio"
+title: Ouman EH-203 -säädin Home Assistantiin ilman Modbus-korttia
+subtitle: Sarjaportin reverse engineering, Ouman Trend Windows 11:ssä ja ESPHome-integraatio
 date: 2026-11-10
 lastmod: 2026-11-10
 draft: false
-description: "Miten Ouman EH-203 -kaukolämpökeskuksen saa luettua ja ohjattua Home Assistantissa suoraan RS-232-sarjaportin kautta — ilman erillistä Modbus-korttia. Sisältää ESPHome-koodin, Ouman Trend -sovelluksen käyttöönoton Windows 11:ssä ja sarjaliikenneprotokollan kuvauksen."
+description: Miten Ouman EH-203 -kaukolämpökeskuksen saa luettua ja ohjattua Home Assistantissa suoraan RS-232-sarjaportin kautta — ilman erillistä Modbus-korttia. Sisältää ESPHome-koodin, Ouman Trend -sovelluksen käyttöönoton Windows 11:ssä ja sarjaliikenneprotokollan kuvauksen.
 categories:
-  - "Home Assistant"
-  - "ESPHome"
-  - "Kotiautomaatio"
+- engineering
 tags:
-  - "Ouman"
-  - "EH-203"
-  - "kaukolämpö"
-  - "RS-232"
-  - "ESPHome"
-  - "Home Assistant"
-  - "reverse engineering"
-  - "Ouman Trend"
-  - "MAX3232"
-  - "ESP32"
+- Ouman
+- EH-203
+- kaukolämpö
+- RS-232
+- ESPHome
+- Home Assistant
+- reverse engineering
+- Ouman Trend
+- MAX3232
+- ESP32
+- Kotiautomaatio
 keywords:
-  - "Ouman EH-203"
-  - "Ouman Trend Windows 11"
-  - "ESPHome Ouman"
-  - "kaukolämmön ohjaus Home Assistant"
-  - "RS232 sarjaliikenne"
+- Ouman EH-203
+- Ouman Trend Windows 11
+- ESPHome Ouman
+- kaukolämmön ohjaus Home Assistant
+- RS232 sarjaliikenne
 series:
-  - "Ouman EH-203 -integraatio"
+- Ouman EH-203 -integraatio
 cover:
-  image: "ouman-trend-ikkuna.png"
-  alt: "Ouman Trend -sovellus käynnissä Windows 11:ssä"
-  caption: "Ouman Trend toimii Windows 11:ssä, kun Smart App Control on pois päältä ja yhteensopivuustila on asetettu."
+  image: ouman-trend-ikkuna.png
+  alt: Ouman Trend -sovellus käynnissä Windows 11:ssä
+  caption: Ouman Trend toimii Windows 11:ssä, kun Smart App Control on pois päältä ja yhteensopivuustila on asetettu.
 toc: true
 comments: true
 showreadingtime: true
 showbreadcrumbs: true
+contentType: technical-documentation
+featured: false
+status: active
 ---
 
 

@@ -1,9 +1,28 @@
 ---
-title: "From Hobby Chickens to the IoT World — Part 3"
+title: From Hobby Chickens to the IoT World — Part 3
 date: 2024-11-26
-summary: "Breathe new life into old tablets as IoT dashboards. Learn how to display Grafana visualisations on discarded Android tablets, block telemetry with Pi‑hole and firewall rules, and build a sustainable smart home display for temperatures, CO₂, and district heating alerts."
-tags: ["iot", "innovations", "grafana", "influxdb", "mqtt", "environment", "airquality", "tablet", "repurposing", "dashboard", "pihole", "firewall", "sustainability", "ewaste"]
+summary: Breathe new life into old tablets as IoT dashboards. Learn how to display Grafana visualisations on discarded Android tablets, block telemetry with Pi‑hole and firewall rules, and build a sustainable smart home display for temperatures, CO₂, and district heating alerts.
+tags:
+- iot
+- innovations
+- grafana
+- influxdb
+- mqtt
+- environment
+- airquality
+- tablet
+- repurposing
+- dashboard
+- pihole
+- firewall
+- sustainability
+- ewaste
 draft: false
+categories:
+- engineering
+contentType: case-study
+featured: false
+status: active
 ---
 
 ### From Hobby Chickens to the IoT World — Part 3

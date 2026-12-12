@@ -1,20 +1,25 @@
 ---
-title: "Ouman EH-203 – Bringing a Legacy Heating Controller into the Smart Home"
+title: Ouman EH-203 – Bringing a Legacy Heating Controller into the Smart Home
 date: 2026-12-02
 draft: false
-translationKey: "ouman-esphome-homeassistant"
-summary: "Integrating the Ouman EH-203 with Home Assistant using an open-source ESPHome component, without a Modbus card or cloud service."
+translationKey: ouman-esphome-homeassistant
+summary: Integrating the Ouman EH-203 with Home Assistant using an open-source ESPHome component, without a Modbus card or cloud service.
 tags:
-  - Ouman
-  - EH-203
-  - ESPHome
-  - ESP32
-  - ESP8266
-  - Home Assistant
-  - RS-232
-  - District heating
-  - Reverse engineering
-  - Predictive maintenance
+- Ouman
+- EH-203
+- ESPHome
+- ESP32
+- ESP8266
+- Home Assistant
+- RS-232
+- District heating
+- Reverse engineering
+- Predictive maintenance
+categories:
+- engineering
+contentType: technical-documentation
+featured: true
+status: active
 ---
 
 # Ouman EH-203 – Bringing a Legacy Heating Controller into the Smart Home

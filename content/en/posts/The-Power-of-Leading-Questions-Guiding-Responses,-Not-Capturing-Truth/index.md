@@ -1,8 +1,20 @@
 ---
-title: "The Power of Leading Questions: Guiding Responses, Not Capturing Truth"
+title: 'The Power of Leading Questions: Guiding Responses, Not Capturing Truth'
 date: 2025-07-03
-tags: ["survey design", "question framing", "cognitive bias", "data integrity", "media literacy", "AI ethics", "truth-seeking"]
-summary: "This article explores how leading questions and framing techniques can distort survey results and media narratives — and how critical thinking and AI tools can help uncover bias, preserve data integrity, and foster more honest public discourse."
+tags:
+- survey design
+- question framing
+- cognitive bias
+- data integrity
+- media literacy
+- AI ethics
+- truth-seeking
+summary: This article explores how leading questions and framing techniques can distort survey results and media narratives — and how critical thinking and AI tools can help uncover bias, preserve data integrity, and foster more honest public discourse.
+categories:
+- human-ai
+contentType: essay
+featured: false
+status: active
 ---
 
 # The Power of Leading Questions: Guiding Responses, Not Capturing Truth

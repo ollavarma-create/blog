@@ -1,21 +1,26 @@
 ---
-title: "When the Machine Begins to Look Human: A Phenomenology of the Human–AI Interface"
-translation-key: "when-the-machine-is-human"
+title: 'When the Machine Begins to Look Human: A Phenomenology of the Human–AI Interface'
+translation-key: when-the-machine-is-human
 date: 2026-05-24
 draft: false
-description: "A first-person phenomenological examination of what happens to human perception, trust, and empathy when AI shifts from a tool into an everyday environment."
-summary: "When AI moves from being a digital utility into an everyday environment, it does not merely change how we work — it changes how we perceive reality itself. This essay describes four phenomena: the retuning of perception, the erosion of presence through uncertainty, empathy becoming a model, and the fear of revealing one’s ignorance to a machine. AI does not take away empathy, trust, or competence; it makes them visible structures that require more conscious, embodied presence."
+description: A first-person phenomenological examination of what happens to human perception, trust, and empathy when AI shifts from a tool into an everyday environment.
+summary: 'When AI moves from being a digital utility into an everyday environment, it does not merely change how we work — it changes how we perceive reality itself. This essay describes four phenomena: the retuning of perception, the erosion of presence through uncertainty, empathy becoming a model, and the fear of revealing one’s ignorance to a machine. AI does not take away empathy, trust, or competence; it makes them visible structures that require more conscious, embodied presence.'
 tags:
-  - artificial intelligence
-  - phenomenology
-  - empathy
-  - trust
-  - perception
-  - human-machine interaction
-  - neuroplasticity
-  - digitalization
-  - crisis work
-  - AI ethics
+- artificial intelligence
+- phenomenology
+- empathy
+- trust
+- perception
+- human-machine interaction
+- neuroplasticity
+- digitalization
+- crisis work
+- AI ethics
+categories:
+- human-ai
+contentType: essay
+featured: false
+status: active
 ---
 
 # **When the Machine Begins to Look Human: A Phenomenology of the Human–AI Interface**

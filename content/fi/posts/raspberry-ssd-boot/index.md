@@ -1,9 +1,23 @@
 ---
-title: "Vanhojen SSD- ja NVMe-levyjen käyttö Raspberry Pi:ssä"
+title: Vanhojen SSD- ja NVMe-levyjen käyttö Raspberry Pi:ssä
 date: 2026-05-22
 draft: false
-tags: ["Raspberry Pi", "SSD", "NVMe", "USB Boot", "Linux", "Hardware","Raspberry Pi", "Ohjeet", "Laitteisto"]
-summary: "Kattava opas vanhojen SSD- ja NVMe-levyjen asentamiseen Raspberry Pi 3B:hen ja uudempiin malleihin. Sisältää OTP-asetuksen, USB-käynnistyksen aktivoinnin ja Raspberry Pi Imager -työnkulun."
+tags:
+- Raspberry Pi
+- SSD
+- NVMe
+- USB Boot
+- Linux
+- Hardware
+- Raspberry Pi
+- Ohjeet
+- Laitteisto
+summary: Kattava opas vanhojen SSD- ja NVMe-levyjen asentamiseen Raspberry Pi 3B:hen ja uudempiin malleihin. Sisältää OTP-asetuksen, USB-käynnistyksen aktivoinnin ja Raspberry Pi Imager -työnkulun.
+categories:
+- engineering
+contentType: tutorial
+featured: false
+status: active
 ---
 
 # Vanhojen SSD- ja NVMe-levyjen käyttö Raspberry Pi:ssä

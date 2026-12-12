@@ -1,8 +1,20 @@
 ---
-title: "Thesis: The “Experts Online” Project -Online Interaction Handbook for Experience Experts"
+title: 'Thesis: The “Experts Online” Project -Online Interaction Handbook for Experience Experts'
 date: 2025-06-29
-tags: ["online interaction", "peer support", "digital inclusion", "social work", "accessibility", "learning difficulties"]
-summary: "This development-oriented Bachelor's thesis produced an online interaction handbook for Finnish-speaking experience experts with criminal and substance abuse backgrounds, as part of the Experts Online project. Using qualitative surveys and iterative prototyping (alpha, beta, and final versions), the handbook addresses key challenges such as the digitalization and transmission of emotions, social presence, and awareness in online interaction. The development incorporated accessibility requirements, plain language, and consideration of learning difficulties prevalent among the target group. Based on feedback, experience experts rated the handbook excellent and project workers good; the final product supports low-threshold online peer support and the project's employment and digital inclusion goals."
+tags:
+- online interaction
+- peer support
+- digital inclusion
+- social work
+- accessibility
+- learning difficulties
+summary: This development-oriented Bachelor's thesis produced an online interaction handbook for Finnish-speaking experience experts with criminal and substance abuse backgrounds, as part of the Experts Online project. Using qualitative surveys and iterative prototyping (alpha, beta, and final versions), the handbook addresses key challenges such as the digitalization and transmission of emotions, social presence, and awareness in online interaction. The development incorporated accessibility requirements, plain language, and consideration of learning difficulties prevalent among the target group. Based on feedback, experience experts rated the handbook excellent and project workers good; the final product supports low-threshold online peer support and the project's employment and digital inclusion goals.
+categories:
+- society
+- research
+contentType: case-study
+featured: false
+status: active
 ---
 
 # Thesis: The “Experts Online” Project -Online Interaction Handbook for Experience Experts

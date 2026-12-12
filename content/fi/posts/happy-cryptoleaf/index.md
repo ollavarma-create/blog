@@ -1,9 +1,20 @@
 ---
-title: "Tarina kuvien välissä – uudenvuodenkortista steganografiatutkimukseen"
+title: Tarina kuvien välissä – uudenvuodenkortista steganografiatutkimukseen
 date: 2026-12-07
 draft: false
 translationkey: happy-cryptoleaf
-tags: [Cryptoleaf, steganografia, tekoäly, Kdenlive, tutkimus]
+tags:
+- Cryptoleaf
+- steganografia
+- tekoäly
+- Kdenlive
+- tutkimus
+categories:
+- engineering
+- research
+contentType: case-study
+featured: false
+status: active
 ---
 
 Aamulla tarkoitukseni oli tehdä uudenvuodenkortti. Olin kuvannut ilotulituksia Hangossa ja halusin hyödyntää niitä vuoden 2027 tervehdyksessä. Muutamaa tuntia myöhemmin minulla oli musiikkivideo, 26 salattua pienoistarinaa ja aineistoa videopakkauksen vaikutuksesta steganografiaan.

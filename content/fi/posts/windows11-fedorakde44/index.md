@@ -1,19 +1,24 @@
 ---
-title: "Fedora Linux 44 (KDE Plasma) asennus Windows 11 rinnalle – täydellinen opas"
-translation-key: "fedora-kde-plasma-windows11"
+title: Fedora Linux 44 (KDE Plasma) asennus Windows 11 rinnalle – täydellinen opas
+translation-key: fedora-kde-plasma-windows11
 date: 2026-05-20
 draft: false
 type: post
 tags:
-  - linux
-  - fedora
-  - kde-plasma
-  - dual-boot
-  - windows-11
-  - asennusopas
-  - luks
-  - efi 
-summary: "Vaiheittainen opas Fedora 44 KDE:n asentamiseen Windows 11:n rinnalle. Sisältää OEM-levyjen EFI-ongelman ratkaisun, LUKS-salauksen, NVIDIA-asennusbugin kiertämisen ja jälkiasennusvinkit kehittäjille."
+- linux
+- fedora
+- kde-plasma
+- dual-boot
+- windows-11
+- asennusopas
+- luks
+- efi
+summary: Vaiheittainen opas Fedora 44 KDE:n asentamiseen Windows 11:n rinnalle. Sisältää OEM-levyjen EFI-ongelman ratkaisun, LUKS-salauksen, NVIDIA-asennusbugin kiertämisen ja jälkiasennusvinkit kehittäjille.
+categories:
+- engineering
+contentType: tutorial
+featured: false
+status: active
 ---
 # Fedora Linux 44 (KDE Plasma) asennus Windows 11 rinnalle – täydellinen opas
 

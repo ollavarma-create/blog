@@ -1,37 +1,41 @@
 ---
-title: "Pakettiradiosta generatiiviseen tekoälyyn – yli 40 vuotta oppimista, innovointia ja digitaalisen säilyvyyden paradokseja"
+title: Pakettiradiosta generatiiviseen tekoälyyn – yli 40 vuotta oppimista, innovointia ja digitaalisen säilyvyyden paradokseja
 date: 2026-12-08
 draft: false
-slug: "pakettiradiosta-generatiiviseen-tekoalyyn"
-description: "Henkilökohtainen historiikki yli neljän vuosikymmenen teknologisesta kehityksestä, intuitiosta, elinikäisestä oppimisesta ja digitaalisen tiedon säilymisen haasteista."
-summary: "Matka 1980-luvun pakettiradiosta ja Commodore 64:stä teollisuusautomaatioon, geneettiseen sukututkimukseen ja generatiiviseen tekoälyyn. Miten elämän aikana kertynyt tieto yhdistyy uudeksi ymmärrykseksi – ja säilyykö digitaalinen tietomme tuleville sukupolville?"
+slug: pakettiradiosta-generatiiviseen-tekoalyyn
+description: Henkilökohtainen historiikki yli neljän vuosikymmenen teknologisesta kehityksestä, intuitiosta, elinikäisestä oppimisesta ja digitaalisen tiedon säilymisen haasteista.
+summary: Matka 1980-luvun pakettiradiosta ja Commodore 64:stä teollisuusautomaatioon, geneettiseen sukututkimukseen ja generatiiviseen tekoälyyn. Miten elämän aikana kertynyt tieto yhdistyy uudeksi ymmärrykseksi – ja säilyykö digitaalinen tietomme tuleville sukupolville?
 categories:
-  - Teknologia
-  - Tekoäly
-  - Historia
+- history
+- engineering
 tags:
-  - Radioamatööritoiminta
-  - Tekoäly
-  - LLM
-  - Innovointi
-  - Divergentti ajattelu
-  - Intuitio
-  - Elinikäinen oppiminen
-  - Digitaalinen säilyvyys
-  - Tiedon omistajuus
-  - Teknologiahistoria
-  - Cryptoleaf
-  - Sosiaalineuvoja
+- Radioamatööritoiminta
+- Tekoäly
+- LLM
+- Innovointi
+- Divergentti ajattelu
+- Intuitio
+- Elinikäinen oppiminen
+- Digitaalinen säilyvyys
+- Tiedon omistajuus
+- Teknologiahistoria
+- Cryptoleaf
+- Sosiaalineuvoja
+- Teknologia
+- Historia
 keywords:
-  - generatiivinen tekoäly
-  - digitaalinen säilyvyys
-  - teknologiahistoria
-  - asiantuntijaintuitio
-  - elinikäinen oppiminen
-  - alustariippuvuus
-translationKey: "from-packet-radio-to-generative-ai"
+- generatiivinen tekoäly
+- digitaalinen säilyvyys
+- teknologiahistoria
+- asiantuntijaintuitio
+- elinikäinen oppiminen
+- alustariippuvuus
+translationKey: from-packet-radio-to-generative-ai
 showToc: true
 TocOpen: false
+contentType: personal-reflection
+featured: true
+status: active
 ---
 
 # Pakettiradiosta generatiiviseen tekoälyyn – yli 40 vuotta oppimista, innovointia ja digitaalisen säilyvyyden paradokseja

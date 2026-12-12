@@ -1,8 +1,19 @@
 ---
-title: "Sosiaalisen median psykologinen hyödyntäminen ja tekoälyn rooli"
+title: Sosiaalisen median psykologinen hyödyntäminen ja tekoälyn rooli
 date: 2025-07-17
-tags: ["some", "sosiaalityö", "psykologia", "yhteiskunta", "nuoret"]
-summary: "Sosiaalinen media hyödyntää ihmisten psykologisia heikkouksia, kuten toisten hyväksynnän kaipuuta, ulkonäköpaineita, pelkoa jäädä paitsi (FOMO) ja sosiaalista vertailua, pitääkseen käyttäjät alustoillaan mahdollisimman kauan."
+tags:
+- some
+- sosiaalityö
+- psykologia
+- yhteiskunta
+- nuoret
+summary: Sosiaalinen media hyödyntää ihmisten psykologisia heikkouksia, kuten toisten hyväksynnän kaipuuta, ulkonäköpaineita, pelkoa jäädä paitsi (FOMO) ja sosiaalista vertailua, pitääkseen käyttäjät alustoillaan mahdollisimman kauan.
+categories:
+- human-ai
+- society
+contentType: literature-review
+featured: false
+status: active
 ---
 
 # Sosiaalisen median psykologinen hyödyntäminen ja tekoälyn rooli

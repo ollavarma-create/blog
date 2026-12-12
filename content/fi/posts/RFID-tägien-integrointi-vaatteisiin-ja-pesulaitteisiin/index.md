@@ -1,8 +1,36 @@
 ---
-title: "RFID-tägien integrointi vaatteisiin ja pesulaitteisiin"
+title: RFID-tägien integrointi vaatteisiin ja pesulaitteisiin
 date: 2025-07-20
-tags: ["rfid", "vaatteet", "pesukoneet", "kestävyys", "ympäristö", "automaatio", "innovointi", "tekniikka", "luontoarvot", "smart-home", "kustannussäästöt", "seuranta", "blockchain", "NFC", "UHF", "passiiviset-tägi", "aktiiviset-tägi", "tekstiilit", "kotitalous", "teollisuus", "sairaalat", "hotellit"]
-summary: "Tutustu RFID-tägien integrointiin vaatteisiin ja pesulaitteisiin – miten tämä teknologia parantaa kestävyyttä, automaatiota ja kustannussäästöä sekä kotitalouksissa että teollisuudessa."
+tags:
+- rfid
+- vaatteet
+- pesukoneet
+- kestävyys
+- ympäristö
+- automaatio
+- innovointi
+- tekniikka
+- luontoarvot
+- smart-home
+- kustannussäästöt
+- seuranta
+- blockchain
+- NFC
+- UHF
+- passiiviset-tägi
+- aktiiviset-tägi
+- tekstiilit
+- kotitalous
+- teollisuus
+- sairaalat
+- hotellit
+summary: Tutustu RFID-tägien integrointiin vaatteisiin ja pesulaitteisiin – miten tämä teknologia parantaa kestävyyttä, automaatiota ja kustannussäästöä sekä kotitalouksissa että teollisuudessa.
+categories:
+- engineering
+- society
+contentType: concept-design
+featured: false
+status: active
 ---
 
 # RFID-tägien integrointi vaatteisiin ja pesulaitteisiin

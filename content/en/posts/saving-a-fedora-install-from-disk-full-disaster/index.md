@@ -1,10 +1,20 @@
 ---
-title: "How I Saved My Fedora Install from a 'Disk Full' Disaster (and a 9GB Firefox Secret)"
+title: How I Saved My Fedora Install from a 'Disk Full' Disaster (and a 9GB Firefox Secret)
 date: 2026-11-11
 draft: false
-tags: ["Linux", "Fedora", "Troubleshooting", "Firefox", "Flatpak", "Btrfs"]
-categories: ["Linux"]
-description: "A deep dive into how a seemingly hopeless 'disk full' situation on a dual-boot Fedora KDE system was resolved by uncovering a 9GB hidden Firefox cache and cleaning up Flatpak runtimes."
+tags:
+- Linux
+- Fedora
+- Troubleshooting
+- Firefox
+- Flatpak
+- Btrfs
+categories:
+- engineering
+description: A deep dive into how a seemingly hopeless 'disk full' situation on a dual-boot Fedora KDE system was resolved by uncovering a 9GB hidden Firefox cache and cleaning up Flatpak runtimes.
+contentType: case-study
+featured: false
+status: active
 ---
 
 Today, I was ready to give up on Linux.

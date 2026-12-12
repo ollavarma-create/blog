@@ -1,8 +1,19 @@
 ---
-title: "Filosofien ajattelun helmiä eKr"
+title: Filosofien ajattelun helmiä eKr
 date: 2025-09-10
-tags: ["filosofia", "antiikin kreikka", "latinalaiset ajatukset", "arvokkuus", "elämän filosofia", "käytännön filosofia"]
-summary: "Tutustu antiikin filosofien ajatuksiin – mistä Thalesin neuvoista ja Senecan latinalaisista lausahduksista voisi oppia nykyisestä elämästä. Kysymykset: Mitä tarkoittaa 'vapaa-aika arvokkuuden kera'? Ja miten pythagoralaiset vaikuttivat seksuaaliseen elämäntyyliin?"
+tags:
+- filosofia
+- antiikin kreikka
+- latinalaiset ajatukset
+- arvokkuus
+- elämän filosofia
+- käytännön filosofia
+summary: 'Tutustu antiikin filosofien ajatuksiin – mistä Thalesin neuvoista ja Senecan latinalaisista lausahduksista voisi oppia nykyisestä elämästä. Kysymykset: Mitä tarkoittaa ''vapaa-aika arvokkuuden kera''? Ja miten pythagoralaiset vaikuttivat seksuaaliseen elämäntyyliin?'
+categories:
+- human-ai
+contentType: essay
+featured: false
+status: active
 ---
 
 # Filosofien ajattelun helmiä eKr.

@@ -1,8 +1,22 @@
 ---
-title: "Suomalaisen työelämän nykytila ja ennaltaehkäisevien toimien vaikuttavuus – syväanalyysi työ- ja organisaatiopsykologian näkökulmasta"
+title: Suomalaisen työelämän nykytila ja ennaltaehkäisevien toimien vaikuttavuus – syväanalyysi työ- ja organisaatiopsykologian näkökulmasta
 date: 2025-09-04
-tags: ["työelämä", "mielenterveys", "psykologia", "johtaminen", "IT", "SOTE", "organisaatiopsykologia", "työhyvinvointi", "preventiivinen johtaminen"]
-summary: "Suomalainen työelämä on kohdannut paradoksin: vaikka työhyvinvointi on parantunut monilla mittareilla, mielenterveysongelmat ovat kasvaneet jyrkästi — erityisesti IT-sektorissa, jossa autonomia ja projektilähtöinen työ voi olla sekä motivaation että rajojen hämärtyvyyden lähteä. Tässä analyysissa tarkastellaan, miksi preventiiviset johtamismallit eivät aina toimi, ja miten toimialakohtaiset erot (kuten SOTE- ja IT-alojen välillä) vaikuttavat työelämän hyvinvoinnin ja johtamisen haasteisiin."
+tags:
+- työelämä
+- mielenterveys
+- psykologia
+- johtaminen
+- IT
+- SOTE
+- organisaatiopsykologia
+- työhyvinvointi
+- preventiivinen johtaminen
+summary: 'Suomalainen työelämä on kohdannut paradoksin: vaikka työhyvinvointi on parantunut monilla mittareilla, mielenterveysongelmat ovat kasvaneet jyrkästi — erityisesti IT-sektorissa, jossa autonomia ja projektilähtöinen työ voi olla sekä motivaation että rajojen hämärtyvyyden lähteä. Tässä analyysissa tarkastellaan, miksi preventiiviset johtamismallit eivät aina toimi, ja miten toimialakohtaiset erot (kuten SOTE- ja IT-alojen välillä) vaikuttavat työelämän hyvinvoinnin ja johtamisen haasteisiin.'
+categories:
+- society
+contentType: literature-review
+featured: false
+status: active
 ---
 
 # Suomalaisen työelämän nykytila ja ennaltaehkäisevien toimien vaikuttavuus – syväanalyysi työ- ja organisaatiopsykologian näkökulmasta

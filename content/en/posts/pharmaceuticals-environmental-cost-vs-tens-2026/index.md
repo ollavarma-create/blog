@@ -1,21 +1,20 @@
 ---
-title: "The Hidden Cost of Pharmaceuticals: Environmental Toll, NNT Reality, and Why Non-Pharmaceutical Alternatives Like TENS Still Lose"
+title: 'The Hidden Cost of Pharmaceuticals: Environmental Toll, NNT Reality, and Why Non-Pharmaceutical Alternatives Like TENS Still Lose'
 date: 2026-05-01
 draft: false
 tags:
-  - environment
-  - pharmaceuticals
-  - TENS
-  - NNT
-  - sustainability
-  - healthcare-policy
-summary: >-
-  The pharmaceutical industry now has a higher carbon intensity than the
-  automotive sector and is the dominant source of micropollutants in European
-  waterways. At the same time, paracetamol — a first-line analgesic with a
-  Number Needed to Treat of 3.7 — outsells effective non-pharmacological
-  alternatives like TENS by orders of magnitude. This article examines the
-  data behind that paradox.
+- environment
+- pharmaceuticals
+- TENS
+- NNT
+- sustainability
+- healthcare-policy
+summary: The pharmaceutical industry now has a higher carbon intensity than the automotive sector and is the dominant source of micropollutants in European waterways. At the same time, paracetamol — a first-line analgesic with a Number Needed to Treat of 3.7 — outsells effective non-pharmacological alternatives like TENS by orders of magnitude. This article examines the data behind that paradox.
+categories:
+- society
+contentType: literature-review
+featured: false
+status: active
 ---
 
 ## The pharmaceutical paradox

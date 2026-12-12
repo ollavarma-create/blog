@@ -1,20 +1,20 @@
 ---
-title: "Voiko LLM säästää sosiaalihuollon kuluissa? Kaksi vuotta Sosiaalineuvojan jälkeen"
+title: Voiko LLM säästää sosiaalihuollon kuluissa? Kaksi vuotta Sosiaalineuvojan jälkeen
 date: 2026-05-01
 draft: false
 tags:
-  - tekoäly
-  - LLM
-  - sosiaalihuolto
-  - hyvinvointialueet
-  - Sosiaalineuvoja
-summary: >
-  Lähes kaksi vuotta sitten julkaisin Sosiaalineuvojan — empaattisuuteen ja
-  Sosiaali- ja terveysministeriön tulkintaohjeisiin koulutetun virtuaalisen
-  avustajan. Sittemmin kielimallit ovat kehittyneet valtavasti ja niiden
-  käyttökustannukset romahtaneet. Tässä artikkelissa arvioin, paljonko
-  vastaavan ratkaisun laajemmalla käytöllä olisi voitu säästää, ja miksi
-  laajaa toteutusta ei vielä ole.
+- tekoäly
+- LLM
+- sosiaalihuolto
+- hyvinvointialueet
+- Sosiaalineuvoja
+summary: Lähes kaksi vuotta sitten julkaisin Sosiaalineuvojan — empaattisuuteen ja Sosiaali- ja terveysministeriön tulkintaohjeisiin koulutetun virtuaalisen avustajan. Sittemmin kielimallit ovat kehittyneet valtavasti ja niiden käyttökustannukset romahtaneet. Tässä artikkelissa arvioin, paljonko vastaavan ratkaisun laajemmalla käytöllä olisi voitu säästää, ja miksi laajaa toteutusta ei vielä ole.
+categories:
+- human-ai
+- society
+contentType: concept-design
+featured: false
+status: active
 ---
 
 ### Voiko LLM säästää sosiaalihuollon kuluissa? Kaksi vuotta Sosiaalineuvojan jälkeen

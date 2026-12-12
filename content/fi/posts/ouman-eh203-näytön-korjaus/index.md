@@ -1,18 +1,21 @@
 ---
-title: "Ouman EH-203:n LCD-näytön korjaus – zebrakumit, kontaktit ja hauras muovi"
+title: Ouman EH-203:n LCD-näytön korjaus – zebrakumit, kontaktit ja hauras muovi
 date: 2026-11-22
 draft: false
-description: "Ouman EH-203 -säätimen näytön merkit sekoilivat. Purin LCD-moduulin, tutkin kontaktit mikroskoopilla ja puhdistin zebrakumit. Tässä havainnot ja korjauksen tulos."
-summary: "Ouman EH-203:n näyttö sekoili ajoittain, mutta virtakatko palautti sen hetkeksi. Näyttömoduulin purkaminen paljasti, kuinka tärkeää zebrakumien puhtaus ja tasainen puristus ovat."
+description: Ouman EH-203 -säätimen näytön merkit sekoilivat. Purin LCD-moduulin, tutkin kontaktit mikroskoopilla ja puhdistin zebrakumit. Tässä havainnot ja korjauksen tulos.
+summary: Ouman EH-203:n näyttö sekoili ajoittain, mutta virtakatko palautti sen hetkeksi. Näyttömoduulin purkaminen paljasti, kuinka tärkeää zebrakumien puhtaus ja tasainen puristus ovat.
 tags:
-  - Ouman
-  - EH-203
-  - elektroniikka
-  - korjaus
-  - LCD
-  - tee-se-itse
+- Ouman
+- EH-203
+- elektroniikka
+- korjaus
+- LCD
+- tee-se-itse
 categories:
-  - Elektroniikka
+- engineering
+contentType: case-study
+featured: false
+status: active
 ---
 
 Ouman EH-203 on vanha mutta edelleen käyttökelpoinen lämmityksensäädin. Hankin käytetyn säätimen ESPHome- ja [Home Assistant -kehitystä](https://ollavarma-create.github.io/blog/fi/posts/ouman-trend-windows11/) varten ja varasäätimeksi. Säätimiä myydään käytettynä Tori.fi:ssä noin 100-250 euron hintaan, mutta niiden kunnosta ei todellisuudessa tiedä ennen testaamista. Ensimmäinen ostamani laite osoittautui kuitenkin vialliseksi, vaikka myyjä oli vakuuttanut sen toimivan. Ei ollut. Säätimestä puuttui sarjaliikennepiiri SP202ECP, näyttö roikkui irtonaisena pelkän lattakaapelin varassa (kiinnitysrivat katkenneet) ja kaiken lisäksi säädin ei lähtenyt käyntiin joka kerran. Sitten kun lähti käyntiin, sammui itsekseen. Onneksi olin maksanut 100 euroa + 9 euroa Toridiilillä. Lopulta sain laitteesta 100 euroa takaisin. Tappio siis 9 euroa. 

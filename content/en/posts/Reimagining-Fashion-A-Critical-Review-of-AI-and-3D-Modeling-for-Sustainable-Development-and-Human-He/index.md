@@ -1,8 +1,24 @@
 ---
-title: "Reimagining Fashion: A Critical Review of AI and 3D Modeling for Sustainable Development and Human Health"
+title: 'Reimagining Fashion: A Critical Review of AI and 3D Modeling for Sustainable Development and Human Health'
 date: 2025-06-25
-tags: ["fashion", "AI", "3D modeling", "sustainability", "microplastics", "human health", "digital fashion", "on-demand manufacturing", "ethical tech", "skin microbiome"]
-summary: "This critical review explores how AI and 3D modeling are reshaping fashion for sustainability and human health — from reducing textile waste and microplastic pollution to personalizing fit and preserving skin microbiome balance. Despite technological promise, ethical, economic, and environmental challenges remain."
+tags:
+- fashion
+- AI
+- 3D modeling
+- sustainability
+- microplastics
+- human health
+- digital fashion
+- on-demand manufacturing
+- ethical tech
+- skin microbiome
+summary: This critical review explores how AI and 3D modeling are reshaping fashion for sustainability and human health — from reducing textile waste and microplastic pollution to personalizing fit and preserving skin microbiome balance. Despite technological promise, ethical, economic, and environmental challenges remain.
+categories:
+- engineering
+- society
+contentType: literature-review
+featured: false
+status: active
 ---
 # Reimagining Fashion: A Critical Review of AI and 3D Modeling for Sustainable Development and Human Health
 

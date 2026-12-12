@@ -1,9 +1,20 @@
 ---
-title: "The Tenth Man, the Crisis Helpline, and the Quiet Power of AI"
+title: The Tenth Man, the Crisis Helpline, and the Quiet Power of AI
 date: 2026-11-06
 draft: false
-translationKey: "kymmenes-mies-kriisipuhelin-ai"
-tags: ["artificial intelligence", "philosophy", "emancipation", "swarm intelligence", "crisis work"]
+translationKey: kymmenes-mies-kriisipuhelin-ai
+tags:
+- artificial intelligence
+- philosophy
+- emancipation
+- swarm intelligence
+- crisis work
+categories:
+- human-ai
+- engineering
+contentType: personal-reflection
+featured: false
+status: active
 ---
 
 # The Tenth Man, the Crisis Helpline, and the Quiet Power of AI

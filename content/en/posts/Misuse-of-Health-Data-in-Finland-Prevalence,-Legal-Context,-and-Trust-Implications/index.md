@@ -1,8 +1,22 @@
 ---
-title: "Misuse of Health Data in Finland: Prevalence, Legal Context, and Trust Implications"
+title: 'Misuse of Health Data in Finland: Prevalence, Legal Context, and Trust Implications'
 date: 2025-05-29
-tags: ["health data", "privacy", "data misuse", "Finland", "GDPR", "re-identification", "public trust", "FinRegistry", "data ethics"]
-summary: "This report examines the underreported risks of health data misuse in Finland — including the controversial FinRegistry dataset — and evaluates how legal frameworks, technical vulnerabilities, and public trust intersect in one of Europe’s most data-savvy nations."
+tags:
+- health data
+- privacy
+- data misuse
+- Finland
+- GDPR
+- re-identification
+- public trust
+- FinRegistry
+- data ethics
+summary: This report examines the underreported risks of health data misuse in Finland — including the controversial FinRegistry dataset — and evaluates how legal frameworks, technical vulnerabilities, and public trust intersect in one of Europe’s most data-savvy nations.
+categories:
+- society
+contentType: literature-review
+featured: false
+status: active
 ---
 
 # Misuse of Health Data in Finland: Prevalence, Legal Context, and Trust Implications

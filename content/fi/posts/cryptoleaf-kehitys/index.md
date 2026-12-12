@@ -1,11 +1,24 @@
 ---
-title: "CryptoLeaf – epäilystä kokeelliseksi tutkimukseksi"
+title: CryptoLeaf – epäilystä kokeelliseksi tutkimukseksi
 date: 2026-11-20
 draft: false
 translation-key: cryptoleaf-kehitys
-description: "Kuinka epäily piilotetusta informaatiosta johti steganografiatyökaluun, MP3- ja JPEG-kokeisiin sekä uudenlaiseen tekoälyavusteiseen tutkimukseen."
-summary: "CryptoLeaf alkoi kysymyksestä, jota en osannut todistaa. Matkalla syntyi toimiva ohjelma, joukko epäonnistuneita kokeita ja paljon kiinnostavampia kysymyksiä."
-tags: ["CryptoLeaf", "steganografia", "tekoäly", "GPT-6", "signaalinkäsittely", "avoin lähdekoodi", "tutkimus"]
+description: Kuinka epäily piilotetusta informaatiosta johti steganografiatyökaluun, MP3- ja JPEG-kokeisiin sekä uudenlaiseen tekoälyavusteiseen tutkimukseen.
+summary: CryptoLeaf alkoi kysymyksestä, jota en osannut todistaa. Matkalla syntyi toimiva ohjelma, joukko epäonnistuneita kokeita ja paljon kiinnostavampia kysymyksiä.
+tags:
+- CryptoLeaf
+- steganografia
+- tekoäly
+- GPT-6
+- signaalinkäsittely
+- avoin lähdekoodi
+- tutkimus
+categories:
+- engineering
+- research
+contentType: case-study
+featured: false
+status: active
 ---
 
 *Entä jos kuva tai äänitiedosto sisältää muutakin kuin sen, minkä näemme tai kuulemme?*

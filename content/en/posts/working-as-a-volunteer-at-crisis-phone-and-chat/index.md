@@ -1,20 +1,26 @@
 ---
-title: "Working as a volunteer at crisis phone and chat"
+title: Working as a volunteer at crisis phone and chat
 date: 2024-09-04
 tags:
-  - volunteering
-  - crisis work
-  - mental health
-  - self-harm
-  - suicide prevention
-  - ethics
-  - helping profession
-  - youth
-  - red cross
-  - sekasin chat
-  - crisis helpline
-summary: "Experiences as a volunteer on a crisis helpline and in the Sekasin chat: building interaction, encountering self-harm and suicidal clients, professional boundaries, ethical challenges, and the importance of debriefing and work supervision for volunteer well-being."
+- volunteering
+- crisis work
+- mental health
+- self-harm
+- suicide prevention
+- ethics
+- helping profession
+- youth
+- red cross
+- sekasin chat
+- crisis helpline
+summary: 'Experiences as a volunteer on a crisis helpline and in the Sekasin chat: building interaction, encountering self-harm and suicidal clients, professional boundaries, ethical challenges, and the importance of debriefing and work supervision for volunteer well-being.'
 draft: false
+categories:
+- history
+- society
+contentType: personal-reflection
+featured: false
+status: active
 ---
 Anyone Can Volunteer as a Crisis Helper, but What Is It Really Like?
 

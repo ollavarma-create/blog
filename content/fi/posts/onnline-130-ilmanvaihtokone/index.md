@@ -1,10 +1,21 @@
 ---
-title: "Ilmanvaihdon salapoliisityö: miten optimoin Onnline 130 -koneen älykkääseen ohjaukseen"
+title: 'Ilmanvaihdon salapoliisityö: miten optimoin Onnline 130 -koneen älykkääseen ohjaukseen'
 date: 2026-11-04
 draft: false
-description: "Miten Home Assistant, ESP32 ja hieman purkamista paljastivat, että ilmanvaihtokoneeni vaihtoi ilmaa aivan liikaa – ja miten aion korjata sen."
-tags: ["Home Assistant", "ESP32", "Ilmanvaihto", "IoT", "Energiatehokkuus"]
-categories: ["Älykoti", "Projektit"]
+description: Miten Home Assistant, ESP32 ja hieman purkamista paljastivat, että ilmanvaihtokoneeni vaihtoi ilmaa aivan liikaa – ja miten aion korjata sen.
+tags:
+- Home Assistant
+- ESP32
+- Ilmanvaihto
+- IoT
+- Energiatehokkuus
+- Älykoti
+- Projektit
+categories:
+- engineering
+contentType: technical-documentation
+featured: false
+status: active
 ---
 
 

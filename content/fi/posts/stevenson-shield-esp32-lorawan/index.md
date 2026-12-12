@@ -1,17 +1,22 @@
 ---
-title: "Stevenson-suoja ESP32 LoRaWAN-sääasemalle — parametrinen 3D-tulostettu kotelo"
+title: Stevenson-suoja ESP32 LoRaWAN-sääasemalle — parametrinen 3D-tulostettu kotelo
 date: 2026-05-05
 draft: false
-description: "Parametrinen 3D-tulostettu Stevenson-suoja ESP32-pohjaiselle LoRaWAN-sääasemalle. Sisältää BME280-anturin, RFM95W LoRa-moduulin, 18650-akun, MPPT-aurinkosähkölatauksen ja säädettävän aurinkopaneelin kiinnikkeen."
+description: Parametrinen 3D-tulostettu Stevenson-suoja ESP32-pohjaiselle LoRaWAN-sääasemalle. Sisältää BME280-anturin, RFM95W LoRa-moduulin, 18650-akun, MPPT-aurinkosähkölatauksen ja säädettävän aurinkopaneelin kiinnikkeen.
 tags:
-  - esp32
-  - lorawan
-  - 3d-tulostus
-  - fusion360
-  - iot
-  - embedded
-  - petg
-  - stevenson-suoja
+- esp32
+- lorawan
+- 3d-tulostus
+- fusion360
+- iot
+- embedded
+- petg
+- stevenson-suoja
+categories:
+- engineering
+contentType: technical-documentation
+featured: false
+status: active
 ---
 Tämä on **ESP32-pohjaisen LoRaWAN-sääasemani projektin kotelointi**. Ultra Low Power elektroniikka, laiteohjelmisto (C++), kytkentäkuvat ja rakennusohjeet löytyvät [lorawan-repositoriosta Githubista](https://github.com/ollavarma-create/lorawan). 
 

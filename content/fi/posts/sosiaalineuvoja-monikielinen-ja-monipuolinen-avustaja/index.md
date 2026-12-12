@@ -1,8 +1,30 @@
 ---
-title: "Sosiaalineuvoja — Monikielinen ja Monipuolinen Avustaja"
+title: Sosiaalineuvoja — Monikielinen ja Monipuolinen Avustaja
 date: 2025-05-07
-tags: ["sosiaalityö", "monikielinen", "virtuaalineuvoja", "kriisipalvelut", "tuki", "säästäjä", "innovaatiot", "hyvinvointi", "maahanmuuttajat", "vammaiset", "kela", "työvoima", "perhe", "vanhus", "mielenterveys", "ChatGPT"]
-summary: "Sosiaalineuvoja on monikielinen virtuaalineuvoja, joka auttaa sosiaalityöntekijöitä ja yleisöä sosiaalipalveluiden, taloudellisen tuen, kriisitilanteiden ja erityistarpeiden kysymyksissä. Toimii Suomen lainsäädännön mukaisesti ja on käytössä ilmaiseksi ChatGPT-palvelussa."
+tags:
+- sosiaalityö
+- monikielinen
+- virtuaalineuvoja
+- kriisipalvelut
+- tuki
+- säästäjä
+- innovaatiot
+- hyvinvointi
+- maahanmuuttajat
+- vammaiset
+- kela
+- työvoima
+- perhe
+- vanhus
+- mielenterveys
+- ChatGPT
+summary: Sosiaalineuvoja on monikielinen virtuaalineuvoja, joka auttaa sosiaalityöntekijöitä ja yleisöä sosiaalipalveluiden, taloudellisen tuen, kriisitilanteiden ja erityistarpeiden kysymyksissä. Toimii Suomen lainsäädännön mukaisesti ja on käytössä ilmaiseksi ChatGPT-palvelussa.
+categories:
+- human-ai
+- society
+contentType: concept-design
+featured: false
+status: active
 ---
 
 # Sosiaalineuvoja — Monikielinen ja Monipuolinen Avustaja

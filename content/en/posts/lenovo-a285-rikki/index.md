@@ -1,21 +1,26 @@
 ---
-title: "How Linux Survives Severe Memory Failure: Diagnostics and Error Handling"
-translationKey: "lenovo-a285-memory-error"
+title: 'How Linux Survives Severe Memory Failure: Diagnostics and Error Handling'
+translationKey: lenovo-a285-memory-error
 date: 2026-05-17
 draft: false
 tags:
-  - linux
-  - fedora
-  - hardware
-  - troubleshooting
-  - memory
-  - btrfs
-  - diagnostics
-  - windows
-  - lenovo
-  - solderedram
-  - luks2
-summary: "A real-world account of how Fedora 44 and BTRFS survived a severe RAM failure, including the diagnostic process and kernel-level error handling mechanisms."
+- linux
+- fedora
+- hardware
+- troubleshooting
+- memory
+- btrfs
+- diagnostics
+- windows
+- lenovo
+- solderedram
+- luks2
+summary: A real-world account of how Fedora 44 and BTRFS survived a severe RAM failure, including the diagnostic process and kernel-level error handling mechanisms.
+categories:
+- engineering
+contentType: case-study
+featured: false
+status: active
 ---
 
 # Introduction

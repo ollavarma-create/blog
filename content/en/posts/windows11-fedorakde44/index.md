@@ -1,19 +1,24 @@
 ---
-title: "Installing Fedora Linux 44 (KDE Plasma) Alongside Windows 11 – Complete Guide"
-translation-key: "fedora-kde-plasma-windows11"
+title: Installing Fedora Linux 44 (KDE Plasma) Alongside Windows 11 – Complete Guide
+translation-key: fedora-kde-plasma-windows11
 date: 2026-05-20
 draft: false
 type: post
 tags:
-  - linux
-  - fedora
-  - kde-plasma
-  - dual-boot
-  - windows-11
-  - installation-guide
-  - luks
-  - efi 
-summary: "A step-by-step guide for installing Fedora 44 KDE alongside Windows 11. Includes a solution for the OEM disk EFI issue, LUKS encryption, a workaround for the NVIDIA installer bug, and post-installation tips for developers."
+- linux
+- fedora
+- kde-plasma
+- dual-boot
+- windows-11
+- installation-guide
+- luks
+- efi
+summary: A step-by-step guide for installing Fedora 44 KDE alongside Windows 11. Includes a solution for the OEM disk EFI issue, LUKS encryption, a workaround for the NVIDIA installer bug, and post-installation tips for developers.
+categories:
+- engineering
+contentType: tutorial
+featured: false
+status: active
 ---
 
 # Installing Fedora Linux 44 (KDE Plasma) Alongside Windows 11 – Complete Guide

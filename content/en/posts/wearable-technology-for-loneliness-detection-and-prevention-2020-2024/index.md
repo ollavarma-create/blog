@@ -1,8 +1,18 @@
 ---
-title: "Wearable Technology for Loneliness Detection and Prevention (2020–2024)"
+title: Wearable Technology for Loneliness Detection and Prevention (2020–2024)
 date: 2025-05-22
-tags: ["wearables", "aging", "loneliness", "psychology"]
-summary: "Recent studies (2020–2024) demonstrate a growing interest in using wearable and mobile technology to detect and mitigate loneliness and social isolation in older adults."
+tags:
+- wearables
+- aging
+- loneliness
+- psychology
+summary: Recent studies (2020–2024) demonstrate a growing interest in using wearable and mobile technology to detect and mitigate loneliness and social isolation in older adults.
+categories:
+- human-ai
+- society
+contentType: literature-review
+featured: false
+status: active
 ---
 
 # Wearable Technology for Loneliness Detection and Prevention (2020–2024)

@@ -1,20 +1,25 @@
 ---
-title: "Atostek ID 4.5 -kortinlukijan käyttöönotto Linux Mint 22.3 -järjestelmässä"
+title: Atostek ID 4.5 -kortinlukijan käyttöönotto Linux Mint 22.3 -järjestelmässä
 date: 2026-05-07
 draft: false
-summary: "Kattava opas Atostek ID-kortinlukijaohjelmiston asentamiseen ja vianmääritykseen Linux Mintissä. Käsittelee PKCS#11-moduulin rekisteröintiä p11-kitiin, Firefox-yhteensopivuutta ja DVV-tunnistautumisen toimivuuden varmistamista."
+summary: Kattava opas Atostek ID-kortinlukijaohjelmiston asentamiseen ja vianmääritykseen Linux Mintissä. Käsittelee PKCS#11-moduulin rekisteröintiä p11-kitiin, Firefox-yhteensopivuutta ja DVV-tunnistautumisen toimivuuden varmistamista.
 tags:
-  - Atostek ID
-  - Linux Mint
-  - varmennekortti
-  - PKCS#11
-  - p11-kit
-  - Firefox
-  - DVV
-  - tunnistautuminen
-  - smart card
-  - vianmääritys
-  - SOTE
+- Atostek ID
+- Linux Mint
+- varmennekortti
+- PKCS#11
+- p11-kit
+- Firefox
+- DVV
+- tunnistautuminen
+- smart card
+- vianmääritys
+- SOTE
+categories:
+- engineering
+contentType: tutorial
+featured: false
+status: active
 ---
 
 ## Johdanto

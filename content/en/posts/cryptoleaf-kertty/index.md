@@ -1,11 +1,26 @@
 ---
-title: "A Touch of Paw Magic – When a Christmas Card Became a Steganography Field Test"
+title: A Touch of Paw Magic – When a Christmas Card Became a Steganography Field Test
 date: 2026-12-04
 draft: false
 translationKey: cryptoleaf-kerttu
-description: "An AI-generated Christmas card featuring Kerttu, a Christmas poem hidden using Cryptoleaf, and an unexpected discovery about steganography surviving Facebook and WhatsApp image processing."
-tags: ["Cryptoleaf", "Steganography", "DWT", "Artificial Intelligence", "ChatGPT", "Christmas", "Facebook", "WhatsApp"]
-categories: ["Projects", "Technology"]
+description: An AI-generated Christmas card featuring Kerttu, a Christmas poem hidden using Cryptoleaf, and an unexpected discovery about steganography surviving Facebook and WhatsApp image processing.
+tags:
+- Cryptoleaf
+- Steganography
+- DWT
+- Artificial Intelligence
+- ChatGPT
+- Christmas
+- Facebook
+- WhatsApp
+- Projects
+- Technology
+categories:
+- engineering
+- research
+contentType: case-study
+featured: false
+status: active
 ---
 
 ## It All Started with a Christmas Decoration

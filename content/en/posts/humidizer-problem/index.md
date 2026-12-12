@@ -1,11 +1,26 @@
 ---
-title: "The Unexpected Impact of a Simple Humidifier: A Data-Driven Journey"
-translation-key: "unexpected_impact_humidifier"
+title: 'The Unexpected Impact of a Simple Humidifier: A Data-Driven Journey'
+translation-key: unexpected_impact_humidifier
 date: 2026-05-16
 draft: false
-categories: ["Home Automation", "IoT", "Data Analysis"]
-tags: ["Grafana", "InfluxDB", "Home Assistant", "MQTT", "Air Quality", "Humidity", "Smart Home"]
-description: "How a small humidifier purchase revealed the importance of comprehensive home monitoring and data analysis."
+categories:
+- engineering
+- research
+tags:
+- Grafana
+- InfluxDB
+- Home Assistant
+- MQTT
+- Air Quality
+- Humidity
+- Smart Home
+- Home Automation
+- IoT
+- Data Analysis
+description: How a small humidifier purchase revealed the importance of comprehensive home monitoring and data analysis.
+contentType: case-study
+featured: false
+status: active
 ---
 
 ## The Hidden Story Behind a Simple Purchase

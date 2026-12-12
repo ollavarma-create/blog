@@ -1,8 +1,21 @@
 ---
-title: "Siltoja rakentamassa: tekoälypohjainen viestintä vammaisille ja eläimille, strategisin vaikutuksin"
+title: 'Siltoja rakentamassa: tekoälypohjainen viestintä vammaisille ja eläimille, strategisin vaikutuksin'
 date: 2025-07-14
-tags: ["tekoäly", "viestintä", "vammaisuus", "eläinten viestintä", "innovaatiot", "sotilastiedustelu", "AI-strategiat"]
-summary: "Tämä raportti syventyy tekoälyn (AI) mullistavaan potentiaaliin viestinnän uudistamisessa vammaisten henkilöiden kohdalla ja lajienvälisen ymmärryksen edistämisessä. Se käsittää myös tekoälyn soveltamista eläinten käyttäytymisen analysointiin ja sen strategisia vaikutuksia sotilastiedusteluun, kuten NATO:n operaatioihin, sekä kaksisuuntaista viestintää kuurosokeille henkilöille."
+tags:
+- tekoäly
+- viestintä
+- vammaisuus
+- eläinten viestintä
+- innovaatiot
+- sotilastiedustelu
+- AI-strategiat
+summary: Tämä raportti syventyy tekoälyn (AI) mullistavaan potentiaaliin viestinnän uudistamisessa vammaisten henkilöiden kohdalla ja lajienvälisen ymmärryksen edistämisessä. Se käsittää myös tekoälyn soveltamista eläinten käyttäytymisen analysointiin ja sen strategisia vaikutuksia sotilastiedusteluun, kuten NATO:n operaatioihin, sekä kaksisuuntaista viestintää kuurosokeille henkilöille.
+categories:
+- human-ai
+- society
+contentType: concept-design
+featured: false
+status: active
 ---
 
 # Siltoja rakentamassa: tekoälypohjainen viestintä vammaisille ja eläimille, strategisin vaikutuksin

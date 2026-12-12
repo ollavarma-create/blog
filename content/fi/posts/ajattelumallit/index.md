@@ -1,27 +1,33 @@
 ---
-title: "Ajattelumallien synteesi kompleksisten yhteiskuntatehtävien ratkaisussa"
+title: Ajattelumallien synteesi kompleksisten yhteiskuntatehtävien ratkaisussa
 date: 2026-05-13
 draft: false
-summary: "Tämä tutkimusraportti analysoi ja syventyy annettujen dokumenttien väittämiin laajasti useiden ajattelumallien – kriittisen, luovan ja systemaattisen ajattelun – synteesin kautta."
+summary: Tämä tutkimusraportti analysoi ja syventyy annettujen dokumenttien väittämiin laajasti useiden ajattelumallien – kriittisen, luovan ja systemaattisen ajattelun – synteesin kautta.
 tags:
-  - ajattelumallit
-  - divergenssi
-  - konvergenssi
-  - yhteiskunta  
-  - järjestelmällinen ajattelu
-  - luova ajattelu
-  - epistemologinen pluralismi
-  - reflektiivinen ajattelu
-  - kognitiiviset biasit
-  - päätöksenteko
-  - johtaminen
-  - innovaatio
-  - muutosjohtaminen
-  - tekoäly
-  - moniarvoisuus
-  - kestävä kehitys
-  - 21. vuosisadan taidot
-  - kulttuurimuutos
+- ajattelumallit
+- divergenssi
+- konvergenssi
+- yhteiskunta
+- järjestelmällinen ajattelu
+- luova ajattelu
+- epistemologinen pluralismi
+- reflektiivinen ajattelu
+- kognitiiviset biasit
+- päätöksenteko
+- johtaminen
+- innovaatio
+- muutosjohtaminen
+- tekoäly
+- moniarvoisuus
+- kestävä kehitys
+- 21. vuosisadan taidot
+- kulttuurimuutos
+categories:
+- research
+- human-ai
+contentType: essay
+featured: false
+status: active
 ---
 
 # Ei vain yksi oikea vastaus: ajattelumallien synteesi kompleksisten yhteiskuntatehtävien ratkaisussa

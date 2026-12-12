@@ -1,9 +1,27 @@
 ---
-title: "From Hobby Chickens to the IoT World — Part 4"
+title: From Hobby Chickens to the IoT World — Part 4
 date: 2024-12-16
-summary: "Design a screw‑free, magnet‑mounted 3D‑printed enclosure for BME280 sensors using Fusion 360. Learn parametric modeling, sliding fits, and component linking to monitor HVAC performance with MQTT, InfluxDB, and Grafana."
-tags: ["fusion360", "iot", "gadgets", "3d", "3dprinting", "3ddesign", "hvac", "sensors", "cad", "parametric-design", "enclosure-design", "bme280", "esp32"]
+summary: Design a screw‑free, magnet‑mounted 3D‑printed enclosure for BME280 sensors using Fusion 360. Learn parametric modeling, sliding fits, and component linking to monitor HVAC performance with MQTT, InfluxDB, and Grafana.
+tags:
+- fusion360
+- iot
+- gadgets
+- 3d
+- 3dprinting
+- 3ddesign
+- hvac
+- sensors
+- cad
+- parametric-design
+- enclosure-design
+- bme280
+- esp32
 draft: false
+categories:
+- engineering
+contentType: case-study
+featured: false
+status: active
 ---
 
 ### From Hobby Chickens to the IoT World — Part 4

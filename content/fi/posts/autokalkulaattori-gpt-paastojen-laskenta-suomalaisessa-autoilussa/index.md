@@ -1,8 +1,30 @@
 ---
-title: "Autokalkulaattori GPT – kustannusten ja päästöjen laskenta suomalaisessa autoilussa"
+title: Autokalkulaattori GPT – kustannusten ja päästöjen laskenta suomalaisessa autoilussa
 date: 2025-09-17
-tags: ["autokalkulaattori", "kustannukset", "päästöt", "autoilu", "ilmastopanee", "GPT", "suomi", "verot", "huollot", "kustannusvertailu", "CO₂", "käyttövoima", "sähköauto", "hybridi", "diesel", "bensiini"]
-summary: "Tarkka ja selkeä GPT-malli autokustannusten ja päästöjen laskentaa suomalaisessa autoilussa. Vertaile autoja rinnakkain, laske kustannukset per kilometri ja arvioi ilmastovaikutuksia – kaikki yksinkertaisesti ja realistisesti."
+tags:
+- autokalkulaattori
+- kustannukset
+- päästöt
+- autoilu
+- ilmastopanee
+- GPT
+- suomi
+- verot
+- huollot
+- kustannusvertailu
+- CO₂
+- käyttövoima
+- sähköauto
+- hybridi
+- diesel
+- bensiini
+summary: Tarkka ja selkeä GPT-malli autokustannusten ja päästöjen laskentaa suomalaisessa autoilussa. Vertaile autoja rinnakkain, laske kustannukset per kilometri ja arvioi ilmastovaikutuksia – kaikki yksinkertaisesti ja realistisesti.
+categories:
+- human-ai
+- society
+contentType: concept-design
+featured: false
+status: active
 ---
 
 # Autokalkulaattori GPT – kustannusten ja päästöjen laskenta suomalaisessa autoilussa

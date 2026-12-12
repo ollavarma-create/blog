@@ -1,10 +1,22 @@
 ---
-title: "Koodauksesta ongelmanratkaisuun – kolme vuotta LLM:n kanssa"
+title: Koodauksesta ongelmanratkaisuun – kolme vuotta LLM:n kanssa
 date: 2026-11-18
 draft: false
 translation-key: koodaus-llm-avulla
-summary: "Miten LLM-avusteinen ohjelmistokehitys muuttui MicroPython-funktioiden korjailusta kokonaisten Linux-sovellusten rakentamiseen GPT-6:n kanssa?"
-tags: ["AI", "LLM", "GPT-6", "ohjelmistokehitys", "vibekoodaus", "Linux"]
+summary: Miten LLM-avusteinen ohjelmistokehitys muuttui MicroPython-funktioiden korjailusta kokonaisten Linux-sovellusten rakentamiseen GPT-6:n kanssa?
+tags:
+- AI
+- LLM
+- GPT-6
+- ohjelmistokehitys
+- vibekoodaus
+- Linux
+categories:
+- human-ai
+- engineering
+contentType: personal-reflection
+featured: false
+status: active
 ---
 
 # Koodauksesta ongelmanratkaisuun – kolme vuotta LLM:n kanssa

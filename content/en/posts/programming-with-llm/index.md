@@ -1,10 +1,22 @@
 ---
-title: "From Writing Code to Solving Problems – Three Years with LLMs"
+title: From Writing Code to Solving Problems – Three Years with LLMs
 date: 2026-11-18
 draft: false
 translation-key: koodaus-llm-avulla
-summary: "How did LLM-assisted software development evolve from fixing MicroPython functions to building complete Linux applications with GPT-6?"
-tags: ["AI", "LLM", "GPT-6", "software development", "vibe coding", "Linux"]
+summary: How did LLM-assisted software development evolve from fixing MicroPython functions to building complete Linux applications with GPT-6?
+tags:
+- AI
+- LLM
+- GPT-6
+- software development
+- vibe coding
+- Linux
+categories:
+- human-ai
+- engineering
+contentType: personal-reflection
+featured: false
+status: active
 ---
 
 # From Writing Code to Solving Problems – Three Years with LLMs

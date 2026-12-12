@@ -1,8 +1,23 @@
 ---
-title: "Kun algoritmi alkaa säädellä sananvapautta – mitä LinkedIn ei kerro sinulle?"
+title: Kun algoritmi alkaa säädellä sananvapautta – mitä LinkedIn ei kerro sinulle?
 date: 2025-06-30
-tags: ["linkedin", "algoritmit", "sanavapaus", "sosiaalinen media", "käyttäjäkokemus", "algoritminen hallinta", "verkostot", "sosiaalinen vastuu", "kriitinen ajattelu", "digitalisointi"]
-summary: "Tässä artikkelissa analysoin, miten LinkedInin algoritmit vaikuttavat käyttäjien sananvapautta ja keskusteluiden dynamiikkaa – erityisesti siinä, miten aktiivinen osallistuminen voi johtaa epäluottamuksiin ja algoritmisen 'hidastusmekanismin' vaikutuksiin, ilman selitystä tai varoitusviestejä käyttäjälle."
+tags:
+- linkedin
+- algoritmit
+- sanavapaus
+- sosiaalinen media
+- käyttäjäkokemus
+- algoritminen hallinta
+- verkostot
+- sosiaalinen vastuu
+- kriitinen ajattelu
+- digitalisointi
+summary: Tässä artikkelissa analysoin, miten LinkedInin algoritmit vaikuttavat käyttäjien sananvapautta ja keskusteluiden dynamiikkaa – erityisesti siinä, miten aktiivinen osallistuminen voi johtaa epäluottamuksiin ja algoritmisen 'hidastusmekanismin' vaikutuksiin, ilman selitystä tai varoitusviestejä käyttäjälle.
+categories:
+- society
+contentType: case-study
+featured: false
+status: active
 ---
 
 # Kun algoritmi alkaa säädellä sananvapautta – mitä LinkedIn ei kerro sinulle?

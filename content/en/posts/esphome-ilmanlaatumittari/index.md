@@ -1,10 +1,22 @@
 ---
-title: "Air Quality Monitor with ESPHome: What I Learned When the Display Wouldn't Cooperate"
+title: 'Air Quality Monitor with ESPHome: What I Learned When the Display Wouldn''t Cooperate'
 date: 2026-10-30
 draft: false
-tags: ["ESPHome", "Home Assistant", "ESP32", "DIY", "IoT", "C++", "Touchscreen"]
-summary: "I built an ESP32-based air quality monitor with a touchscreen and Home Assistant integration. Here are eight practical lessons to save you time when wrestling with ESPHome's display logic, touch events, and C++ API."
-translationKey: "air-quality-monitor-esphome"
+tags:
+- ESPHome
+- Home Assistant
+- ESP32
+- DIY
+- IoT
+- C++
+- Touchscreen
+summary: I built an ESP32-based air quality monitor with a touchscreen and Home Assistant integration. Here are eight practical lessons to save you time when wrestling with ESPHome's display logic, touch events, and C++ API.
+translationKey: air-quality-monitor-esphome
+categories:
+- engineering
+contentType: technical-documentation
+featured: false
+status: active
 ---
 
 

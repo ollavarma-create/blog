@@ -1,10 +1,21 @@
 ---
-title: "Autotallin älykäs ilmanvaihto – miksi suhteellinen kosteus ei riitä?"
+title: Autotallin älykäs ilmanvaihto – miksi suhteellinen kosteus ei riitä?
 date: 2026-11-23
 draft: false
-description: "Home Assistant ohjaa autotallin puhallinta suhteellisen ja absoluuttisen kosteuden perusteella. Laskentakaavat, apurit, hystereesi ja ensimmäiset havainnot."
-summary: "Kylmät ikkunanreunat hikoilivat, vaikka RH oli alle 60 %. Rakensin Home Assistantilla kosteuseroon perustuvan ilmanvaihdon ja seurasin, mitä tapahtui."
-tags: ["Home Assistant", "ilmanvaihto", "kosteus", "ESPHome", "automaatio", "rakennusfysiikka"]
+description: Home Assistant ohjaa autotallin puhallinta suhteellisen ja absoluuttisen kosteuden perusteella. Laskentakaavat, apurit, hystereesi ja ensimmäiset havainnot.
+summary: Kylmät ikkunanreunat hikoilivat, vaikka RH oli alle 60 %. Rakensin Home Assistantilla kosteuseroon perustuvan ilmanvaihdon ja seurasin, mitä tapahtui.
+tags:
+- Home Assistant
+- ilmanvaihto
+- kosteus
+- ESPHome
+- automaatio
+- rakennusfysiikka
+categories:
+- engineering
+contentType: technical-documentation
+featured: false
+status: active
 ---
 
 ## Kaikki alkoi autotallin lämmityksestä

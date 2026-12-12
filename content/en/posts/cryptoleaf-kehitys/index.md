@@ -1,11 +1,24 @@
 ---
-title: "CryptoLeaf – From Suspicion to Experimental Research"
+title: CryptoLeaf – From Suspicion to Experimental Research
 date: 2026-11-20
 draft: false
 translation-key: cryptoleaf-kehitys
-description: "How a suspicion about hidden information led to a steganography application, MP3 and JPEG experiments, and a new way of conducting AI-assisted research."
-summary: "CryptoLeaf began with a question I could not prove. Along the way, I built a working application, encountered numerous failed experiments, and discovered far more interesting questions."
-tags: ["CryptoLeaf", "steganography", "artificial intelligence", "GPT-6", "signal processing", "open source", "research"]
+description: How a suspicion about hidden information led to a steganography application, MP3 and JPEG experiments, and a new way of conducting AI-assisted research.
+summary: CryptoLeaf began with a question I could not prove. Along the way, I built a working application, encountered numerous failed experiments, and discovered far more interesting questions.
+tags:
+- CryptoLeaf
+- steganography
+- artificial intelligence
+- GPT-6
+- signal processing
+- open source
+- research
+categories:
+- engineering
+- research
+contentType: case-study
+featured: false
+status: active
 ---
 
 *What if an image or audio file contains more than we can see or hear?*

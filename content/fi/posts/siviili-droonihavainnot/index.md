@@ -1,20 +1,26 @@
 ---
-title: "Passiivinen Skywatcher: Droonihavainto siviili-infrastruktuurin, SDR:n ja tekoälyn avulla"
+title: 'Passiivinen Skywatcher: Droonihavainto siviili-infrastruktuurin, SDR:n ja tekoälyn avulla'
 date: 2026-05-06
 draft: false
 language: fi
 tags:
-  - droonit
-  - SDR
-  - LoRaWAN
-  - WiFi-CSI
-  - passiivitutka
-  - koneoppiminen
-  - maanpuolustus
-  - hamradio
-  - innovaatiot
-  - tutkimus
-summary: "Tutkimusraportti passiivisesta droonien havainnointijärjestelmästä, joka yhdistää SDR-, WiFi CSI- ja LoRaWAN-teknologiat sensorifuusion ja koneoppimisen avulla."
+- droonit
+- SDR
+- LoRaWAN
+- WiFi-CSI
+- passiivitutka
+- koneoppiminen
+- maanpuolustus
+- hamradio
+- innovaatiot
+- tutkimus
+summary: Tutkimusraportti passiivisesta droonien havainnointijärjestelmästä, joka yhdistää SDR-, WiFi CSI- ja LoRaWAN-teknologiat sensorifuusion ja koneoppimisen avulla.
+categories:
+- engineering
+- society
+contentType: concept-design
+featured: false
+status: active
 ---
 
 Päivitys 15.7.2025 julkaistuun englanninkieliseen artikkeliini [Passive Radar Systems for Voluntary National Defense: Leveraging Civilian Infrastructure for Enhanced Situational Awareness](https://ollavarma-create.github.io/blog/en/posts/passive-radar-systems-for-voluntary-national-defense-leveraging-civilian-infrastructure-for-enhanced/) ja [artikkelin suomennokseen](https://ollavarma-create.github.io/blog/fi/posts/droonien-akustinen-ja-radiotaajuuksiin-perustuva-tunnistus-ja-paikannus/).

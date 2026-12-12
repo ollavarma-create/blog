@@ -1,21 +1,26 @@
 ---
-title: "Kun kone alkaa näyttää ihmiseltä: fenomenologia ihmisen ja tekoälyn rajapinnalla"
-translation-key: "kun-kone-on-ihminen"
+title: 'Kun kone alkaa näyttää ihmiseltä: fenomenologia ihmisen ja tekoälyn rajapinnalla'
+translation-key: kun-kone-on-ihminen
 date: 2026-05-24
 draft: false
-description: "Ensimmäisen persoonan fenomenologinen tarkastelu siitä, mitä tapahtuu ihmisen havainnolle, luottamukselle ja empatialle, kun tekoäly siirtyy työkalusta arjen ympäristöksi."
-summary: "Kun tekoäly siirtyy sähköisestä tekoälytyökalusta arjen ympäristöksi, se ei vain muuta tapaa, jolla työskentelemme – se muuttaa tapaa, jolla näemme todellisuuden. Tämä essee kuvaa neljää ilmiötä: havainnon uudelleenvirittymistä, läsnäolon kulumista epävarmuudesta, empatian muuttumista malliksi ja pelkoa paljastaa tietämättömyytensä koneelle. Tekoäly ei vie empatiaa, luottamusta tai osaamista, vaan tekee niistä näkyviä rakenteita, jotka vaativat tietoisempaa, ruumiillistunutta läsnäoloa."
+description: Ensimmäisen persoonan fenomenologinen tarkastelu siitä, mitä tapahtuu ihmisen havainnolle, luottamukselle ja empatialle, kun tekoäly siirtyy työkalusta arjen ympäristöksi.
+summary: 'Kun tekoäly siirtyy sähköisestä tekoälytyökalusta arjen ympäristöksi, se ei vain muuta tapaa, jolla työskentelemme – se muuttaa tapaa, jolla näemme todellisuuden. Tämä essee kuvaa neljää ilmiötä: havainnon uudelleenvirittymistä, läsnäolon kulumista epävarmuudesta, empatian muuttumista malliksi ja pelkoa paljastaa tietämättömyytensä koneelle. Tekoäly ei vie empatiaa, luottamusta tai osaamista, vaan tekee niistä näkyviä rakenteita, jotka vaativat tietoisempaa, ruumiillistunutta läsnäoloa.'
 tags:
-  - tekoäly
-  - fenomenologia
-  - empatia
-  - luottamus
-  - havainto
-  - ihmisen ja koneen vuorovaikutus
-  - neuroplastisuus
-  - digitalisaatio
-  - kriisityö
-  - tekoälyetiikka
+- tekoäly
+- fenomenologia
+- empatia
+- luottamus
+- havainto
+- ihmisen ja koneen vuorovaikutus
+- neuroplastisuus
+- digitalisaatio
+- kriisityö
+- tekoälyetiikka
+categories:
+- human-ai
+contentType: essay
+featured: false
+status: active
 ---
 
 

@@ -1,9 +1,23 @@
 ---
-title: "How to Move Your Windows 10 Dual‑Boot (UEFI+GRUB) into VirtualBox on Linux Mint 22 / Ubuntu 24.04"
+title: How to Move Your Windows 10 Dual‑Boot (UEFI+GRUB) into VirtualBox on Linux Mint 22 / Ubuntu 24.04
 date: 2024-10-18
-summary: "Step-by-step guide to convert an existing Windows 10 UEFI/GRUB dual-boot installation into a VirtualBox VM on Linux Mint 22 (Wilma) or Ubuntu 24.04 LTS. Covers Disk2vhd, VDI conversion, EFI repair, and OEM license caveats."
-tags: ["virtualbox", "windows10", "linuxmint", "ubuntu", "dual-boot", "uefi", "grub", "migration", "windows-eol"]
+summary: Step-by-step guide to convert an existing Windows 10 UEFI/GRUB dual-boot installation into a VirtualBox VM on Linux Mint 22 (Wilma) or Ubuntu 24.04 LTS. Covers Disk2vhd, VDI conversion, EFI repair, and OEM license caveats.
+tags:
+- virtualbox
+- windows10
+- linuxmint
+- ubuntu
+- dual-boot
+- uefi
+- grub
+- migration
+- windows-eol
 draft: false
+categories:
+- engineering
+contentType: tutorial
+featured: false
+status: active
 ---
 
 With Windows 10 support ending on **14 October 2025**, I’ve been transitioning all my workstations to Linux Mint Wilma and servers to Ubuntu 24.04 LTS.

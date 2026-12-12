@@ -1,8 +1,23 @@
 ---
-title: "Matti Mallisen täydellinen kupla"
+title: Matti Mallisen täydellinen kupla
 date: 2025-08-26
-tags: ["psykologia", "sosiaalinen media", "tekoäly", "identiteetti", "filosofia", "algoritmit", "yhteiskunta", "illuusiot", "superhulttio"]
-summary: "Tässä artikkelissa analysoidaan, miten sosiaalisen median algoritmit ja tekoäly muodostavat illuusion merkityksestä – kuten Matti Mallinen, joka kokee olevansa joku, vaikka hänen kokemustaan ohjataan datan ja algoritmien avulla. Artikkeli yhdistää psykologian, filosofian ja teknologian, ja kysyy: riittääkö kokemus itsessään tekemään elämästä merkityksellistä, vaikka sen taustalla olisi pelkkä algoritmi?"
+tags:
+- psykologia
+- sosiaalinen media
+- tekoäly
+- identiteetti
+- filosofia
+- algoritmit
+- yhteiskunta
+- illuusiot
+- superhulttio
+summary: 'Tässä artikkelissa analysoidaan, miten sosiaalisen median algoritmit ja tekoäly muodostavat illuusion merkityksestä – kuten Matti Mallinen, joka kokee olevansa joku, vaikka hänen kokemustaan ohjataan datan ja algoritmien avulla. Artikkeli yhdistää psykologian, filosofian ja teknologian, ja kysyy: riittääkö kokemus itsessään tekemään elämästä merkityksellistä, vaikka sen taustalla olisi pelkkä algoritmi?'
+categories:
+- human-ai
+- society
+contentType: opinion
+featured: false
+status: active
 ---
 
 # Matti Mallisen täydellinen kupla

@@ -1,8 +1,24 @@
 ---
-title: "Droonien akustinen ja radiotaajuuksiin perustuva tunnistus ja paikannus"
+title: Droonien akustinen ja radiotaajuuksiin perustuva tunnistus ja paikannus
 date: 2025-09-25
-tags: ["ai", "droonit", "maanpuolustus", "passiivinen paikannus", "tekoäly", "koneoppiminen", "hamradio", "radioamatöörit", "säteilytutkimus", "turvallisuus"]
-summary: "Tässä teknisessä selvityksessä käsitellään droonien tunnistamista ja paikantamista akustisilla ja radiotaajuuksilla perustuen, erityisesti passiivisten koherenttien paikannusjärjestelmien (PCL) avulla. Artikkelissa korostetaan teknologian salaisuutta, kansalaistiedeen soveltamista ja tekoälyn roolia tulevaisuuden turvallisuusjärjestelmissä."
+tags:
+- ai
+- droonit
+- maanpuolustus
+- passiivinen paikannus
+- tekoäly
+- koneoppiminen
+- hamradio
+- radioamatöörit
+- säteilytutkimus
+- turvallisuus
+summary: Tässä teknisessä selvityksessä käsitellään droonien tunnistamista ja paikantamista akustisilla ja radiotaajuuksilla perustuen, erityisesti passiivisten koherenttien paikannusjärjestelmien (PCL) avulla. Artikkelissa korostetaan teknologian salaisuutta, kansalaistiedeen soveltamista ja tekoälyn roolia tulevaisuuden turvallisuusjärjestelmissä.
+categories:
+- engineering
+- society
+contentType: concept-design
+featured: false
+status: active
 ---
 
 # Droonien akustinen ja radiotaajuuksiin perustuva tunnistus ja paikannus

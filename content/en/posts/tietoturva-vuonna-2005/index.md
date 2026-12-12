@@ -1,11 +1,23 @@
 ---
-title: "Cybersecurity in 2005 and the Age of AI – Have We Learned Anything?"
+title: Cybersecurity in 2005 and the Age of AI – Have We Learned Anything?
 date: 2026-11-18
 draft: false
 translation-key: tietoturva-2005
-description: "A factory project in Wuxi, a security audit that stopped work, and the question of who verifies AI when systems grow too complex to understand."
-summary: "Firewalls, network segmentation and audits were familiar twenty years ago. Why do the same security lessons still matter in the age of AI agents?"
-tags: ["cybersecurity", "AI", "industrial automation", "leadership", "China", "history"]
+description: A factory project in Wuxi, a security audit that stopped work, and the question of who verifies AI when systems grow too complex to understand.
+summary: Firewalls, network segmentation and audits were familiar twenty years ago. Why do the same security lessons still matter in the age of AI agents?
+tags:
+- cybersecurity
+- AI
+- industrial automation
+- leadership
+- China
+- history
+categories:
+- history
+- engineering
+contentType: personal-reflection
+featured: true
+status: active
 ---
 
 *Technology changes. Responsibility does not disappear.*

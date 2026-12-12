@@ -1,15 +1,20 @@
 ---
-title: "Fedora, USB Storage and the AXAGON Dual-Bay Enclosure: When a Dock Causes Disk I/O Failures"
+title: 'Fedora, USB Storage and the AXAGON Dual-Bay Enclosure: When a Dock Causes Disk I/O Failures'
 date: 2026-11-03
 draft: false
 tags:
-  - Fedora
-  - Linux
-  - USB
-  - USB4
-  - AXAGON
-  - Lenovo
-  - Troubleshooting
+- Fedora
+- Linux
+- USB
+- USB4
+- AXAGON
+- Lenovo
+- Troubleshooting
+categories:
+- engineering
+contentType: tutorial
+featured: false
+status: active
 ---
 
 ## Introduction

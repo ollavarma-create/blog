@@ -1,8 +1,22 @@
 ---
-title: "AI:n aikakauden osaaminen: miksi konvergenssi kuolee ja divergenssi hallitsee?"
+title: 'AI:n aikakauden osaaminen: miksi konvergenssi kuolee ja divergenssi hallitsee?'
 date: 2025-10-04
-tags: ["ai", "filosofia", "sosiologia", "psykologia", "tulevaisuus", "eettinen kehys", "työautomatisointi", "ihmisen arvo", "tekoäly"]
-summary: "Tarkastellaan, miten tekoäly muuttaa ihmisen arvon määrittelyä ja työtehtävien luonnetta – ja miksi konvergentit, rutiininomaiset tehtävät ovat altistuneita automatisoinnille, kun taas divergentit, epärationaaliset ja sosiaaliset tehtävät edustavat tulevaisuuden osaamisen keskeistä arvoa."
+tags:
+- ai
+- filosofia
+- sosiologia
+- psykologia
+- tulevaisuus
+- eettinen kehys
+- työautomatisointi
+- ihmisen arvo
+- tekoäly
+summary: Tarkastellaan, miten tekoäly muuttaa ihmisen arvon määrittelyä ja työtehtävien luonnetta – ja miksi konvergentit, rutiininomaiset tehtävät ovat altistuneita automatisoinnille, kun taas divergentit, epärationaaliset ja sosiaaliset tehtävät edustavat tulevaisuuden osaamisen keskeistä arvoa.
+categories:
+- human-ai
+contentType: essay
+featured: false
+status: active
 ---
 
 # AI:n aikakauden osaaminen: miksi konvergenssi kuolee ja divergenssi hallitsee?

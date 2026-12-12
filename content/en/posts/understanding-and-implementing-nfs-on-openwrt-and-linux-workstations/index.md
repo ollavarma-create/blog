@@ -1,17 +1,22 @@
 ---
-title: "Understanding and Implementing NFS on OpenWrt and Linux Workstations"
+title: Understanding and Implementing NFS on OpenWrt and Linux Workstations
 date: 2024-11-22
 tags:
-  - OpenWrt
-  - NFS
-  - Linux
-  - NAS
-  - Storage
-  - USB
-  - Networking
-  - Homelab
-summary: "This guide explains how to set up NFS (Network File System) on OpenWrt routers to create a lightweight NAS using an external USB drive. It covers installing OpenWrt, preparing storage, configuring NFS exports, and mounting shares from Linux workstations. The article also highlights benefits like extending router lifespan, reducing e-waste, and using static IPs or CIDR for access control."
+- OpenWrt
+- NFS
+- Linux
+- NAS
+- Storage
+- USB
+- Networking
+- Homelab
+summary: This guide explains how to set up NFS (Network File System) on OpenWrt routers to create a lightweight NAS using an external USB drive. It covers installing OpenWrt, preparing storage, configuring NFS exports, and mounting shares from Linux workstations. The article also highlights benefits like extending router lifespan, reducing e-waste, and using static IPs or CIDR for access control.
 draft: false
+categories:
+- engineering
+contentType: tutorial
+featured: false
+status: active
 ---
 Network File System (NFS) is a versatile protocol for sharing directories across Linux systems.
 

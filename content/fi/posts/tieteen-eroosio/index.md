@@ -1,21 +1,25 @@
 ---
-title: "LLM-aikakauden tiedekriisi: konfabulaatio, toistettavuus ja tieteen rapautuminen"
-translation-key: "tieteen-eroosio-llm"
+title: 'LLM-aikakauden tiedekriisi: konfabulaatio, toistettavuus ja tieteen rapautuminen'
+translation-key: tieteen-eroosio-llm
 date: 2026-05-25
 draft: false
 tags:
-  - tekoäly
-  - tiede
-  - konfabulaatio
-  - LLM
-  - toistettavuuskriisi
-  - avoin tiede
+- tekoäly
+- tiede
+- konfabulaatio
+- LLM
+- toistettavuuskriisi
+- avoin tiede
+- tutkimus
+- tulevaisuus
 categories:
-  - tekoäly
-  - tutkimus
-  - tulevaisuus
-description: "Miten tieteellinen toistokriisi ja suurten kielimallien konfabulaatio kietoutuvat yhteen, ja millä uusilla menetelmillä tieteen luotettavuus voidaan palauttaa?"
-summary: "Tiede on murroksessa: toistokriisi ja LLM-konfabulaatio uhkaavat tiedon luotettavuutta. Tutustumme ongelman juurisyihin ja esittelemme ratkaisuja kuten Proof-Carrying Papers ja Schrödinger’s Machine."
+- research
+- human-ai
+description: Miten tieteellinen toistokriisi ja suurten kielimallien konfabulaatio kietoutuvat yhteen, ja millä uusilla menetelmillä tieteen luotettavuus voidaan palauttaa?
+summary: 'Tiede on murroksessa: toistokriisi ja LLM-konfabulaatio uhkaavat tiedon luotettavuutta. Tutustumme ongelman juurisyihin ja esittelemme ratkaisuja kuten Proof-Carrying Papers ja Schrödinger’s Machine.'
+contentType: essay
+featured: false
+status: active
 ---
 
 Raportin AI-avustaja: Qwen3.6-Plus Deep Research.

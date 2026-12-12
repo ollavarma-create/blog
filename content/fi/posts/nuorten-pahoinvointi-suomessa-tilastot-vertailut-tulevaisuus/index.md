@@ -1,8 +1,19 @@
 ---
-title: "Nuorten pahoinvointi Suomessa – tilastot, vertailut ja vaikutukset tulevaisuuteen sekä omakohtaisia kokemuksia kriisiauttamisesta"
+title: Nuorten pahoinvointi Suomessa – tilastot, vertailut ja vaikutukset tulevaisuuteen sekä omakohtaisia kokemuksia kriisiauttamisesta
 date: 2025-05-23
-tags: ["nuoret", "psykologinen hyvinvointi", "kriisiauttamisesta kokemus", "ahdistus ja pelko", "yhteiskuntatiede", "tukeva työ"]
-summary: "Tarkastellaan nuorten pahoinvointia Suomessa vuonna 2025, sen vaikutuksia tulevaisuuteen ja omakohtaisia kokemuksia kriisiauttamisesta. Artikkelissa käsitellään myös sosiaalisten pelkojen ja ahdistuksen vaikutuksia sekä käytännön menetelmiä niiden hallinnassa."
+tags:
+- nuoret
+- psykologinen hyvinvointi
+- kriisiauttamisesta kokemus
+- ahdistus ja pelko
+- yhteiskuntatiede
+- tukeva työ
+summary: Tarkastellaan nuorten pahoinvointia Suomessa vuonna 2025, sen vaikutuksia tulevaisuuteen ja omakohtaisia kokemuksia kriisiauttamisesta. Artikkelissa käsitellään myös sosiaalisten pelkojen ja ahdistuksen vaikutuksia sekä käytännön menetelmiä niiden hallinnassa.
+categories:
+- society
+contentType: literature-review
+featured: false
+status: active
 ---
 
 # Nuorten pahoinvointi Suomessa – tilastot, vertailut ja vaikutukset tulevaisuuteen sekä omakohtaisia kokemuksia kriisiauttamisesta

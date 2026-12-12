@@ -1,9 +1,20 @@
 ---
-title: "The Story Between the Frames – From a Greeting Card to Steganography Research"
+title: The Story Between the Frames – From a Greeting Card to Steganography Research
 date: 2026-12-07
 draft: false
 translationkey: happy-cryptoleaf
-tags: [Cryptoleaf, steganography, AI, Kdenlive, research]
+tags:
+- Cryptoleaf
+- steganography
+- AI
+- Kdenlive
+- research
+categories:
+- engineering
+- research
+contentType: case-study
+featured: false
+status: active
 ---
 
 My intention that morning was to make a New Year's greeting card using fireworks photographs I had taken in Hanko, Finland. A few hours later, I had a music video, 26 encrypted narrative fragments, and an experimental dataset on the effects of video compression on steganography.
