@@ -31,3 +31,10 @@ other = "Powered by"
 
 [hostedOn]
 other = "Hosted on"
+
+[archiveIntro]
+other = "All published articles by year. Archived articles are retained for historical reference."
+[archivedLabel]
+other = "Archived"
+[archivedNotice]
+other = "This article is archived and no longer actively maintained. Information may be outdated."
