@@ -890,3 +890,16 @@ nav.pagination {
   }
   .msg.user2::before {
     color: #f59e0b;
+
+/* Blog 2.0 editorial components */
+.archive-year { margin-block: 1.5rem; }
+.archive-list { list-style: none; margin-block: .5rem; }
+.archive-item { display: grid; grid-template-columns: 7rem minmax(0,1fr); gap: .6rem; padding: .5rem 0; border-bottom: 1px solid var(--c-border); }
+.archive-item time { font-size: var(--fs-sm); color: var(--c-text-2); font-variant-numeric: tabular-nums; }
+.editorial-label { display: inline-block; font-size: var(--fs-xs); color: var(--c-text-2); background: var(--c-surface-2); border: 1px solid var(--c-border); border-radius: var(--radius-sm); padding: .1rem .4rem; }
+.featured-posts { margin-block: 1.5rem; }
+.featured-posts ul { list-style: none; display: grid; gap: .75rem; margin-block: .75rem; }
+.featured-posts li { padding: .85rem; border: 1px solid var(--c-border); border-radius: var(--radius); background: var(--c-surface); }
+.featured-posts li p { color: var(--c-text-2); font-size: var(--fs-sm); }
+.article-status { padding: .85rem; margin-block: 1rem; border-inline-start: 3px solid var(--c-accent); background: var(--c-surface-2); }
+@media (max-width: 420px) { .archive-item { grid-template-columns: 1fr; gap: .1rem; } }
