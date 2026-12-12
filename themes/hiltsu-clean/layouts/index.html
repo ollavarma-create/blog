@@ -4,6 +4,9 @@
   {{ .Site.Language.Params.description }}
 </p>
 
+{{ partial "featured-posts.html" . }}
+
+<h2>{{ i18n "latestPosts" }}</h2>
 <ul class="post-list">
   {{ $pages := where .Site.RegularPages "Section" "posts" }}
   {{ $pages = where $pages "Params.status" "ne" "archived" }}
@@ -16,6 +19,7 @@
         {{ i18n "publishedOn" }} {{ .Date.Format "2.1.2006" }}
       </time>
     </div>
+    {{ partial "article-type.html" . }}
     {{ with .Summary }}
     <p class="post-summary">{{ . | plainify | truncate 240 }}</p>
     {{ end }}
