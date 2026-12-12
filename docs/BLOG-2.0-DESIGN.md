@@ -34,3 +34,6 @@ Check the archive on desktop and mobile, temporarily set featured and contentTyp
 
 ## Phase 3 — local search
 The existing stylesheet ended with two missing closing braces; these are repaired. Search uses Hugo-generated JSON embedded in the dedicated language-specific search page, with browser-side substring matching across titles, tags and plain article text. No external service, package manager or indexing step is needed. Archived posts are included and labelled. The index is downloaded only on the search page. This is intentionally a small-site alternative to Pagefind; reconsider Pagefind if search payload or latency becomes excessive. Test search in both languages, with Finnish accented characters, multiple terms, no results and archived posts. Verify mobile navigation and CSS in light and dark mode.
+
+## Phase 4 — topics
+Five stable category keys: engineering, research, human-ai, society, history. Assign one or more in front matter under categories (YAML list). The localized topics page groups active articles and lists unclassified articles separately. Existing categories and posts are not migrated yet. Search snippets decode HTML entities. CSS URL version changed to invalidate stale browser caches. Test category membership, unclassified articles and both languages before deployment.
