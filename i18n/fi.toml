@@ -31,3 +31,10 @@ other = "Toiminnassa"
 
 [hostedOn]
 other = "Sivutila"
+
+[archiveIntro]
+other = "Kaikki julkaistut artikkelit vuosittain. Arkistoidut artikkelit säilyvät historiallisena aineistona."
+[archivedLabel]
+other = "Arkistoitu"
+[archivedNotice]
+other = "Tämä artikkeli on arkistoitu eikä sitä enää aktiivisesti ylläpidetä. Tiedot voivat olla vanhentuneita."
