@@ -1,0 +1,17 @@
+{{ $pages := where .Site.RegularPages "Section" "posts" }}
+{{ $pages = where $pages "Params.status" "ne" "archived" }}
+{{ $featured := first 3 (where $pages "Params.featured" true) }}
+{{ with $featured }}
+<section class="featured-posts" aria-labelledby="featured-heading">
+<h2 id="featured-heading">{{ i18n "featuredPosts" }}</h2>
+<ul>
+{{ range . }}
+<li>
+{{ partial "article-type.html" . }}
+<h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+{{ with .Summary }}<p>{{ . | plainify | truncate 160 }}</p>{{ end }}
+</li>
+{{ end }}
+</ul>
+</section>
+{{ end }}
