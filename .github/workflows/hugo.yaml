@@ -6,6 +6,9 @@ on:
   pull_request:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '15 6 * * *'
+      timezone: 'Europe/Helsinki'
 
 permissions:
   contents: read
