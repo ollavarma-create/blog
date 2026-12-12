@@ -1,0 +1,19 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<p>{{ i18n "archiveIntro" }}</p>
+{{ $pages := where .Site.RegularPages "Section" "posts" }}
+{{ range $pages.GroupByDate "2006" }}
+<section>
+<h2>{{ .Key }} ({{ len .Pages }})</h2>
+<ul class="post-list">
+{{ range .Pages }}
+<li class="post-item">
+<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2.1.2006" }}</time>
+<a href="{{ .RelPermalink }}">{{ .Title }}</a>
+{{ if eq .Params.status "archived" }} — {{ i18n "archivedLabel" }}{{ end }}
+</li>
+{{ end }}
+</ul>
+</section>
+{{ end }}
+{{ end }}
