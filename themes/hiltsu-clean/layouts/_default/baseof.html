@@ -34,10 +34,10 @@
     {{ printf `<link rel=%q type=%q href=%q title=%q>` .Rel .MediaType.Type .Permalink $.Site.Title | safeHTML }}
   {{ end }}
 
-  <script src="{{ "js/theme.js" | absURL }}?v=1"></script>
+  <script src="{{ "js/theme.js" | absURL }}?v=2.1"></script>
   {{- /* Theme CSS */ -}}
   {{ $css := resources.Get "css/style.css" }}
-  {{ with $css }}<link rel="stylesheet" href="{{ (. | fingerprint).RelPermalink }}">{{ else }}<link rel="stylesheet" href="{{ "css/style.css" | absURL }}?v=blog2-6">{{ end }}
+  {{ with $css }}<link rel="stylesheet" href="{{ (. | fingerprint).RelPermalink }}">{{ else }}<link rel="stylesheet" href="{{ "css/style.css" | absURL }}?v=blog2-1-mobile">{{ end }}
 
   {{- /* Hreflang for multilingual SEO.
         Lists every translated version of this page plus the home pages. */ -}}
