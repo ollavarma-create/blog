@@ -955,3 +955,8 @@ html[lang="en"] .msg.user2::before { content: "AI"; }
 .theme-control { font-size: var(--fs-sm); }
 .theme-control select { font: inherit; color: var(--c-text); background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--radius-sm); padding: .25rem; }
 .theme-control[hidden] { display: none; }
+
+/* Editorial polish */
+.post-item > .editorial-label { align-self: flex-start; justify-self: start; width: fit-content; max-width: 100%; }
+.static-page .post-content > h2:first-child { margin-top: 0; }
+.site-nav a[aria-current="page"] { color: var(--c-accent); text-decoration: underline; text-underline-offset: .3em; }
