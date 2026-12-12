@@ -1,0 +1,18 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<p>{{ i18n "searchIntro" }}</p>
+<form class="search-form" role="search" id="local-search">
+<label for="search-query">{{ i18n "searchLabel" }}</label>
+<input id="search-query" type="search" autocomplete="off">
+</form>
+<p id="search-count" role="status" aria-live="polite"></p>
+<ul id="search-results" class="search-results"></ul>
+<noscript>{{ i18n "searchNoScript" }}</noscript>
+{{ $entries := slice }}
+{{ range where .Site.RegularPages "Section" "posts" }}
+{{ $entries = $entries | append (dict "title" .Title "url" .RelPermalink "summary" (.Summary | plainify | truncate 240) "body" (.Plain) "tags" (default (slice) .Params.tags) "archived" (eq .Params.status "archived")) }}
+{{ end }}
+<script type="application/json" id="search-data">{{ $entries | jsonify | safeJS }}</script>
+<script defer src="{{ "js/search.js" | absURL }}"></script>
+<div id="search-labels" hidden data-count="{{ i18n "searchResults" }}" data-archived="{{ i18n "archivedLabel" }}"></div>
+{{ end }}
