@@ -1,0 +1,4 @@
+{{ with .Params.contentType }}
+{{ $label := i18n (printf "type-%s" .) }}
+{{ if $label }}<span class="editorial-label">{{ $label }}</span>{{ end }}
+{{ end }}
