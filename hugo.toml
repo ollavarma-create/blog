@@ -75,15 +75,19 @@ buildDrafts = false
     [[languages.fi.menus.main]]
       name   = "Arkisto"
       url    = "/fi/archive/"
-      weight = 2
+      weight = 3
     [[languages.fi.menus.main]]
       name   = "Haku"
       url    = "/fi/search/"
-      weight = 3
+      weight = 4
+    [[languages.fi.menus.main]]
+      name   = "Aiheet"
+      url    = "/fi/topics/"
+      weight = 2
     [[languages.fi.menus.main]]
       name   = "Tietoa"
       url    = "/fi/about/"
-      weight = 4
+      weight = 5
 
   [languages.en]
     label = "English"
@@ -103,15 +107,19 @@ buildDrafts = false
     [[languages.en.menus.main]]
       name   = "Archive"
       url    = "/en/archive/"
-      weight = 2
+      weight = 3
     [[languages.en.menus.main]]
       name   = "Search"
       url    = "/en/search/"
-      weight = 3
+      weight = 4
+    [[languages.en.menus.main]]
+      name   = "Topics"
+      url    = "/en/topics/"
+      weight = 2
     [[languages.en.menus.main]]
       name   = "About"
       url    = "/en/about/"
-      weight = 4
+      weight = 5
 
 # --- Site-wide parameters -----------------------------------------------
 
