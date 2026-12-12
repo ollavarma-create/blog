@@ -70,3 +70,22 @@ other = "Hakusanat"
 other = "Hakutuloksia"
 [searchNoScript]
 other = "Haku edellyttää JavaScriptiä. Voit myös selata arkistoa."
+
+[topicsIntro]
+other = "Selaa aktiivisia artikkeleita aihepiireittäin."
+[exploreTopics]
+other = "Selaa aiheittain"
+[topicEmpty]
+other = "Ei vielä luokiteltuja artikkeleita."
+[unclassified]
+other = "Luokittelemattomat"
+[topic-engineering]
+other = "Tekniikka"
+[topic-research]
+other = "Tutkimus ja kokeet"
+[topic-human-ai]
+other = "Ihminen ja tekoäly"
+[topic-society]
+other = "Teknologia ja yhteiskunta"
+[topic-history]
+other = "Historia ja kokemukset"
