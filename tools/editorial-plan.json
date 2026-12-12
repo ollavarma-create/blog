@@ -1,0 +1,570 @@
+{
+  "version": 1,
+  "classificationBasis": "Provisional editorial classification based on audit paths, previous article review and selected full texts; review before applying.",
+  "entries": {
+    "Fusion-360-käyttöön-soveltuva-virtuaaliympäristö-Linux-hostin-alla": {
+      "categories": [
+        "engineering"
+      ],
+      "contentType": "tutorial"
+    },
+    "atostek-id-kortinlukija-linuxissa": {
+      "categories": [
+        "engineering"
+      ],
+      "contentType": "tutorial"
+    },
+    "raspberry-pi-sd-kortilta-ssd-oppas": {
+      "categories": [
+        "engineering"
+      ],
+      "contentType": "tutorial"
+    },
+    "raspberry-ssd-boot": {
+      "categories": [
+        "engineering"
+      ],
+      "contentType": "tutorial"
+    },
+    "reduntantti-pi-hole": {
+      "categories": [
+        "engineering"
+      ],
+      "contentType": "tutorial"
+    },
+    "fedora-kde-44-axagon": {
+      "categories": [
+        "engineering"
+      ],
+      "contentType": "tutorial"
+    },
+    "lenovo-thinkbook-fedora-dock-fix": {
+      "categories": [
+        "engineering"
+      ],
+      "contentType": "tutorial"
+    },
+    "moving-a-windows-10-uefi-grub-installation-to-virtualbox-on-linux-mint-wilma": {
+      "categories": [
+        "engineering"
+      ],
+      "contentType": "tutorial"
+    },
+    "understanding-and-implementing-nfs-on-openwrt-and-linux-workstations": {
+      "categories": [
+        "engineering"
+      ],
+      "contentType": "tutorial"
+    },
+    "windows11-fedorakde44": {
+      "categories": [
+        "engineering"
+      ],
+      "contentType": "tutorial"
+    },
+    "esphome-ilmanlaatumittari": {
+      "categories": [
+        "engineering"
+      ],
+      "contentType": "technical-documentation"
+    },
+    "ha-esphome-ouman": {
+      "categories": [
+        "engineering"
+      ],
+      "contentType": "technical-documentation"
+    },
+    "ha-salo-district-heating": {
+      "categories": [
+        "engineering"
+      ],
+      "contentType": "technical-documentation"
+    },
+    "onnline-130-ilmanvaihtokone": {
+      "categories": [
+        "engineering"
+      ],
+      "contentType": "technical-documentation"
+    },
+    "ouman-eh203-manager": {
+      "categories": [
+        "engineering"
+      ],
+      "contentType": "technical-documentation"
+    },
+    "ouman-trend-windows11": {
+      "categories": [
+        "engineering"
+      ],
+      "contentType": "technical-documentation"
+    },
+    "stevenson-shield-esp32-lorawan": {
+      "categories": [
+        "engineering"
+      ],
+      "contentType": "technical-documentation"
+    },
+    "älykäs-ilmanvaihto": {
+      "categories": [
+        "engineering"
+      ],
+      "contentType": "technical-documentation"
+    },
+    "lenovo-a285-rikki": {
+      "categories": [
+        "engineering"
+      ],
+      "contentType": "case-study"
+    },
+    "ouman-eh203-näytön-korjaus": {
+      "categories": [
+        "engineering"
+      ],
+      "contentType": "case-study"
+    },
+    "ouman-paluuvesi": {
+      "categories": [
+        "engineering"
+      ],
+      "contentType": "case-study"
+    },
+    "saving-a-fedora-install-from-disk-full-disaster": {
+      "categories": [
+        "engineering"
+      ],
+      "contentType": "case-study"
+    },
+    "troubleshooting-and-repairing-a-stiga-lawnmower-how-i-saved-money-by-finding-com": {
+      "categories": [
+        "engineering"
+      ],
+      "contentType": "case-study"
+    },
+    "from-hobby-chickens-to-the-iot-world--part-1": {
+      "categories": [
+        "engineering"
+      ],
+      "contentType": "case-study"
+    },
+    "from-hobby-chickens-to-the-iot-world-part-2": {
+      "categories": [
+        "engineering"
+      ],
+      "contentType": "case-study"
+    },
+    "from-hobby-chickens-to-the-iot-world-part-3": {
+      "categories": [
+        "engineering"
+      ],
+      "contentType": "case-study"
+    },
+    "from-hobby-chickens-to-the-iot-world-part-4": {
+      "categories": [
+        "engineering"
+      ],
+      "contentType": "case-study"
+    },
+    "cryptoleaf-study091226": {
+      "categories": [
+        "engineering",
+        "research"
+      ],
+      "contentType": "experimental-research"
+    },
+    "cryptoleaf-kehitys": {
+      "categories": [
+        "engineering",
+        "research"
+      ],
+      "contentType": "case-study"
+    },
+    "cryptoleaf-kerttu": {
+      "categories": [
+        "engineering",
+        "research"
+      ],
+      "contentType": "case-study"
+    },
+    "cryptoleaf-kertty": {
+      "categories": [
+        "engineering",
+        "research"
+      ],
+      "contentType": "case-study"
+    },
+    "happy-cryptoleaf": {
+      "categories": [
+        "engineering",
+        "research"
+      ],
+      "contentType": "case-study"
+    },
+    "humidizer-problem": {
+      "categories": [
+        "engineering",
+        "research"
+      ],
+      "contentType": "case-study"
+    },
+    "lorawan-ulp-sensor-half-year": {
+      "categories": [
+        "engineering",
+        "research"
+      ],
+      "contentType": "case-study"
+    },
+    "why-windows-11-feels-slower-than-linux-a-technical-exploration": {
+      "categories": [
+        "engineering",
+        "research"
+      ],
+      "contentType": "case-study"
+    },
+    "Droonien-akustinen-ja-radiotaajuuksiin-perustuva-tunnistus-ja-paikannus": {
+      "categories": [
+        "engineering",
+        "society"
+      ],
+      "contentType": "concept-design"
+    },
+    "Passive-Radar-Systems-for-Voluntary-National-Defense-Leveraging-Civilian-Infrastructure-for-Enhanced": {
+      "categories": [
+        "engineering",
+        "society"
+      ],
+      "contentType": "concept-design"
+    },
+    "RFID-tägien-integrointi-vaatteisiin-ja-pesulaitteisiin": {
+      "categories": [
+        "engineering",
+        "society"
+      ],
+      "contentType": "concept-design"
+    },
+    "siviili-droonihavainnot": {
+      "categories": [
+        "engineering",
+        "society"
+      ],
+      "contentType": "concept-design"
+    },
+    "Siltoja-rakentamassa-tekoälypohjainen-viestintä-vammaisille-ja-eläimille,-strategisin-vaikutuksin": {
+      "categories": [
+        "human-ai",
+        "society"
+      ],
+      "contentType": "concept-design"
+    },
+    "osaamo-tekoalypohjainen-rekrytointijarjestelma-suomeen": {
+      "categories": [
+        "human-ai",
+        "society"
+      ],
+      "contentType": "concept-design"
+    },
+    "sosiaalineuvoja-monikielinen-ja-monipuolinen-avustaja": {
+      "categories": [
+        "human-ai",
+        "society"
+      ],
+      "contentType": "concept-design"
+    },
+    "llm-saastot-terveydenhuollossa": {
+      "categories": [
+        "human-ai",
+        "society"
+      ],
+      "contentType": "concept-design"
+    },
+    "autokalkulaattori-gpt-paastojen-laskenta-suomalaisessa-autoilussa": {
+      "categories": [
+        "human-ai",
+        "society"
+      ],
+      "contentType": "concept-design"
+    },
+    "Leveraging-Large-Language-Models-for-Insurance-Comparison-in-Finland-Opportunities,-Challenges,-and-": {
+      "categories": [
+        "human-ai",
+        "society"
+      ],
+      "contentType": "concept-design"
+    },
+    "AI-n-aikakauden-osaaminen-miksi-konvergenssi-kuolee-ja-divergenssi-hallitsee": {
+      "categories": [
+        "human-ai"
+      ],
+      "contentType": "essay"
+    },
+    "Eksistentiaalinen-tyhjiö-digitaalisella-aikakaudella": {
+      "categories": [
+        "human-ai"
+      ],
+      "contentType": "essay"
+    },
+    "Filosofien-ajattelun-helmiä-eKr.": {
+      "categories": [
+        "human-ai"
+      ],
+      "contentType": "essay"
+    },
+    "kun-kone-on-ihminen": {
+      "categories": [
+        "human-ai"
+      ],
+      "contentType": "essay"
+    },
+    "use-it-or-lose-it-tekoaly-ja-evoluutio": {
+      "categories": [
+        "human-ai"
+      ],
+      "contentType": "essay"
+    },
+    "could-ai-become-humanitys-almighty": {
+      "categories": [
+        "human-ai"
+      ],
+      "contentType": "essay"
+    },
+    "The-Power-of-Leading-Questions-Guiding-Responses,-Not-Capturing-Truth": {
+      "categories": [
+        "human-ai"
+      ],
+      "contentType": "essay"
+    },
+    "the-tenth-man-in-a-decision-making": {
+      "categories": [
+        "human-ai"
+      ],
+      "contentType": "essay"
+    },
+    "programming-with-llm": {
+      "categories": [
+        "human-ai",
+        "engineering"
+      ],
+      "contentType": "personal-reflection"
+    },
+    "kymmenes-mies-linux": {
+      "categories": [
+        "human-ai",
+        "engineering"
+      ],
+      "contentType": "personal-reflection"
+    },
+    "deepseekin-psykoosi": {
+      "categories": [
+        "human-ai"
+      ],
+      "contentType": "case-study"
+    },
+    "google-ja-luutasiili": {
+      "categories": [
+        "human-ai",
+        "society"
+      ],
+      "contentType": "opinion"
+    },
+    "Matti-Mallisen-täydellinen-kupla": {
+      "categories": [
+        "human-ai",
+        "society"
+      ],
+      "contentType": "opinion"
+    },
+    "Going-dark-platform-stack": {
+      "categories": [
+        "society"
+      ],
+      "contentType": "case-study"
+    },
+    "google-messages-trust-erosion": {
+      "categories": [
+        "society"
+      ],
+      "contentType": "case-study"
+    },
+    "kun-algoritmi-saadella-sananvapautta-linkedin": {
+      "categories": [
+        "society"
+      ],
+      "contentType": "case-study"
+    },
+    "liebherr-manuaalit": {
+      "categories": [
+        "society"
+      ],
+      "contentType": "case-study"
+    },
+    "pakettiradiosta-tekoalyyn": {
+      "categories": [
+        "history",
+        "engineering"
+      ],
+      "contentType": "personal-reflection"
+    },
+    "tietoturva-vuonna-2005": {
+      "categories": [
+        "history",
+        "engineering"
+      ],
+      "contentType": "personal-reflection"
+    },
+    "ivanova-tekoalylla": {
+      "categories": [
+        "history",
+        "human-ai"
+      ],
+      "contentType": "case-study"
+    },
+    "working-as-a-volunteer-at-crisis-phone-and-chat": {
+      "categories": [
+        "history",
+        "society"
+      ],
+      "contentType": "personal-reflection"
+    },
+    "tieteen-eroosio": {
+      "categories": [
+        "research",
+        "human-ai"
+      ],
+      "contentType": "essay"
+    },
+    "ajattelumallit": {
+      "categories": [
+        "research",
+        "human-ai"
+      ],
+      "contentType": "essay"
+    },
+    "Kryptovaluutta-perintösuunnittelun-välineenä-Analyysi-soveltuvuudesta-ja-riskeistä": {
+      "categories": [
+        "society"
+      ],
+      "contentType": "literature-review"
+    },
+    "nuorten-pahoinvointi-suomessa-tilastot-vertailut-tulevaisuus": {
+      "categories": [
+        "society"
+      ],
+      "contentType": "literature-review"
+    },
+    "suomalaisen-tyoelaeman-nykytila-ennaltaehkaisevat-toimet": {
+      "categories": [
+        "society"
+      ],
+      "contentType": "literature-review"
+    },
+    "Misuse-of-Health-Data-in-Finland-Prevalence,-Legal-Context,-and-Trust-Implications": {
+      "categories": [
+        "society"
+      ],
+      "contentType": "literature-review"
+    },
+    "pharmaceuticals-environmental-cost-vs-tens-2026": {
+      "categories": [
+        "society"
+      ],
+      "contentType": "literature-review"
+    },
+    "Environmental-Sensitivities-and-Housing-Health-Current-Understanding,-Treatment,-and-Future-Monitori": {
+      "categories": [
+        "society"
+      ],
+      "contentType": "literature-review"
+    },
+    "Fear,-Pressure,-and-Public-Health-An-Ethical-Review-of-Behavior-Change-Messaging-in-Western-Societie": {
+      "categories": [
+        "society"
+      ],
+      "contentType": "literature-review"
+    },
+    "Sosiaalisen-median-psykologinen-hyödyntäminen-ja-tekoälyn-rooli": {
+      "categories": [
+        "human-ai",
+        "society"
+      ],
+      "contentType": "literature-review"
+    },
+    "Exploiting-Human-Psychology-in-Tech-Design-Past-Lessons-and-the-AI-Driven-Future": {
+      "categories": [
+        "human-ai",
+        "society"
+      ],
+      "contentType": "literature-review"
+    },
+    "wearable-technology-for-loneliness-detection-and-prevention-2020-2024": {
+      "categories": [
+        "human-ai",
+        "society"
+      ],
+      "contentType": "literature-review"
+    },
+    "Saccadic-Eye-Movements-and-Psychological-Assessment-A-Review-of-Camera-Based-Technologies-and-Applic": {
+      "categories": [
+        "human-ai",
+        "society"
+      ],
+      "contentType": "literature-review"
+    },
+    "Reimagining-Fashion-A-Critical-Review-of-AI-and-3D-Modeling-for-Sustainable-Development-and-Human-He": {
+      "categories": [
+        "engineering",
+        "society"
+      ],
+      "contentType": "literature-review"
+    },
+    "Opportunities-for-the-utilisation-of-health-technology": {
+      "categories": [
+        "engineering",
+        "society"
+      ],
+      "contentType": "literature-review"
+    },
+    "Puettava-älykkyys": {
+      "categories": [
+        "engineering",
+        "society"
+      ],
+      "contentType": "literature-review"
+    },
+    "Kilpirauhasen-toiminta": {
+      "categories": [
+        "society"
+      ],
+      "contentType": "essay"
+    },
+    "water-kefir-the-ancient-probiotic-elixir-perfect-for-celebrations-and-everyday-wellness": {
+      "categories": [
+        "society"
+      ],
+      "contentType": "essay"
+    },
+    "summary-and-reflections-from-the-book-there-are-many-of-us-the-psychological-foundations-of-person": {
+      "categories": [
+        "human-ai"
+      ],
+      "contentType": "personal-reflection"
+    },
+    "thesis-the-experts-online-project-online-interaction-handbook-for-experience-experts": {
+      "categories": [
+        "society",
+        "research"
+      ],
+      "contentType": "case-study"
+    }
+  },
+  "featured": {
+    "fi": [
+      "cryptoleaf-study091226",
+      "pakettiradiosta-tekoalyyn",
+      "ha-esphome-ouman"
+    ],
+    "en": [
+      "cryptoleaf-study091226",
+      "tietoturva-vuonna-2005",
+      "ha-esphome-ouman"
+    ]
+  }
+}
