@@ -103,3 +103,8 @@ other = "Dark"
 other = "Home"
 [mainNavigation]
 other = "Main navigation"
+
+[menuLabel]
+other = "Menu"
+[searchPageLabel]
+other = "Search"
