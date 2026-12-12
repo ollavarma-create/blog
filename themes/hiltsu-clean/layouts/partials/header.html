@@ -23,5 +23,6 @@
         <a class="lang-switch" href="{{ .RelPermalink }}" hreflang="{{ .Lang }}">{{ .Language.Label }}</a>
       {{ end }}
     {{ end }}
+    <label class="theme-control" hidden>{{ i18n "themeLabel" }} <select id="theme-select"><option value="system">{{ i18n "themeSystem" }}</option><option value="light">{{ i18n "themeLight" }}</option><option value="dark">{{ i18n "themeDark" }}</option></select></label>
   </nav>
 </header>
