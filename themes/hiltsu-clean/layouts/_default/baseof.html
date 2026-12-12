@@ -35,7 +35,8 @@
   {{ end }}
 
   {{- /* Theme CSS */ -}}
-  <link rel="stylesheet" href="{{ "css/style.css" | absURL }}">
+  {{ $css := resources.Get "css/style.css" }}
+  {{ with $css }}<link rel="stylesheet" href="{{ (. | fingerprint).RelPermalink }}">{{ else }}<link rel="stylesheet" href="{{ "css/style.css" | absURL }}?v=blog2-4">{{ end }}
 
   {{- /* Hreflang for multilingual SEO.
         Lists every translated version of this page plus the home pages. */ -}}
