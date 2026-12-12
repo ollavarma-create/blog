@@ -16,7 +16,7 @@ categories:
 - society
 contentType: essay
 featured: false
-status: active
+status: archived
 ---
 
 # Kilpirauhasen toiminta

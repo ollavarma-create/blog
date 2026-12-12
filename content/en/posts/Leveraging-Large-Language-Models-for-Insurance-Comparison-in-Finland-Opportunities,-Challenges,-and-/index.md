@@ -18,7 +18,7 @@ categories:
 - society
 contentType: concept-design
 featured: false
-status: active
+status: archived
 ---
 
 # Leveraging Large Language Models for Insurance Comparison in Finland: Opportunities, Challenges, and a Path Forward

@@ -15,7 +15,7 @@ categories:
 - human-ai
 contentType: personal-reflection
 featured: false
-status: active
+status: archived
 ---
 
 # Summary and reflections from the book There are many of us — The psychological foundations of personality

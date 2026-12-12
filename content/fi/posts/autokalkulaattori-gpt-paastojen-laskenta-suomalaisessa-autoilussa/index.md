@@ -24,7 +24,7 @@ categories:
 - society
 contentType: concept-design
 featured: false
-status: active
+status: archived
 ---
 
 # Autokalkulaattori GPT – kustannusten ja päästöjen laskenta suomalaisessa autoilussa

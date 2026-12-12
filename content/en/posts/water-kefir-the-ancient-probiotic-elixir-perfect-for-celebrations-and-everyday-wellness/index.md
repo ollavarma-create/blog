@@ -11,7 +11,7 @@ categories:
 - society
 contentType: essay
 featured: false
-status: active
+status: archived
 ---
 
 # Water Kefir: The Ancient Probiotic Elixir Perfect for Celebrations (and Everyday Wellness)

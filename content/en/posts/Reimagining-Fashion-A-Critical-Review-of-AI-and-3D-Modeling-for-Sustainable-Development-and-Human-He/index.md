@@ -18,7 +18,7 @@ categories:
 - society
 contentType: literature-review
 featured: false
-status: active
+status: archived
 ---
 # Reimagining Fashion: A Critical Review of AI and 3D Modeling for Sustainable Development and Human Health
 
