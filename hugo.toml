@@ -64,6 +64,7 @@ buildDrafts = false
     title        = "Jari Hiltunen"
 
     [languages.fi.params]
+      subtitle = "Teknologia, tutkimus ja ihmisen toiminta"
       # Used in meta description, OpenGraph, and JSON-LD fallback.
       description = "Embedded-järjestelmät, IoT, tekoäly, innovointi ja muita pohdintoja."
 
@@ -76,9 +77,13 @@ buildDrafts = false
       url    = "/fi/archive/"
       weight = 2
     [[languages.fi.menus.main]]
+      name   = "Haku"
+      url    = "/fi/search/"
+      weight = 3
+    [[languages.fi.menus.main]]
       name   = "Tietoa"
       url    = "/fi/about/"
-      weight = 3
+      weight = 4
 
   [languages.en]
     label = "English"
@@ -88,6 +93,7 @@ buildDrafts = false
     title        = "Jari Hiltunen"
 
     [languages.en.params]
+      subtitle = "Technology, research and human behaviour"
       description = "Embedded systems, IoT, AI, innovation and other reflections."
 
     [[languages.en.menus.main]]
@@ -99,15 +105,19 @@ buildDrafts = false
       url    = "/en/archive/"
       weight = 2
     [[languages.en.menus.main]]
+      name   = "Search"
+      url    = "/en/search/"
+      weight = 3
+    [[languages.en.menus.main]]
       name   = "About"
       url    = "/en/about/"
-      weight = 3
+      weight = 4
 
 # --- Site-wide parameters -----------------------------------------------
 
 [params]
   author       = "Jari Hiltunen"
-  subtitle     = "A few bloggings from past and future"
+  subtitle     = "Technology, research and human behaviour"
   codebergUser = "ollavarma-create"
 
   # Profile links shown in the footer.
