@@ -23,6 +23,9 @@
     {{ end }}
   </header>
 
+  {{ if and (eq .Section "posts") (eq .Params.status "archived") }}
+  <aside class="article-status"><p><strong>{{ i18n "archivedLabel" }}:</strong> {{ i18n "archivedNotice" }}</p></aside>
+  {{ end }}
   <div class="post-content">
     {{ .Content }}
   </div>
