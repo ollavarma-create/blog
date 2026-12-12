@@ -89,3 +89,12 @@ other = "Ihminen ja tekoäly"
 other = "Teknologia ja yhteiskunta"
 [topic-history]
 other = "Historia ja kokemukset"
+
+[themeLabel]
+other = "Teema"
+[themeSystem]
+other = "Järjestelmä"
+[themeLight]
+other = "Vaalea"
+[themeDark]
+other = "Tumma"
