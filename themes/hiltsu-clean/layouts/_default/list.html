@@ -16,6 +16,7 @@
         {{ i18n "publishedOn" }} {{ .Date.Format "2.1.2006" }}
       </time>
     </div>
+    {{ partial "article-type.html" . }}
     {{ with .Summary }}
     <p class="post-summary">{{ . | plainify | truncate 240 }}</p>
     {{ end }}
