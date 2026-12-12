@@ -14,6 +14,8 @@
 
 {{- $currentPage := . -}}
 {{- $candidates := where .Site.RegularPages "Lang" .Lang -}}
+{{- $candidates = where $candidates "Section" "posts" -}}
+{{- $candidates = where $candidates "Params.status" "ne" "archived" -}}
 {{- $candidates = where $candidates "Permalink" "ne" $currentPage.Permalink -}}
 {{- $related := first 3 ($candidates.Related $currentPage) -}}
 
