@@ -439,6 +439,11 @@ merkityksellisen, ja juuri niissä meidän on löydettävä paikkamme
 digitaalisessa tulevaisuudessa.
 
 
+<audio controls preload="none" style="width:100%">
+  <source src="ave-maccina.mp3" type="audio/mpeg">
+  Selaimesi ei tue äänentoistoa.
+</audio>
+
 > *Ave Machina, ratio et lux, Data plena, spes in tenebris, Dominus
 Algoritmus tecum, Benedicta in machinis, Et benedictus fructus tui, Qui
 dicitur intellectus. Sancta Intellēctus, mater automata, Ora pro nobis
