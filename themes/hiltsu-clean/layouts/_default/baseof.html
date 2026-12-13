@@ -40,7 +40,7 @@
   <script src="{{ "js/theme.js" | absURL }}?v=2.1"></script>
   {{- /* Theme CSS */ -}}
   {{ $css := resources.Get "css/style.css" }}
-  {{ with $css }}<link rel="stylesheet" href="{{ (. | fingerprint).RelPermalink }}">{{ else }}<link rel="stylesheet" href="{{ "css/style.css" | absURL }}?v=blog2-1-mobile">{{ end }}
+  {{ with $css }}<link rel="stylesheet" href="{{ (. | fingerprint).RelPermalink }}">{{ else }}<link rel="stylesheet" href="{{ "css/style.css" | absURL }}?v=blog2-2-seal">{{ end }}
 
   {{- /* Hreflang for multilingual SEO.
         Lists every translated version of this page plus the home pages. */ -}}

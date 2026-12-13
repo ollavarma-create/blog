@@ -33,6 +33,10 @@
 
   {{/* Show navigation footer only for posts, not static pages like about */}}
   {{ if eq .Section "posts" }}
+  <div class="author-seal">
+    <img class="site-seal" src="{{ "seal.svg" | relURL }}" width="64" height="64" alt="" loading="lazy">
+    <span>{{ .Site.Params.author }}</span>
+  </div>
   <footer class="post-footer">
     {{ partial "post-nav.html" . }}
     {{ partial "related-posts.html" . }}
