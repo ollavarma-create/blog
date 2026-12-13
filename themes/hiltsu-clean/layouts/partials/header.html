@@ -1,7 +1,10 @@
 <header class="site-header">
-  <div class="site-brand">
+  <div class="site-identity">
+    <img class="site-seal" src="{{ "seal.svg" | relURL }}" width="48" height="48" alt="">
+    <div class="site-brand">
     <a class="site-brand__name" href="{{ .Site.Home.RelPermalink }}">{{ .Site.Title }}</a>
     {{ with .Site.Params.subtitle }}<span class="site-brand__subtitle">{{ . }}</span>{{ end }}
+    </div>
   </div>
   <div class="header-tools">
     {{ $translations := .Translations }}

@@ -1,0 +1,5 @@
+<div class="seal-history">
+  <figure><img src="{{ "seal.svg" | relURL }}" alt="{{ if eq .Page.Lang "fi" }}Digitalisoitu henkilökohtainen sinetti{{ else }}Digitised personal seal{{ end }}" width="240" height="240" loading="lazy"><figcaption>{{ if eq .Page.Lang "fi" }}Digitalisoitu sinetti{{ else }}Digitised seal{{ end }}</figcaption></figure>
+  {{ if fileExists "static/images/shanghai-seal.webp" }}<figure><img src="{{ "images/shanghai-seal.webp" | relURL }}" alt="{{ if eq .Page.Lang "fi" }}Alkuperäinen kaiverrettu leimasin{{ else }}Original carved seal{{ end }}" loading="lazy"><figcaption>{{ if eq .Page.Lang "fi" }}Alkuperäinen leimasin{{ else }}Original seal{{ end }}</figcaption></figure>{{ end }}
+  {{ if fileExists "static/images/shanghai-glass.webp" }}<figure><img src="{{ "images/shanghai-glass.webp" | relURL }}" alt="{{ if eq .Page.Lang "fi" }}Lasikoriste, jonka sisälle on maalattu JARI{{ else }}Glass ornament with JARI painted inside{{ end }}" loading="lazy"><figcaption>{{ if eq .Page.Lang "fi" }}Lasin sisäpinnalle maalattu nimi{{ else }}Name painted on the inner surface{{ end }}</figcaption></figure>{{ end }}
+</div>
