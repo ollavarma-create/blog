@@ -67,6 +67,11 @@ Impressions = illusions
 * * *
 
 
+<audio controls preload="none" style="width:100%">
+  <source src="velvet-resonance.mp3" type="audio/mpeg">
+  Selaimesi ei tue äänentoistoa.
+</audio>
+
 >* Soft like silk, my voice slid down your spine, Every syllable a fingertip, every pause a sigh. You caught the lyric, then let it drift— But the tremble it left, that’s the permanent gift. Words dissolve like sugar on the tongue, Yet the after-taste lingers, warm and young.
 
 >* You’ll forget the lines, but not the rush, Not the hush that followed, not the blush. Feelings tattooed in invisible ink— Every heartbeat now knows how I think.
