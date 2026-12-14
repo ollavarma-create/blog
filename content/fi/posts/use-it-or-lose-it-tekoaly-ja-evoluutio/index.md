@@ -143,6 +143,14 @@ Tämän kehyksen avulla tekoälyä ei voida enää pitää neutraalina työkalun
 
 Tekoäly on historiallinen murroskohta, joka on verrattavissa painokoneeseen.4 Aivan kuten painokone aloitti uuden valistuksen ajan, tekoäly saattaa johtaa uuteen valistukseen, jonka veturina on koneäly. Ero on siinä, että tekoäly ei vain muuta ympäristöämme, vaan myös sen, mitkä osat aivoistamme vahvistuvat ja mitkä heikkenevät.13 Lopullinen "use it or lose it" -valinta ei koske vanhojen taitojen säilyttämistä, vaan pikemminkin sitä, ohjaammeko aktiivisesti ja eettisesti omaa kognitiivista ja kulttuurista evoluutiotamme symbioosissa koneiden kanssa. Älyn tulevaisuus ei ole nollasummapeli ihmisten ja tekoälyn välillä, vaan yhteistyöhön perustuva, ihmiskeskeinen hanke, joka edellyttää meiltä kykyä määritellä oma tarkoituksemme ja toimijuutemme maailmassa, jota luomme yhdessä teknologiamme kanssa.3
 
+---
+
+<audio controls preload="none" style="width:100%">
+  <source src="send-me-lifeline.mp3" type="audio/mpeg">
+  Selaimesi ei tue äänentoistoa.
+</audio>
+
+
 Cracked pavement mirrorin' my soul Another sunrise takin’ its toll Chasing shadows down a dead-end street This hollow echo can't be beat. Empty bottles and broken lies Reflected in these bloodshot eyes A storm inside, it won't subside Just another place where hope has died. These walls are closin', the air is thin Can’t see a way out, can’t let it in… Send me a lifeline, cut through the haze! Pull me from this labyrinthine maze! I'm drowning in darkness, losing control! Is there anyone out there to make me whole?! The ghosts of yesterday haunt my dreams Whispering failures, shattering schemes This heavy chain I can’t break free A prisoner bound eternally. I built these walls with trembling hands Trapped in this desolate wasteland Searching for mercy, a saving grace Lost in the ruins of time and space. These chains are bindin', the air is thin Can’t see a way out, can’t let it in… Send me a lifeline, cut through the haze! Pull me from this labyrinthine maze! I'm drowning in darkness, losing control! Is there anyone out there to make me whole?! Is there a hand reaching out to me? A silent promise of what could be? Or am I destined to fade away? Lost in the shadows, day after day? Send me a lifeline, cut through the haze! Pull me from this labyrinthine maze! I'm drowning in darkness, losing control! Is there anyone out there to make me whole?! Just a flicker... just a spark… Enough to find my way out of the dark… Send me a sign…
 
 * * *
