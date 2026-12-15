@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="635" viewBox="0 0 1000 635" role="img"><title>Biteistä ymmärrykseen</title><desc>Tiedon tulkinta vaatii toimivan riippuvuusketjun.</desc><rect width="1000" height="635" rx="12" fill="#f7f9fc"/>
+<text x="46" y="57" font-family="Arial, sans-serif" font-size="34" fill="#20354a" text-anchor="start" font-weight="700">Biteistä ymmärrykseen</text>
+<text x="46" y="91" font-family="Arial, sans-serif" font-size="20" fill="#53677a" text-anchor="start" font-weight="400">Tiedon tulkinta vaatii toimivan riippuvuusketjun.</text>
+<rect x="85" y="125" width="830" height="57" rx="8" fill="#284c68"/>
+<text x="110" y="160" font-family="Arial, sans-serif" font-size="23" fill="white" text-anchor="start" font-weight="700">Merkitys ja konteksti</text>
+<text x="895" y="160" font-family="Arial, sans-serif" font-size="19" fill="white" text-anchor="end" font-weight="400">Ihmisen ymmärrys</text>
+<text x="500" y="193" font-family="Arial, sans-serif" font-size="18" fill="#52677a" text-anchor="middle" font-weight="400">↑</text>
+<rect x="85" y="194" width="830" height="57" rx="8" fill="#34617a"/>
+<text x="110" y="229" font-family="Arial, sans-serif" font-size="23" fill="white" text-anchor="start" font-weight="700">Informaatio</text>
+<text x="895" y="229" font-family="Arial, sans-serif" font-size="19" fill="white" text-anchor="end" font-weight="400">Dokumentit, kuvat, tietokannat</text>
+<text x="500" y="262" font-family="Arial, sans-serif" font-size="18" fill="#52677a" text-anchor="middle" font-weight="400">↑</text>
+<rect x="85" y="263" width="830" height="57" rx="8" fill="#3b6e82"/>
+<text x="110" y="298" font-family="Arial, sans-serif" font-size="23" fill="white" text-anchor="start" font-weight="700">Tiedostoformaatti</text>
+<text x="895" y="298" font-family="Arial, sans-serif" font-size="19" fill="white" text-anchor="end" font-weight="400">Koodaus, rakenteet, metadata</text>
+<text x="500" y="331" font-family="Arial, sans-serif" font-size="18" fill="#52677a" text-anchor="middle" font-weight="400">↑</text>
+<rect x="85" y="332" width="830" height="57" rx="8" fill="#407b83"/>
+<text x="110" y="367" font-family="Arial, sans-serif" font-size="23" fill="white" text-anchor="start" font-weight="700">Algoritmit ja avaimet</text>
+<text x="895" y="367" font-family="Arial, sans-serif" font-size="19" fill="white" text-anchor="end" font-weight="400">Salaus, pakkaus, sekvenssit</text>
+<text x="500" y="400" font-family="Arial, sans-serif" font-size="18" fill="#52677a" text-anchor="middle" font-weight="400">↑</text>
+<rect x="85" y="401" width="830" height="57" rx="8" fill="#4b7773"/>
+<text x="110" y="436" font-family="Arial, sans-serif" font-size="23" fill="white" text-anchor="start" font-weight="700">Ohjelmistoympäristö</text>
+<text x="895" y="436" font-family="Arial, sans-serif" font-size="19" fill="white" text-anchor="end" font-weight="400">Sovellukset, kirjastot, käyttöjärjestelmä</text>
+<text x="500" y="469" font-family="Arial, sans-serif" font-size="18" fill="#52677a" text-anchor="middle" font-weight="400">↑</text>
+<rect x="85" y="470" width="830" height="57" rx="8" fill="#596f67"/>
+<text x="110" y="505" font-family="Arial, sans-serif" font-size="23" fill="white" text-anchor="start" font-weight="700">Tallennusjärjestelmä</text>
+<text x="895" y="505" font-family="Arial, sans-serif" font-size="19" fill="white" text-anchor="end" font-weight="400">Tiedostojärjestelmä, laitteisto, media</text>
+<text x="500" y="538" font-family="Arial, sans-serif" font-size="18" fill="#52677a" text-anchor="middle" font-weight="400">↑</text>
+<rect x="85" y="539" width="830" height="57" rx="8" fill="#65706b"/>
+<text x="110" y="574" font-family="Arial, sans-serif" font-size="23" fill="white" text-anchor="start" font-weight="700">Fyysiset bitit</text>
+<text x="895" y="574" font-family="Arial, sans-serif" font-size="19" fill="white" text-anchor="end" font-weight="400">Magneettiset, optiset tai sähköiset tilat</text>
+</svg>

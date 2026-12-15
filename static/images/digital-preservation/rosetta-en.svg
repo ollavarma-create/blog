@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="610" viewBox="0 0 1000 610" role="img"><title>A Rosetta Stone for digital archives</title><desc>Preserve both the content and the means to interpret it.</desc><rect width="1000" height="610" rx="12" fill="#f7f9fc"/>
+<text x="46" y="57" font-family="Arial, sans-serif" font-size="34" fill="#20354a" text-anchor="start" font-weight="700">A Rosetta Stone for digital archives</text>
+<text x="46" y="91" font-family="Arial, sans-serif" font-size="20" fill="#53677a" text-anchor="start" font-weight="400">Preserve both the content and the means to interpret it.</text>
+<rect x="60" y="135" width="420" height="87" rx="8" fill="#e0e8ef"/>
+<text x="270" y="169" font-family="Arial, sans-serif" font-size="22" fill="#20354a" text-anchor="middle" font-weight="700">Original material</text>
+<text x="270" y="197" font-family="Arial, sans-serif" font-size="20" fill="#53677a" text-anchor="middle" font-weight="400">Open alternative formats</text>
+<rect x="520" y="135" width="420" height="87" rx="8" fill="#e0e8ef"/>
+<text x="730" y="169" font-family="Arial, sans-serif" font-size="22" fill="#20354a" text-anchor="middle" font-weight="700">Environment and dependencies</text>
+<text x="730" y="197" font-family="Arial, sans-serif" font-size="20" fill="#53677a" text-anchor="middle" font-weight="400">Self-contained disk image</text>
+<rect x="60" y="250" width="420" height="87" rx="8" fill="#e0e8ef"/>
+<text x="270" y="284" font-family="Arial, sans-serif" font-size="22" fill="#20354a" text-anchor="middle" font-weight="700">Algorithm specifications</text>
+<text x="270" y="312" font-family="Arial, sans-serif" font-size="20" fill="#53677a" text-anchor="middle" font-weight="400">Test vectors</text>
+<rect x="520" y="250" width="420" height="87" rx="8" fill="#e0e8ef"/>
+<text x="730" y="284" font-family="Arial, sans-serif" font-size="22" fill="#20354a" text-anchor="middle" font-weight="700">Metadata and context</text>
+<text x="730" y="312" font-family="Arial, sans-serif" font-size="20" fill="#53677a" text-anchor="middle" font-weight="400">Human-readable README</text>
+<rect x="60" y="365" width="420" height="87" rx="8" fill="#e0e8ef"/>
+<text x="270" y="399" font-family="Arial, sans-serif" font-size="22" fill="#20354a" text-anchor="middle" font-weight="700">Integrity and backups</text>
+<text x="270" y="427" font-family="Arial, sans-serif" font-size="20" fill="#53677a" text-anchor="middle" font-weight="400">Checksums, 3–2–1</text>
+<rect x="520" y="365" width="420" height="87" rx="8" fill="#e0e8ef"/>
+<text x="730" y="399" font-family="Arial, sans-serif" font-size="22" fill="#20354a" text-anchor="middle" font-weight="700">Keys and recovery</text>
+<text x="730" y="427" font-family="Arial, sans-serif" font-size="20" fill="#53677a" text-anchor="middle" font-weight="400">Securely separated</text>
+<rect x="135" y="500" width="730" height="75" rx="8" fill="#284c68"/>
+<text x="500" y="546" font-family="Arial, sans-serif" font-size="30" fill="white" text-anchor="middle" font-weight="700">Verified recoverability</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650" role="img"><title>Keskusmuistin kapasiteetin kehitys</title><desc>Logaritminen asteikko • 1981–2026</desc><rect width="1000" height="650" rx="12" fill="#f7f9fc"/>
+<text x="46" y="57" font-family="Arial, sans-serif" font-size="34" fill="#20354a" text-anchor="start" font-weight="700">Keskusmuistin kapasiteetin kehitys</text>
+<text x="46" y="91" font-family="Arial, sans-serif" font-size="20" fill="#53677a" text-anchor="start" font-weight="400">Logaritminen asteikko • 1981–2026</text>
+<path d="M326 135 L326 525" stroke="#d7e0e9" stroke-width="1" fill="none"/>
+<text x="326" y="551" font-family="Arial, sans-serif" font-size="18" fill="#20354a" text-anchor="middle" font-weight="400">0</text>
+<path d="M441 135 L441 525" stroke="#d7e0e9" stroke-width="1" fill="none"/>
+<text x="441" y="551" font-family="Arial, sans-serif" font-size="18" fill="#20354a" text-anchor="middle" font-weight="400">5</text>
+<path d="M556 135 L556 525" stroke="#d7e0e9" stroke-width="1" fill="none"/>
+<text x="556" y="551" font-family="Arial, sans-serif" font-size="18" fill="#20354a" text-anchor="middle" font-weight="400">10</text>
+<path d="M671 135 L671 525" stroke="#d7e0e9" stroke-width="1" fill="none"/>
+<text x="671" y="551" font-family="Arial, sans-serif" font-size="18" fill="#20354a" text-anchor="middle" font-weight="400">15</text>
+<path d="M786 135 L786 525" stroke="#d7e0e9" stroke-width="1" fill="none"/>
+<text x="786" y="551" font-family="Arial, sans-serif" font-size="18" fill="#20354a" text-anchor="middle" font-weight="400">20</text>
+<path d="M901 135 L901 525" stroke="#d7e0e9" stroke-width="1" fill="none"/>
+<text x="901" y="551" font-family="Arial, sans-serif" font-size="18" fill="#20354a" text-anchor="middle" font-weight="400">25</text>
+<text x="46" y="165" font-family="Arial, sans-serif" font-size="19" fill="#53677a" text-anchor="start" font-weight="400">1981</text>
+<text x="114" y="165" font-family="Arial, sans-serif" font-size="22" fill="#20354a" text-anchor="start" font-weight="600">ZX81</text>
+<rect x="326" y="143" width="4" height="25" rx="3" fill="#427e9e"/>
+<text x="336" y="163" font-family="Arial, sans-serif" font-size="19" fill="#20354a" text-anchor="start" font-weight="600">1 KiB</text>
+<text x="46" y="229" font-family="Arial, sans-serif" font-size="19" fill="#53677a" text-anchor="start" font-weight="400">1982</text>
+<text x="114" y="229" font-family="Arial, sans-serif" font-size="22" fill="#20354a" text-anchor="start" font-weight="600">ZX Spectrum</text>
+<rect x="326" y="207" width="128.4541375165866" height="25" rx="3" fill="#427e9e"/>
+<text x="464.45413751658657" y="227" font-family="Arial, sans-serif" font-size="19" fill="#20354a" text-anchor="start" font-weight="600">48 KiB</text>
+<text x="46" y="293" font-family="Arial, sans-serif" font-size="19" fill="#53677a" text-anchor="start" font-weight="400">1982</text>
+<text x="114" y="293" font-family="Arial, sans-serif" font-size="22" fill="#20354a" text-anchor="start" font-weight="600">Commodore 64</text>
+<rect x="326" y="271" width="138" height="25" rx="3" fill="#427e9e"/>
+<text x="474" y="291" font-family="Arial, sans-serif" font-size="19" fill="#20354a" text-anchor="start" font-weight="600">64 KiB</text>
+<text x="46" y="357" font-family="Arial, sans-serif" font-size="19" fill="#53677a" text-anchor="start" font-weight="400">1992</text>
+<text x="114" y="357" font-family="Arial, sans-serif" font-size="22" fill="#20354a" text-anchor="start" font-weight="600">386 PC</text>
+<rect x="326" y="335" width="276" height="25" rx="3" fill="#427e9e"/>
+<text x="612" y="355" font-family="Arial, sans-serif" font-size="19" fill="#20354a" text-anchor="start" font-weight="600">4 MiB</text>
+<text x="46" y="421" font-family="Arial, sans-serif" font-size="19" fill="#53677a" text-anchor="start" font-weight="400">1998</text>
+<text x="114" y="421" font-family="Arial, sans-serif" font-size="22" fill="#20354a" text-anchor="start" font-weight="600">Pentium II</text>
+<rect x="326" y="399" width="391" height="25" rx="3" fill="#427e9e"/>
+<text x="727" y="419" font-family="Arial, sans-serif" font-size="19" fill="#20354a" text-anchor="start" font-weight="600">128 MiB</text>
+<text x="46" y="485" font-family="Arial, sans-serif" font-size="19" fill="#53677a" text-anchor="start" font-weight="400">2026</text>
+<text x="114" y="485" font-family="Arial, sans-serif" font-size="22" fill="#20354a" text-anchor="start" font-weight="600">PC</text>
+<rect x="326" y="463" width="575" height="25" rx="3" fill="#427e9e"/>
+<text x="911" y="483" font-family="Arial, sans-serif" font-size="19" fill="#20354a" text-anchor="start" font-weight="600">32 GiB</text>
+<text x="614" y="588" font-family="Arial, sans-serif" font-size="20" fill="#20354a" text-anchor="middle" font-weight="400">log₂ (KiB)</text>
+<text x="46" y="620" font-family="Arial, sans-serif" font-size="17" fill="#53677a" text-anchor="start" font-weight="400">Esimerkkikokoonpanoja; ei omien koneiden inventaario.</text>
+</svg>
