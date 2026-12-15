@@ -21,7 +21,7 @@ Some documents opened almost effortlessly; others required more work. During var
 
 ## The first computers
 
-The Pieksämäki amateur radio club, OH4AB, had an Apple II with a green monochrome CRT display. I remember playing a game involving a hunt for Hitler, although I can no longer identify the game with certainty. Gradually, I became interested in programming as well.
+The Pieksämäki amateur radio club, OH4AB, had an Apple II with a green monochrome CRT display. I remember playing a game involving a hunt for Hitler. Game was Castle Wolfenstein and you may play it here [Castle Wolfenstein](https://www.virtualapple.org/castlewolfensteindisk.html). Gradually, I became interested in programming as well.
 
 {{< figure src="/blog/images/digital-preservation/apple-ii.webp" alt="Apple II with two Disk II floppy drives" caption="Apple II at the Salo Electronics Museum, photographed in 2023. This is not necessarily the actual computer used at the radio club." >}}
 

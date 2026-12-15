@@ -21,9 +21,9 @@ Osa avautui lähes ongelmitta, osa vaati enemmän työtä. Muutoissa olin hävit
 
 ## Ensimmäiset tietokoneet
 
-Pieksämäen radioamatöörikerholla OH4AB oli käytössä Apple II vihreällä kuvaputkinäytöllä. Muistan pelanneeni sillä peliä, jossa jahdattiin Hitleriä. Pelin nimestä en ole enää varma. Vähitellen kiinnostuin myös ohjelmoinnista.
+Pieksämäen radioamatöörikerholla OH4AB oli käytössä Apple II vihreällä kuvaputkinäytöllä. Muistan pelanneeni sillä peliä, jossa jahdattiin Hitleriä. Pelin nimi oli Castle Wolfenstein ja sitä voi pelata virtuaalisesti täällä [Castle Wolfenstein](https://www.virtualapple.org/castlewolfensteindisk.html). Vähitellen kiinnostuin myös ohjelmoinnista.
 
-{{< figure src="/blog/images/digital-preservation/apple-ii.webp" alt="Apple II ja kaksi Disk II -levykeasemaa" caption="Apple II Salon Elektroniikkamuseossa. Valokuvattu vuonna 2023; kyseessä ei ole välttämättä kerhon alkuperäinen yksilö." >}}
+{{< figure src="/blog/images/digital-preservation/apple-ii.webp" alt="Apple II ja kaksi Disk II -levykeasemaa" caption="Apple II Salon Elektroniikkamuseossa. Valokuvattu vuonna 2023." >}}
 
 Ensimmäinen oma tietokoneeni oli Sinclair ZX Spectrum. Sen peleistä erityisesti Hungry Horace on jäänyt mieleeni. Seuraavaksi tuli Commodore 64 ja kokonainen joukko erilaisia tietokonesukupolvia.
 
