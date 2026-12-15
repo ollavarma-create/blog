@@ -2,6 +2,9 @@
 title: "When Bits Survive but Information Disappears – The Fragility of Digital Memory"
 date: 2026-12-15T20:13:00+02:00
 draft: false
+categories: ["history", "engineering"]
+contentType: "essay"
+status: "active"
 translationKey: digital-memory-fragility
 slug: when-bits-survive-but-information-disappears
 description: "A personal journey from 1980s home computers to encrypted archives and AI, with practical principles for long-term digital preservation."

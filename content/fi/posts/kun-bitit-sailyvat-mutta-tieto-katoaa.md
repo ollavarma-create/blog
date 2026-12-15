@@ -2,6 +2,9 @@
 title: "Kun bitit säilyvät mutta tieto katoaa – digitaalisen muistin hauraus"
 date: 2026-12-15T20:13:00+02:00
 draft: false
+categories: ["history", "engineering"]
+contentType: "essay"
+status: "active"
 translationKey: digital-memory-fragility
 slug: kun-bitit-sailyvat-mutta-tieto-katoaa
 description: "Omakohtainen matka 1980-luvun kotitietokoneista salattuihin arkistoihin ja tekoälyyn – sekä käytännön periaatteet digitaalisen tiedon pitkäaikaissäilytykseen."
