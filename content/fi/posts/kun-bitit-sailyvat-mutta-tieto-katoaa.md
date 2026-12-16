@@ -176,8 +176,9 @@ Tieto ei säily vain tallentamalla se. Meidän on säilytettävä myös mahdolli
 ## Lähteet ja lisälukeminen
 
 - [Pakettiradiosta generatiiviseen tekoälyyn](https://ollavarma-create.github.io/blog/fi/posts/pakettiradiosta-generatiiviseen-tekoalyyn/), 8.12.2026.
-- Omat arkistoasiakirjat 1992–2000 ja omakohtaiset muistikuvat; Cryptomosaic – Preparatory Research Document, rev. 7, 14.3.2026 (julkaisematon tutkimussuunnitelma).
-- [Cryptoleaf](https://codeberg.org/hiltsu/cryptoleaf).
+- Omat arkistoasiakirjat 1992–2000 ja omakohtaiset muistikuvat. 
+- [Cryptomosaic – Preparatory Research Document, rev. 7, 14.3.2026](https://github.com/ollavarma-create/cryptoleaf/blob/main/Reaearch%20document%20about%20cryptomosaic.md).
+- [Cryptoleaf](https://github.com/ollavarma-create/cryptoleaf).
 - [Library of Congress: Sustainability of Digital Formats](https://www.loc.gov/preservation/digital/formats/sustain/sustain.shtml) ja [Recommended Formats Statement](https://www.loc.gov/preservation/resources/rfs/).
 - [RFC 8439 – ChaCha20 and Poly1305](https://www.rfc-editor.org/rfc/rfc8439.html).
 - [NumPy: Random number generation compatibility policy](https://numpy.org/doc/stable/reference/random/compatibility.html) ja [Python: Notes on Reproducibility](https://docs.python.org/3/library/random.html#notes-on-reproducibility).

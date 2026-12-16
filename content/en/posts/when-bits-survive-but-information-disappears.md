@@ -176,8 +176,9 @@ Information does not survive merely because we store it. We must also preserve t
 ## Sources and further reading
 
 - [From Packet Radio to Generative AI (Finnish)](https://ollavarma-create.github.io/blog/fi/posts/pakettiradiosta-generatiiviseen-tekoalyyn/), 8 December 2026.
-- Personal archival documents, 1992–2000, and recollections; Cryptomosaic – Preparatory Research Document, rev. 7, 14 March 2026 (unpublished research design).
-- [Cryptoleaf](https://codeberg.org/hiltsu/cryptoleaf).
+- Personal archival documents, 1992–2000, and recollections.
+- [Cryptomosaic – Preparatory Research Document, rev. 7, 14 March 2026](https://github.com/ollavarma-create/cryptoleaf/blob/main/Reaearch%20document%20about%20cryptomosaic.md).
+- [Cryptoleaf](https://github.com/ollavarma-create/cryptoleaf).
 - [Library of Congress: Sustainability of Digital Formats](https://www.loc.gov/preservation/digital/formats/sustain/sustain.shtml) and [Recommended Formats Statement](https://www.loc.gov/preservation/resources/rfs/).
 - [RFC 8439 – ChaCha20 and Poly1305](https://www.rfc-editor.org/rfc/rfc8439.html).
 - [NumPy: Random number generation compatibility policy](https://numpy.org/doc/stable/reference/random/compatibility.html) and [Python: Notes on Reproducibility](https://docs.python.org/3/library/random.html#notes-on-reproducibility).
