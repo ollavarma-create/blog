@@ -1,0 +1,12 @@
+endpoint,method,status,bytes,count
+newsINSo.php,POST,200,554,857
+newsINSo.php,GET,200,221,28
+newsINSo.php,POST,200,220,1
+newsINSo.php,GET,403,507,12
+sslgBF4.php,POST,200,554,11703
+sslgBF4.php,GET,200,221,26
+sslgBF4.php,POST,200,579,19
+sslgBF4.php,POST,200,220,1
+sslgBF4.php,POST,403,506,1035
+sslgBF4.php,GET,403,506,12
+sslgBF4.php,POST,404,1216,3

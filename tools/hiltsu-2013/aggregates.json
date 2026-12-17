@@ -1,0 +1,567 @@
+{
+  "source": {
+    "log": "access_log.processed",
+    "bytes": 376988072,
+    "lines": 1519638,
+    "sha256": "7e9a28833532119cf9091ae3a5b5b94bd5094292301590836064eaa2e83f8e43",
+    "first": "2011-12-30",
+    "last": "2013-12-15",
+    "note": "Transcribed aggregate results from the owner's local analysis, not a fresh parse of the original log. All daily HTTP counts use the log timestamp's own calendar date (+0100 in December 2013)."
+  },
+  "daily": [
+    {
+      "day": 1,
+      "total": 1821,
+      "news200": 0,
+      "news403": 0,
+      "ssl200": 0,
+      "ssl403": 0,
+      "ssl404": 0
+    },
+    {
+      "day": 2,
+      "total": 1130,
+      "news200": 0,
+      "news403": 0,
+      "ssl200": 0,
+      "ssl403": 0,
+      "ssl404": 0
+    },
+    {
+      "day": 3,
+      "total": 1152,
+      "news200": 0,
+      "news403": 0,
+      "ssl200": 0,
+      "ssl403": 0,
+      "ssl404": 0
+    },
+    {
+      "day": 4,
+      "total": 1227,
+      "news200": 0,
+      "news403": 0,
+      "ssl200": 0,
+      "ssl403": 0,
+      "ssl404": 0
+    },
+    {
+      "day": 5,
+      "total": 951,
+      "news200": 0,
+      "news403": 0,
+      "ssl200": 0,
+      "ssl403": 0,
+      "ssl404": 0
+    },
+    {
+      "day": 6,
+      "total": 1182,
+      "news200": 0,
+      "news403": 0,
+      "ssl200": 0,
+      "ssl403": 0,
+      "ssl404": 0
+    },
+    {
+      "day": 7,
+      "total": 1872,
+      "news200": 680,
+      "news403": 0,
+      "ssl200": 0,
+      "ssl403": 0,
+      "ssl404": 0
+    },
+    {
+      "day": 8,
+      "total": 4643,
+      "news200": 185,
+      "news403": 0,
+      "ssl200": 1961,
+      "ssl403": 0,
+      "ssl404": 0
+    },
+    {
+      "day": 9,
+      "total": 3810,
+      "news200": 6,
+      "news403": 0,
+      "ssl200": 1832,
+      "ssl403": 0,
+      "ssl404": 0
+    },
+    {
+      "day": 10,
+      "total": 5676,
+      "news200": 4,
+      "news403": 0,
+      "ssl200": 2502,
+      "ssl403": 0,
+      "ssl404": 0
+    },
+    {
+      "day": 11,
+      "total": 4448,
+      "news200": 5,
+      "news403": 0,
+      "ssl200": 2140,
+      "ssl403": 0,
+      "ssl404": 0
+    },
+    {
+      "day": 12,
+      "total": 5309,
+      "news200": 6,
+      "news403": 0,
+      "ssl200": 3177,
+      "ssl403": 0,
+      "ssl404": 0
+    },
+    {
+      "day": 13,
+      "total": 1903,
+      "news200": 0,
+      "news403": 6,
+      "ssl200": 137,
+      "ssl403": 338,
+      "ssl404": 0
+    },
+    {
+      "day": 14,
+      "total": 3985,
+      "news200": 0,
+      "news403": 6,
+      "ssl200": 0,
+      "ssl403": 544,
+      "ssl404": 0
+    },
+    {
+      "day": 15,
+      "total": 2043,
+      "news200": 0,
+      "news403": 0,
+      "ssl200": 0,
+      "ssl403": 165,
+      "ssl404": 3
+    }
+  ],
+  "profiles": [
+    [
+      "newsINSo.php",
+      "POST",
+      200,
+      554,
+      857
+    ],
+    [
+      "newsINSo.php",
+      "GET",
+      200,
+      221,
+      28
+    ],
+    [
+      "newsINSo.php",
+      "POST",
+      200,
+      220,
+      1
+    ],
+    [
+      "newsINSo.php",
+      "GET",
+      403,
+      507,
+      12
+    ],
+    [
+      "sslgBF4.php",
+      "POST",
+      200,
+      554,
+      11703
+    ],
+    [
+      "sslgBF4.php",
+      "GET",
+      200,
+      221,
+      26
+    ],
+    [
+      "sslgBF4.php",
+      "POST",
+      200,
+      579,
+      19
+    ],
+    [
+      "sslgBF4.php",
+      "POST",
+      200,
+      220,
+      1
+    ],
+    [
+      "sslgBF4.php",
+      "POST",
+      403,
+      506,
+      1035
+    ],
+    [
+      "sslgBF4.php",
+      "GET",
+      403,
+      506,
+      12
+    ],
+    [
+      "sslgBF4.php",
+      "POST",
+      404,
+      1216,
+      3
+    ]
+  ],
+  "overlap": {
+    "newsOnly": 47,
+    "both": 49,
+    "sslOnly": 1623,
+    "news": 96,
+    "ssl": 1672,
+    "union": 1719
+  },
+  "monitor": [
+    {
+      "day": 8,
+      "time": "00:36:14",
+      "requests": 1,
+      "status": 200
+    },
+    {
+      "day": 8,
+      "time": "03:18:24",
+      "requests": 1,
+      "status": 200
+    },
+    {
+      "day": 8,
+      "time": "07:22:46",
+      "requests": 2,
+      "status": 200
+    },
+    {
+      "day": 8,
+      "time": "11:18:52",
+      "requests": 2,
+      "status": 200
+    },
+    {
+      "day": 8,
+      "time": "15:24:40",
+      "requests": 2,
+      "status": 200
+    },
+    {
+      "day": 8,
+      "time": "19:22:27",
+      "requests": 2,
+      "status": 200
+    },
+    {
+      "day": 8,
+      "time": "23:24:26",
+      "requests": 2,
+      "status": 200
+    },
+    {
+      "day": 9,
+      "time": "03:23:44",
+      "requests": 2,
+      "status": 200
+    },
+    {
+      "day": 9,
+      "time": "07:25:40",
+      "requests": 2,
+      "status": 200
+    },
+    {
+      "day": 9,
+      "time": "11:26:02",
+      "requests": 2,
+      "status": 200
+    },
+    {
+      "day": 9,
+      "time": "15:32:27",
+      "requests": 2,
+      "status": 200
+    },
+    {
+      "day": 9,
+      "time": "19:30:48",
+      "requests": 2,
+      "status": 200
+    },
+    {
+      "day": 9,
+      "time": "23:27:30",
+      "requests": 2,
+      "status": 200
+    },
+    {
+      "day": 10,
+      "time": "03:30:27",
+      "requests": 2,
+      "status": 200
+    },
+    {
+      "day": 10,
+      "time": "07:30:40",
+      "requests": 2,
+      "status": 200
+    },
+    {
+      "day": 10,
+      "time": "11:34:21",
+      "requests": 2,
+      "status": 200
+    },
+    {
+      "day": 10,
+      "time": "23:30:28",
+      "requests": 2,
+      "status": 200
+    },
+    {
+      "day": 11,
+      "time": "03:31:51",
+      "requests": 2,
+      "status": 200
+    },
+    {
+      "day": 11,
+      "time": "07:31:17",
+      "requests": 2,
+      "status": 200
+    },
+    {
+      "day": 11,
+      "time": "15:31:24",
+      "requests": 2,
+      "status": 200
+    },
+    {
+      "day": 11,
+      "time": "19:31:21",
+      "requests": 2,
+      "status": 200
+    },
+    {
+      "day": 11,
+      "time": "23:30:15",
+      "requests": 2,
+      "status": 200
+    },
+    {
+      "day": 12,
+      "time": "03:33:49",
+      "requests": 2,
+      "status": 200
+    },
+    {
+      "day": 12,
+      "time": "07:36:03",
+      "requests": 2,
+      "status": 200
+    },
+    {
+      "day": 12,
+      "time": "11:35:53",
+      "requests": 2,
+      "status": 200
+    },
+    {
+      "day": 12,
+      "time": "15:36:00",
+      "requests": 2,
+      "status": 200
+    },
+    {
+      "day": 12,
+      "time": "19:35:08",
+      "requests": 2,
+      "status": 200
+    },
+    {
+      "day": 12,
+      "time": "23:36:21",
+      "requests": 2,
+      "status": 200
+    },
+    {
+      "day": 13,
+      "time": "03:37:46",
+      "requests": 2,
+      "status": 403
+    },
+    {
+      "day": 13,
+      "time": "07:41:15",
+      "requests": 2,
+      "status": 403
+    },
+    {
+      "day": 13,
+      "time": "11:41:26",
+      "requests": 2,
+      "status": 403
+    },
+    {
+      "day": 13,
+      "time": "15:39:23",
+      "requests": 2,
+      "status": 403
+    },
+    {
+      "day": 13,
+      "time": "19:48:26",
+      "requests": 2,
+      "status": 403
+    },
+    {
+      "day": 13,
+      "time": "23:41:04",
+      "requests": 2,
+      "status": 403
+    },
+    {
+      "day": 14,
+      "time": "03:54:03",
+      "requests": 2,
+      "status": 403
+    },
+    {
+      "day": 14,
+      "time": "07:44:46",
+      "requests": 2,
+      "status": 403
+    },
+    {
+      "day": 14,
+      "time": "11:42:52",
+      "requests": 2,
+      "status": 403
+    },
+    {
+      "day": 14,
+      "time": "15:44:38",
+      "requests": 2,
+      "status": 403
+    },
+    {
+      "day": 14,
+      "time": "19:39:56",
+      "requests": 2,
+      "status": 403
+    },
+    {
+      "day": 14,
+      "time": "23:37:42",
+      "requests": 2,
+      "status": 403
+    }
+  ],
+  "positiveGaps": [
+    14,
+    11,
+    6,
+    4,
+    8,
+    1
+  ],
+  "gapMedianHours": 44.07875,
+  "both200": 45,
+  "negativeGap": 1,
+  "variants": [
+    [
+      "A",
+      1,
+      5,
+      1
+    ],
+    [
+      "B",
+      25,
+      2,
+      0
+    ],
+    [
+      "C",
+      13,
+      1,
+      1
+    ],
+    [
+      "D",
+      7,
+      4,
+      0
+    ],
+    [
+      "E",
+      9,
+      7,
+      0
+    ]
+  ],
+  "routes": [
+    [
+      "AS47694",
+      "81.163.128.0/19",
+      105,
+      3
+    ],
+    [
+      "AS48172",
+      "62.76.40.0/21",
+      106,
+      1
+    ],
+    [
+      "AS12695",
+      "95.163.64.0/18",
+      106,
+      1
+    ],
+    [
+      "AS8001",
+      "173.255.224.0/20",
+      106,
+      1
+    ]
+  ],
+  "audit": [
+    [
+      "high",
+      3
+    ],
+    [
+      "medium",
+      4
+    ],
+    [
+      "low",
+      17
+    ]
+  ],
+  "jceUA": 3323,
+  "postWithoutUA": 13617,
+  "transition": {
+    "last200": "2013-12-13T00:48:56+01:00",
+    "first403": "2013-12-13T00:49:02+01:00",
+    "note": "Adjacent observed responses in the examined transition window, not a confirmed administrative action."
+  }
+}
