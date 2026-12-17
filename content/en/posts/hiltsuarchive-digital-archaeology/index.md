@@ -5,7 +5,7 @@ draft: false
 translationKey: hiltsuarchive-digital-archaeology
 description: "Recovering old Plesk backups, Joomla articles and documents into a local SHA-256 and SQLite-based archive."
 tags: [digital-sovereignty, raspberry-pi, linux, python, sqlite, backups, digital-preservation]
-categories: [technology]
+categories: [engineering]
 contentType: case-study
 featured: false
 status: active

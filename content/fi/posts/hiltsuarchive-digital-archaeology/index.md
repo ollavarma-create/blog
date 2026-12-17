@@ -5,7 +5,7 @@ draft: false
 translationKey: hiltsuarchive-digital-archaeology
 description: "Vanhojen Plesk-varmuuskopioiden, Joomla-artikkelien ja dokumenttien palauttaminen paikalliseksi SHA-256- ja SQLite-pohjaiseksi arkistoksi."
 tags: [digital-sovereignty, raspberry-pi, linux, python, sqlite, backups, digital-preservation]
-categories: [technology]
+categories: [engineering]
 contentType: case-study
 featured: false
 status: active
