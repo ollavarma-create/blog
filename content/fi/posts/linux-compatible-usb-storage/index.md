@@ -1,7 +1,7 @@
 ---
 title: "Linux-yhteensopiva – ainakin tuoteselosteen mukaan"
 date: 2026-12-21
-draft: true
+draft: false
 description: "Raspberry Pi:n jumittuminen johti kolmen eri USB–SSD-siltaratkaisun käytännön testeihin. Mitä UAS, firmware, tekoälyn tuotesuositukset ja myyntilupaukset kertovat järjestelmälevyn luotettavuudesta?"
 tags:
 - linux

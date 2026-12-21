@@ -1,7 +1,7 @@
 ---
 title: "Linux Compatible – At Least According to the Product Description"
 date: 2026-12-21
-draft: true
+draft: false
 description: "A frozen Raspberry Pi led to practical tests of three USB-to-SSD bridge solutions. What do UAS, firmware, AI product recommendations and marketing claims tell us about system-drive reliability?"
 tags:
 - linux
