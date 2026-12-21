@@ -33,7 +33,7 @@ Toukokuussa 2026 kirjoitin kaksi asiaan liittyvää opasta: [Vanhojen SSD- ja NV
 
 Jälkimmäisessä kirjoituksessa nostin jo esiin JMicronin ja UAS-ajurin mahdolliset yhteensopivuusongelmat ja suosittelin ASMedia-pohjaista koteloa. Mainitsin ORICOn esimerkkinä. Nyt testattu ORICO tunnistautui sen sijaan JMicron-laitteeksi. Tuotemerkistä ei siis voi päätellä, mikä siltapiiri tietyn tuotteen sisällä on. SSD:kään ei itsessään takaa tietojen säilymistä sähkö- tai yhteyskatkossa.
 
-## Mitä tuoteseloste luvasi?
+## Mitä tuoteseloste lupasi?
 
 ORICO-kotelon AliExpress-myyntiteksti kertoi 2,5 tuuman SATA-levyjen tuesta, USB 3.0 -liitännästä, UASP-protokollasta ja enintään 5 Gbit/s:n yhteysnopeudesta. Siinä luvattiin nimenomaisesti toimivuus Linuxissa ilman erillisen ajurin asentamista. Lisäksi ilmoitettiin automaattinen lepotila kymmenen minuutin käyttämättömyyden jälkeen.
 
@@ -109,7 +109,7 @@ Linuxin USB-kehittäjille on raportoitu toukokuussa 2026 saman USB-tunnisteen ja
 
 Fedoran fwupd tunnisti molemmat Lexarit SCSI-laitteina, mutta ei tarjonnut niille firmwarepäivitystä. Valmistajalta on aihetta kysyä nimenomaan USB–NVMe-siltapiirin päivitystä, ei SSD:n omaa firmwarea.
 
-### ORICO: USB 3 -nopeus toteutui, mutta yhteys ei pysynyt yllä
+### ORICO: USB 3 -nopeus toteutui, mutta yhteys ei pysynyt päällä
 
 ![Avattu ORICO SATA-kotelo](orico-enclosure.JPG)
 
@@ -121,7 +121,7 @@ Fedoran fwupd tunnisti molemmat Lexarit SCSI-laitteina, mutta ei tarjonnut niill
 
 Seuraavaksi kokeilin ORICO-koteloa ja Samsung 870 EVO 250 GB -SSD:tä. Fedora tunnisti JMicron-siltapiirin ja neuvotteli 5 Gbit/s:n yhteyden. Silti levy irtosi ja palasi lähes välittömästi useita kertoja.
 
-Otteessa lokista USB-yhteys katkesi kuusi kertaa noin kahdeksassa sekunnissa. Lisäksi näkyi lukemisen ja kirjoittamisen I/O-virheitä, ext4:n journaloinnin keskeytyminen ja epäonnistunut superblockin kirjoitus.
+Lokin mukaan USB-yhteys katkesi kuusi kertaa noin kahdeksassa sekunnissa. Lisäksi näkyi lukemisen ja kirjoittamisen I/O-virheitä, ext4:n journaloinnin keskeytyminen ja epäonnistunut superblockin kirjoitus.
 
 Nämä ovat palvelinkäytössä vakavampia havaintoja kuin puuttuva huippunopeus. Jos järjestelmälevy katoaa väylästä kesken kirjoituksen, käyttöjärjestelmä ei voi korjata tilannetta pelkällä uudelleenyrityksellä kaikissa tapauksissa.
 
